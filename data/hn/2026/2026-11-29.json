@@ -1,0 +1,212 @@
+{
+  "50651729": {
+    "author": "giuliomagnifico",
+    "comments": 5,
+    "points": 42,
+    "title": "Study explains why radiation-triggered failures occur in electronics",
+    "url": "https://news.ncsu.edu/2026/11/why-single-event-burnout-happens/"
+  },
+  "50652028": {
+    "author": "akkartik",
+    "comments": 86,
+    "points": 126,
+    "title": "Vernor Vinge: The curse of the mummy's tomb (1992)",
+    "url": "https://akkartik.name/post/straumli"
+  },
+  "50665337": {
+    "author": "v3gas",
+    "comments": 38,
+    "points": 233,
+    "title": "The Math Behind Counter-Strike Surfing",
+    "url": "https://healeycodes.com/the-math-behind-counter-strike-surfing"
+  },
+  "50666051": {
+    "author": "andreynering",
+    "comments": 22,
+    "points": 72,
+    "title": "Marmot, an Alternative Go Compiler",
+    "url": "https://marmot.gaurav.zip/"
+  },
+  "50670180": {
+    "author": "ingve",
+    "comments": 0,
+    "points": 16,
+    "title": "A Completely Useless Instruction?",
+    "url": "https://www.os2museum.com/wp/a-completely-useless-instruction/"
+  },
+  "50678242": {
+    "author": "bpierre",
+    "comments": 18,
+    "points": 158,
+    "title": "An exhaustive review of design tool hover areas",
+    "url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas"
+  },
+  "50680841": {
+    "author": "firloop",
+    "comments": 114,
+    "points": 187,
+    "title": "\"This message has been on the screen for almost two hours now.\"",
+    "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/"
+  },
+  "50683972": {
+    "author": "xadz",
+    "comments": 121,
+    "points": 253,
+    "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+    "url": "https://adamgreenough.net/blog/wordpress-php-versions/"
+  },
+  "50684400": {
+    "author": "ChrisArchitect",
+    "comments": 148,
+    "points": 487,
+    "title": "Attention Kmart shoppers – music played over the store PA",
+    "url": "https://www.attentionshoppers.net/"
+  },
+  "50685643": {
+    "author": "peter_d_sherman",
+    "comments": 59,
+    "points": 222,
+    "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+    "url": "https://arxiv.org/abs/2609.37693"
+  },
+  "50686078": {
+    "author": "romania1",
+    "comments": 82,
+    "points": 184,
+    "title": "Get a Cable Modem Go to Jail (1999)",
+    "url": "http://telecom.csail.mit.edu/judy-sammel.html"
+  },
+  "50686688": {
+    "author": "bloopernova",
+    "comments": 287,
+    "points": 560,
+    "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+    "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890"
+  },
+  "50687017": {
+    "author": "mpweiher",
+    "comments": 58,
+    "points": 84,
+    "title": "So you want to build a mainstream formally verifiable language",
+    "url": "https://danilafe.com/blog/verifiable_language/"
+  },
+  "50687448": {
+    "author": "frostbyte7",
+    "comments": 75,
+    "points": 180,
+    "title": "Borland's DOS compilers, rebuilt from their own binaries",
+    "url": "https://github.com/abedegno/borland-reborn"
+  },
+  "50687538": {
+    "author": "robin_reala",
+    "comments": 108,
+    "points": 308,
+    "title": "Your family should have a shared two-factor authentication code",
+    "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/"
+  },
+  "50688360": {
+    "author": "HipstaJules",
+    "comments": 42,
+    "points": 70,
+    "title": "I Like Working on Hard Problems",
+    "url": "https://riccardobusetti.me/posts/why-i-like-working-on-hard-problems"
+  },
+  "50689083": {
+    "author": "mococa",
+    "comments": 24,
+    "points": 31,
+    "title": "A portable SCTP userland stack",
+    "url": "https://github.com/sctplab/usrsctp"
+  },
+  "50689389": {
+    "author": "DeepLogin",
+    "comments": 69,
+    "points": 262,
+    "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+    "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/"
+  },
+  "50689469": {
+    "author": "wanderingjew",
+    "comments": 23,
+    "points": 61,
+    "title": "Salesforce: Turning a Freescale Dev Board into a Macintosh",
+    "url": "https://bbenchoff.com/pages/Salesforce.html"
+  },
+  "50689816": {
+    "author": "madflojo",
+    "comments": 56,
+    "points": 223,
+    "title": "If you want failover to work well, use it often",
+    "url": "https://bencane.com/posts/2026-11-25-failover-often/"
+  },
+  "50689903": {
+    "author": "hvp1621",
+    "comments": 64,
+    "points": 171,
+    "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+    "url": "https://arxiv.org/abs/2611.27425"
+  },
+  "50690043": {
+    "author": "basilgohar",
+    "comments": 70,
+    "points": 155,
+    "title": "Nearly 2B credentials exposed in a publicly accessible database",
+    "url": "https://www.expressvpn.com/research/2billion-credentials-exposed"
+  },
+  "50690267": {
+    "author": "randycupertino",
+    "comments": 121,
+    "points": 98,
+    "title": "Microplastics in household dust",
+    "url": "https://idw-online.de/en/news881452"
+  },
+  "50690404": {
+    "author": "Curiositry",
+    "comments": 30,
+    "points": 86,
+    "title": "Underrated reasons to be thankful VI",
+    "url": "https://dynomight.net/thanks-6/"
+  },
+  "50690417": {
+    "author": "Curiositry",
+    "comments": 18,
+    "points": 29,
+    "title": "Have You Tried Using Your Agent?",
+    "url": "https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/"
+  },
+  "50690625": {
+    "author": "ryanedennis",
+    "comments": 64,
+    "points": 145,
+    "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+    "url": "https://ailately.com/articles/chip-smuggling-route-to-china"
+  },
+  "50690685": {
+    "author": "amaccuish",
+    "comments": 272,
+    "points": 537,
+    "title": "Why I can't sell you a €1 email inbox",
+    "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/"
+  },
+  "50691676": {
+    "author": "Indian_in_US",
+    "comments": 30,
+    "points": 88,
+    "title": "How the US Economy Works – an interactive map",
+    "url": "https://economy.fogpier.com/"
+  },
+  "50692564": {
+    "author": "nettlin",
+    "comments": 30,
+    "points": 99,
+    "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+    "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3"
+  },
+  "50692592": {
+    "author": "gmays",
+    "comments": 3,
+    "points": 9,
+    "title": "The End of Robot Learning and the Last Research Agenda",
+    "url": "https://vedder.io/misc/end_of_robot_learning.html"
+  }
+}
