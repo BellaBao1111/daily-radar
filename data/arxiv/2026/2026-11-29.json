@@ -1,0 +1,189 @@
+{
+  "2611.34758v1": {
+    "authors": [
+      "Maximilian Petrowitsch",
+      "Ben Connors",
+      "Chris Kapulkin"
+    ],
+    "category": "cs.CL",
+    "summary": "We introduce a common scoring system based on token readouts to evaluate weight, activation and output-based model diffing methods for backdoor detection in fine-tuning processes. We also improve existing weight and activation based methods by incorporating the $J$-lens and its refinement, the $J{+}{+}$-lens. We test our setup in experiments where we compare a backdoored model with the base model ",
+    "title": "Reading Fine-Tuning Diffs Through Lenses: Model Diffing for Backdoor Detection",
+    "url": "http://arxiv.org/abs/2611.34758v1"
+  },
+  "2611.34760v1": {
+    "authors": [
+      "Daiwei Chen",
+      "Anda He",
+      "Binwei Yao",
+      "Junjie Hu",
+      "Ramya Korlakai Vinayak"
+    ],
+    "category": "cs.CL",
+    "summary": "Preference-aligned LLMs can exhibit mode collapse, concentrating their output distributions around a narrow set of high-reward responses. This limits creative generation, which requires quality, novelty, and diversity. Existing test-time methods often emphasize diversity, giving less attention to whether individual responses are both high-quality and novel. This distinction matters in practical us",
+    "title": "One Model, Many Modes: Evolving System Prompt Ensembles for Creative Generation",
+    "url": "http://arxiv.org/abs/2611.34760v1"
+  },
+  "2611.34776v1": {
+    "authors": [
+      "Hong Liu",
+      "Rui Cen",
+      "Junhan Shi",
+      "Lin Niu",
+      "Runzhi Fan"
+    ],
+    "category": "cs.CL",
+    "summary": "To avoid the quadratic cost of dense attention over long contexts, models such as DeepSeek-V4 and Hy4 have turned natively sparse, and speculative decoding, which matters most where decoding is slowest, increasingly runs on them. Their drafters, however, still keep a context cache of their own, over the whole prompt or a sliding window. Beyond memory, such a cache costs prefill time, prefix-cache ",
+    "title": "DFly2: Turbocharging Long-Context Speculative Decoding by Sharing the Target's Sparsity",
+    "url": "http://arxiv.org/abs/2611.34776v1"
+  },
+  "2611.34777v1": {
+    "authors": [
+      "Haowen Hou",
+      "Yicheng Liu",
+      "Zhen Huang",
+      "Jiaqi Wang"
+    ],
+    "category": "cs.CL",
+    "summary": "Group-based reinforcement learning with verifiable rewards often yields all-fail groups on long-horizon agent tasks: every sampled trajectory receives zero reward, leaving group-relative methods without a reward-based policy gradient. A common remedy supplies complete solutions from a stronger model, but full trajectories are expensive and expose the learner to long off-policy histories. We introd",
+    "title": "When Every Rollout Fails: Splicing Learner-Conditioned Options into Long-Horizon Agent RL",
+    "url": "http://arxiv.org/abs/2611.34777v1"
+  },
+  "2611.34785v1": {
+    "authors": [
+      "Bich Ngoc Doan",
+      "Hanna Yukhymenko",
+      "Imanol Schlag"
+    ],
+    "category": "cs.CL",
+    "summary": "Large language models increasingly replace real people in the AI development pipeline, as they are used to generate training dialogues at scale and to drive alignment and evaluation. However, out-of-the-box models produce monolingual and stylistically flat texts as synthetic user prompts, failing to replicate the real user-AI communication mechanics. We present PersonaFactory, an end-to-end pipeli",
+    "title": "PersonaFactory: Stylistic User Prompt Augmentation with Synthetic Persona Bank",
+    "url": "http://arxiv.org/abs/2611.34785v1"
+  },
+  "2611.34819v1": {
+    "authors": [
+      "Jiaming Luo",
+      "Jiacheng Ji",
+      "Haoan Jin",
+      "Xiaoning Sun",
+      "Qiuzhi Xiong"
+    ],
+    "category": "cs.CL",
+    "summary": "Emotionally supportive interactions require large language models not only to avoid overtly harmful content, but also to recognize vulnerability-related risk, regulate their relational stance, preserve user agency, and provide context-appropriate support. Existing safety benchmarks often measure isolated violations, leaving unclear what underlying response competence their scores represent. We int",
+    "title": "VulnSafe: Measuring Vulnerability-Aware Relational Safety in Large Language Models",
+    "url": "http://arxiv.org/abs/2611.34819v1"
+  },
+  "2611.34823v1": {
+    "authors": [
+      "Maxime Lelièvre",
+      "Alasdair Mackintosh",
+      "Dominic Andrews",
+      "Tobias Murray",
+      "Moritz Boos"
+    ],
+    "category": "cs.CL",
+    "summary": "Many languages of instruction in low- and middle-income countries (LMICs) are poorly represented in the data used to train language models. Before these models can support early-grade literacy in such languages, we need to know whether they hold the linguistic knowledge of each language that literacy teaching relies on. To test this, we present the Linguistic Knowledge Benchmark and the reproducib",
+    "title": "The Linguistic Knowledge Benchmark: Do Language Models Know the Foundations of Early-Grade Literacy?",
+    "url": "http://arxiv.org/abs/2611.34823v1"
+  },
+  "2611.34831v1": {
+    "authors": [
+      "Kumar Shubham",
+      "Devendra Vyas",
+      "Vidushi Agarwal",
+      "Jayin Khanna",
+      "Prathosh AP"
+    ],
+    "category": "cs.CL",
+    "summary": "Knowledge distillation enables the deployment of large language models through smaller student models, but the compression process can introduce regressions in trustworthiness even when downstream performance is preserved. Repairing such failures is challenging because the original distillation corpus is often unavailable, while direct preference optimization may alter capabilities inherited from ",
+    "title": "Repairing the Trustworthiness of Distilled Language Models",
+    "url": "http://arxiv.org/abs/2611.34831v1"
+  },
+  "2611.34832v1": {
+    "authors": [
+      "Tomás Lejarraga",
+      "Dirk U. Wulff",
+      "Ralph Hertwig"
+    ],
+    "category": "cs.CL",
+    "summary": "Proverbs, as repositories of traditional wisdom, have informed human reasoning for millennia. Yet the collective prescriptions they encode have remained largely unquantified. We introduce a computational framework to analyze nearly 50,000 English-language proverbs. Using large language models, validated against human judgments, we map the topical landscape of proverbs, assess their prescriptive po",
+    "title": "Proverbs As A Window On Collective Prescriptions",
+    "url": "http://arxiv.org/abs/2611.34832v1"
+  },
+  "2611.34852v1": {
+    "authors": [
+      "Han Huang",
+      "Yuchen Yan",
+      "Xingyu Wu",
+      "Yijun Li",
+      "Chao Deng"
+    ],
+    "category": "cs.CL",
+    "summary": "Deep research agents gather information from multiple sources and synthesize it into reports on complex, open-ended questions. Existing benchmarks assess report quality along several dimensions, but lack a dedicated knowledge-centric evaluation of which research directions a report covers and how deeply it explores them. We introduce DRBench Pro, a benchmark that makes structured knowledge coverag",
+    "title": "DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents",
+    "url": "http://arxiv.org/abs/2611.34852v1"
+  },
+  "2611.34920v1": {
+    "authors": [
+      "Qihao Lin",
+      "Guanxu Chen",
+      "Shuhang Zheng",
+      "Xiaoya Lu",
+      "Jingyi Yang"
+    ],
+    "category": "cs.CL",
+    "summary": "Voice agents in shared spaces must satisfy interdependent multi-user requests while upholding per-user authority, privacy, and task constraints. Existing evaluations offer limited coverage when participants react throughout a session. We introduce $μ$-Bench, a benchmark for joint task completion in closed-loop, full-duplex multi-user voice interaction. Simulated participants act from isolated prof",
+    "title": "$μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents",
+    "url": "http://arxiv.org/abs/2611.34920v1"
+  },
+  "2611.34923v1": {
+    "authors": [
+      "Lianghui Zhu",
+      "Shijie Wang",
+      "Xinggang Wang",
+      "Jinze Bai",
+      "Bo Wang"
+    ],
+    "category": "cs.CL",
+    "summary": "Looped Transformers boost expressivity by reusing shared layers across loops, yet at the cost of efficiency. Pushing their expressivity-efficiency frontier requires rethinking the core mechanism connecting adjacent loops: What should be passed as a Transformer loops? We introduce Mixture-of-Loops Transformer (MoLT), whose Mixture-of-Loops Attention (MoLA) uses keys and values (KV) as memory for se",
+    "title": "Mixture-of-Loops Transformer",
+    "url": "http://arxiv.org/abs/2611.34923v1"
+  },
+  "2611.34928v1": {
+    "authors": [
+      "Lukas Aichberger",
+      "Adam Golinski",
+      "Arno Blaas",
+      "Arwen Bradley",
+      "Jacob Springer"
+    ],
+    "category": "cs.CL",
+    "summary": "Post-training large language models (LLMs) for mathematical reasoning often relies on accepted traces whose final answers pass a verifier. For hard math problems, however, such traces can be rare under independent Monte Carlo (MC) sampling. To address this, we propose Diverse Alternative Reasoning Traces (DART), a trace-mining method that starts from a rejected trace, decomposes it into reasoning ",
+    "title": "Diverse Alternative Reasoning Traces for Hard Math Problems",
+    "url": "http://arxiv.org/abs/2611.34928v1"
+  },
+  "2611.34935v1": {
+    "authors": [
+      "Xueyang Yu",
+      "Yifan Jing",
+      "Taiming Lu",
+      "Linrong Cai",
+      "Zhipeng Cai"
+    ],
+    "category": "cs.CL",
+    "summary": "Language models think in words; then multimodal models might think in images. We test whether a generated helper improves the answer to a visual question. A model describes the helper it needs and then answers using the original and generated images together. Across 13 vision-language model and generator pairs, generation lowers mean accuracy by 3.7 percentage points, with declines on nine of ten ",
+    "title": "Can image generation help visual reasoning? An empirical study",
+    "url": "http://arxiv.org/abs/2611.34935v1"
+  },
+  "2611.34938v1": {
+    "authors": [
+      "Violeta Kastreva",
+      "Philip Whittington",
+      "Dennis Komm",
+      "Tiago Pimentel"
+    ],
+    "category": "cs.CL",
+    "summary": "In this paper, we prove that, unless P=NP, no polynomial-time algorithm can find a tokeniser whose objective is within any constant factor of the optimum, meaning that tokenisation is not in the APX complexity class. We prove this for direct and bottom-up tokenisation, under both a compression or unigram log-likelihood objectives, and for binary or larger alphabets. We further show that, even over",
+    "title": "Tokenisation is not in APX",
+    "url": "http://arxiv.org/abs/2611.34938v1"
+  }
+}
