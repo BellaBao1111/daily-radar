@@ -25,7 +25,7 @@ picks a random subset of sources, so coverage varies from day to day.
 
 ## Trending on Hacker News this week
 
-`one` ×6 · `security` ×6 · `over` ×5 · `nvidia` ×5 · `first` ×5 · `again` ×5 · `models` ×5 · `shit` ×5 · `now` ×5 · `all` ×4 · `google` ×4 · `own` ×4 · `agent` ×4 · `servers` ×4 · `anthropic` ×4
+`one` ×6 · `security` ×6 · `over` ×5 · `google` ×5 · `own` ×5 · `nvidia` ×5 · `anthropic` ×5 · `first` ×5 · `again` ×5 · `models` ×5 · `shit` ×5 · `now` ×5 · `all` ×4 · `agent` ×4 · `servers` ×4
 
 ## How it works
 
