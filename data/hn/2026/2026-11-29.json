@@ -1,4 +1,11 @@
 {
+  "50617489": {
+    "author": "Sniffnoy",
+    "comments": 11,
+    "points": 32,
+    "title": "Mass Destruction of Weapons",
+    "url": "https://computer.rip/2026-11-22-mass-destruction-of-weapons.html"
+  },
   "50651729": {
     "author": "giuliomagnifico",
     "comments": 5,
@@ -15,8 +22,8 @@
   },
   "50665337": {
     "author": "v3gas",
-    "comments": 46,
-    "points": 277,
+    "comments": 50,
+    "points": 302,
     "title": "The Math Behind Counter-Strike Surfing",
     "url": "https://healeycodes.com/the-math-behind-counter-strike-surfing"
   },
@@ -27,31 +34,52 @@
     "title": "Marmot, an Alternative Go Compiler",
     "url": "https://marmot.gaurav.zip/"
   },
+  "50669096": {
+    "author": "Sir_Twist",
+    "comments": 14,
+    "points": 21,
+    "title": "How to Brew Solar Powered Coffee",
+    "url": "https://solar.lowtechmagazine.com/2025/11/how-to-brew-solar-powered-coffee/"
+  },
   "50670180": {
     "author": "ingve",
-    "comments": 1,
-    "points": 35,
+    "comments": 2,
+    "points": 48,
     "title": "A Completely Useless Instruction?",
     "url": "https://www.os2museum.com/wp/a-completely-useless-instruction/"
   },
   "50671342": {
     "author": "lerno",
-    "comments": 0,
-    "points": 19,
+    "comments": 9,
+    "points": 73,
     "title": "So, I rewrote my game in C3",
     "url": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/"
   },
+  "50672829": {
+    "author": "magoghm",
+    "comments": 13,
+    "points": 25,
+    "title": "Painting 1990s anime scenes in Python",
+    "url": "https://www.fofr.ai/greenhouse-after-the-typhoon"
+  },
+  "50673082": {
+    "author": "DonHopkins",
+    "comments": 1,
+    "points": 6,
+    "title": "Happy 60th Birthday to PDP-10, running ITS and Zork",
+    "url": "https://hyperties.org/machine/games/zork/"
+  },
   "50678242": {
     "author": "bpierre",
-    "comments": 21,
-    "points": 177,
+    "comments": 24,
+    "points": 189,
     "title": "An exhaustive review of design tool hover areas",
     "url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas"
   },
   "50680841": {
     "author": "firloop",
-    "comments": 132,
-    "points": 212,
+    "comments": 145,
+    "points": 235,
     "title": "\"This message has been on the screen for almost two hours now.\"",
     "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/"
   },
@@ -99,8 +127,8 @@
   },
   "50687448": {
     "author": "frostbyte7",
-    "comments": 76,
-    "points": 191,
+    "comments": 79,
+    "points": 204,
     "title": "Borland's DOS compilers, rebuilt from their own binaries",
     "url": "https://github.com/abedegno/borland-reborn"
   },
@@ -141,36 +169,36 @@
   },
   "50689816": {
     "author": "madflojo",
-    "comments": 71,
-    "points": 275,
+    "comments": 83,
+    "points": 314,
     "title": "If you want failover to work well, use it often",
     "url": "https://bencane.com/posts/2026-11-25-failover-often/"
   },
   "50689903": {
     "author": "hvp1621",
-    "comments": 67,
-    "points": 183,
+    "comments": 69,
+    "points": 200,
     "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
     "url": "https://arxiv.org/abs/2611.27425"
   },
   "50690043": {
     "author": "basilgohar",
-    "comments": 90,
-    "points": 179,
+    "comments": 99,
+    "points": 203,
     "title": "Nearly 2B credentials exposed in a publicly accessible database",
     "url": "https://www.expressvpn.com/research/2billion-credentials-exposed"
   },
   "50690267": {
     "author": "randycupertino",
-    "comments": 144,
-    "points": 127,
+    "comments": 165,
+    "points": 151,
     "title": "Microplastics in household dust",
     "url": "https://idw-online.de/en/news881452"
   },
   "50690404": {
     "author": "Curiositry",
-    "comments": 40,
-    "points": 125,
+    "comments": 49,
+    "points": 146,
     "title": "Underrated reasons to be thankful VI",
     "url": "https://dynomight.net/thanks-6/"
   },
@@ -183,22 +211,22 @@
   },
   "50690625": {
     "author": "ryanedennis",
-    "comments": 85,
-    "points": 201,
+    "comments": 102,
+    "points": 243,
     "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
     "url": "https://ailately.com/articles/chip-smuggling-route-to-china"
   },
   "50690685": {
     "author": "amaccuish",
-    "comments": 308,
-    "points": 639,
+    "comments": 326,
+    "points": 696,
     "title": "Why I can't sell you a €1 email inbox",
     "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/"
   },
   "50691466": {
     "author": "bifftastic",
-    "comments": 68,
-    "points": 126,
+    "comments": 207,
+    "points": 269,
     "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
     "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864"
   },
@@ -218,15 +246,15 @@
   },
   "50692592": {
     "author": "gmays",
-    "comments": 15,
-    "points": 32,
+    "comments": 27,
+    "points": 47,
     "title": "The End of Robot Learning and the Last Research Agenda",
     "url": "https://vedder.io/misc/end_of_robot_learning.html"
   },
   "50693315": {
     "author": "ondas",
-    "comments": 74,
-    "points": 166,
+    "comments": 140,
+    "points": 314,
     "title": "Banned from Google?",
     "url": "https://bannedfromgoogle.com/"
   },
@@ -239,51 +267,51 @@
   },
   "50693390": {
     "author": "oxydizer",
-    "comments": 3,
-    "points": 14,
+    "comments": 24,
+    "points": 58,
     "title": "Show HN: A 300k-line Zig desktop environment with its own compositor,GUI toolkit",
     "url": "https://github.com/oxydizer/rediwm"
   },
   "50693569": {
     "author": "mfiguiere",
-    "comments": 1,
-    "points": 14,
+    "comments": 43,
+    "points": 112,
     "title": "Post-Quantum Encryption Adoption",
     "url": "https://radar.cloudflare.com/post-quantum"
   },
   "50693574": {
     "author": "OakNinja",
-    "comments": 6,
-    "points": 13,
+    "comments": 12,
+    "points": 20,
     "title": "Increased Capacity Amplifies Direction",
     "url": "https://oak.ninja/blog/2026/11/29/increased-capacity-amplifies-direction.html"
   },
   "50693617": {
     "author": "ingve",
-    "comments": 12,
-    "points": 18,
+    "comments": 32,
+    "points": 52,
     "title": "Self-hosted software development factory",
     "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/"
   },
   "50693623": {
     "author": "hackthemack",
-    "comments": 2,
-    "points": 27,
+    "comments": 15,
+    "points": 56,
     "title": "Cyanobacterium can adapt to simulated Martian conditions",
     "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/"
   },
   "50693631": {
     "author": "ingve",
-    "comments": 0,
-    "points": 6,
+    "comments": 2,
+    "points": 18,
     "title": "Porting Old Llamasoft Games to iOS",
     "url": "https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/"
   },
   "50693649": {
     "author": "nhatcher",
-    "comments": 17,
-    "points": 42,
-    "title": "Claude and I Found a Dwarf Planet Candidate",
+    "comments": 84,
+    "points": 178,
+    "title": "Claude and I found a dwarf planet candidate",
     "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
   },
   "50693812": {
@@ -292,5 +320,26 @@
     "points": 3,
     "title": "The US Lock of the Web: Let's Talk about Let's Encrypt",
     "url": "https://ache.one/notes/the-us-lock-of-the-web"
+  },
+  "50694304": {
+    "author": "extasetoi12",
+    "comments": 21,
+    "points": 58,
+    "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+    "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4"
+  },
+  "50694426": {
+    "author": "ComputedCamp995",
+    "comments": 0,
+    "points": 17,
+    "title": "Researchers make AI text generation up to 7.5x faster without changing output",
+    "url": "https://arxiv.org/abs/2611.33896"
+  },
+  "50694650": {
+    "author": "umerf",
+    "comments": 2,
+    "points": 12,
+    "title": "Lessons from Charlie Munger's Harvard School Commencement Speech",
+    "url": "https://www.umr.io/blog/charlie-munger-harvard-speech"
   }
 }
