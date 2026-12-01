@@ -1,0 +1,182 @@
+{
+  "2611.41807v1": {
+    "authors": [
+      "Dimitrios Andreakis",
+      "Robert E. Blackwell",
+      "Anthony G. Cohn",
+      "Manolis Koubarakis"
+    ],
+    "category": "cs.AI",
+    "summary": "Cohn and Blackwell (2024, 2025) found that small language models achieve substantially lower accuracy than large language models on cardinal direction reasoning tasks. This capability gap poses a substantial barrier to deploying spatially-aware autonomous agents on resource-constrained edge devices (e.g., real-time embodied robotics and local navigation agents). In this paper, we investigate wheth",
+    "title": "Can Small Language Models Be Fine-Tuned to Reliably Reason about Cardinal Directions?",
+    "url": "http://arxiv.org/abs/2611.41807v1"
+  },
+  "2611.41809v1": {
+    "authors": [
+      "Lee Marom",
+      "Markus J. Buehler"
+    ],
+    "category": "cs.AI",
+    "summary": "Artificial intelligence (AI) is undergoing a transition from open-ended to formal mathematical reasoning. Can a similar transition be achieved in the physical sciences, where discovery also requires constructing, composing and testing representations of physical reality? Here we introduce FormalGen, a multi-agent framework that brings this paradigm to physics-driven design, applied to multiscale m",
+    "title": "FormalGen: Agentic formalization and verification of physical mechanisms for compositional design",
+    "url": "http://arxiv.org/abs/2611.41809v1"
+  },
+  "2611.41819v1": {
+    "authors": [
+      "Riccardo Zaccone",
+      "Avi Trost",
+      "Martín Bravo",
+      "Xinyang Xu",
+      "Alexander Yun"
+    ],
+    "category": "cs.AI",
+    "summary": "LLMs require a significant amount of resources during autoregressive generation, but not all tokens are equal. Token prediction is a task of varying difficulty, but monolithic architectures allocate the same compute regardless of the difficulty of prediction. Progressive inference, where representations are incrementally computed and refined as needed, can address this challenge. This has traditio",
+    "title": "Prefix-LM: Prefix-Invariant Transformers for Width-Adaptive Progressive Inference",
+    "url": "http://arxiv.org/abs/2611.41819v1"
+  },
+  "2611.41820v1": {
+    "authors": [
+      "Ke Zhang",
+      "Pengzhen Lin",
+      "Zhouxing Shi",
+      "Maziar Raissi"
+    ],
+    "category": "cs.AI",
+    "summary": "We describe our open-track entry in the Lean Refactor Arena, a general LLM agent harness for formal theorem proving and proof refactoring rather than a trained model: it applies to any Lean 4 proof (including Mathlib-based projects), and its prompts contain no proof techniques or content written for particular problems. A single open-weight LLM, Qwen3.8-Flash-Next in its FP8 release without fine-t",
+    "title": "A Self-Hosted, Time-Budgeted Agent for Lean Proof Refactoring with an Open-Weight Model",
+    "url": "http://arxiv.org/abs/2611.41820v1"
+  },
+  "2611.41823v1": {
+    "authors": [
+      "Mohammed Wattad",
+      "Tamir Shor",
+      "Alexander M. Bronstein"
+    ],
+    "category": "cs.AI",
+    "summary": "Adapting a pretrained denoiser to a new camera from four labeled pairs raises its mean PSNR but leaves many crops worse, and no label at deployment reveals which. Common controllers scale every correction by one shared amount, leaving harmed crops unprotected. We give each crop its own dose c, the fraction of the correction it receives. A dose harms a crop exactly when a hidden quantity, the align",
+    "title": "Shrink by the Tail, Cap by the Mean: Per-Crop Dosing for Few-Shot Denoiser Adaptation",
+    "url": "http://arxiv.org/abs/2611.41823v1"
+  },
+  "2611.41827v1": {
+    "authors": [
+      "Yifei Dong",
+      "Fengyi Wu",
+      "Yetong Sha",
+      "Lingdong Kong",
+      "Wei Chow"
+    ],
+    "category": "cs.AI",
+    "summary": "World models support decision-making by predicting the consequences of actions. In sequential action-then-observation generation, however, the action remains fixed as its imagined outcome unfolds, preventing emerging visual evidence from revising that decision. To address this, we introduce the Reciprocal World Model (RecWM), which enables planning and imagination to refine each other within a rol",
+    "title": "Reciprocal World Models: Mutual Refinement of Planning and Imagination",
+    "url": "http://arxiv.org/abs/2611.41827v1"
+  },
+  "2611.41836v1": {
+    "authors": [
+      "Stavros Anangou",
+      "Christoph Salge"
+    ],
+    "category": "cs.AI",
+    "summary": "As large language models (LLMs) and other AI systems are integrated into institutions, their individual behaviour no longer explains what they do collectively, whether political bots influence elections or pricing algorithms tacitly collude. Norms are a key ingredient for understanding and steering the emergent behaviour of AI and human-AI collectives, but existing definitions are poorly suited to",
+    "title": "In Search of Machine Normativity: Towards an Approach to Study Normativity in Large Language Models",
+    "url": "http://arxiv.org/abs/2611.41836v1"
+  },
+  "2611.41862v1": {
+    "authors": [
+      "Milad Aghajohari",
+      "Kamran Chitsaz",
+      "Sarath Chandar",
+      "Alessandro Sordoni",
+      "Michael Noukhovitch"
+    ],
+    "category": "cs.AI",
+    "summary": "Train-inference mismatch is a well-known problem that degrades reinforcement learning with verifiable rewards (RLVR) performance. This problem is currently framed as training the trainer with samples coming from an imperfect version of itself: a sampler optimized to meet some efficiency criteria. Therefore, current RLVR algorithms are designed to account for the discrepancy in the trainer's gradie",
+    "title": "Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards",
+    "url": "http://arxiv.org/abs/2611.41862v1"
+  },
+  "2611.41869v1": {
+    "authors": [
+      "Lyuxin David Zhang",
+      "Dan Roth",
+      "Tomer Wolfson"
+    ],
+    "category": "cs.AI",
+    "summary": "Language model-powered agents have become a popular approach to querying document corpora, providing users with easy access to vast amounts of data. However, prior work on agentic search has largely overlooked the problem of exhaustive search: identifying every relevant answer within a large-scale corpus. This setting is particularly important in high-stakes domains such as law and medicine, where",
+    "title": "MExAS: Measuring Exhaustive Agentic Search",
+    "url": "http://arxiv.org/abs/2611.41869v1"
+  },
+  "2611.41871v1": {
+    "authors": [
+      "Tobias Möltner",
+      "Peter Manzl",
+      "Sebastian Weyrer",
+      "Michael Pieber"
+    ],
+    "category": "cs.AI",
+    "summary": "Large language models (LLMs) can generate multibody simulation models from textual descriptions, but for complex mechanical systems these descriptions become lengthy and error-prone, whereas a sketch conveys the same mechanical system compactly. This study investigates whether Vision Language Models (VLMs) can generate physically correct multibody simulation code directly from sketches of mechanic",
+    "title": "Perception Before Simulation: Sketch-Based Generation of Multibody Simulation Code With Vision Language Models",
+    "url": "http://arxiv.org/abs/2611.41871v1"
+  },
+  "2611.41888v1": {
+    "authors": [
+      "Dengzhe Hou",
+      "Fangzhou Lin",
+      "Xueying Zhan",
+      "Kazunori D Yamada"
+    ],
+    "category": "cs.AI",
+    "summary": "In reinforcement learning, the form of the actions an agent can produce is usually specified before training. In this study, we developed YamRL, a general-purpose method for generating action spaces that learns through interaction with the environment which values to produce as actions. A recurrent neural network generates byte sequences, and a shared decoder converts them into values. The environ",
+    "title": "The Emergence of Action Spaces in Reinforcement Learning",
+    "url": "http://arxiv.org/abs/2611.41888v1"
+  },
+  "2611.41901v1": {
+    "authors": [
+      "Zisu Huang",
+      "Zicong Zhang",
+      "Jingwen Xu",
+      "Rui Wang",
+      "Yifan Yang"
+    ],
+    "category": "cs.AI",
+    "summary": "Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into new training data. For tool-using agents, sustaining this process is more difficult because the data are executable environments: each round must preserve a coherent and tight connection from observed behavior to training intent, executable realization, and realized learning outc",
+    "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+    "url": "http://arxiv.org/abs/2611.41901v1"
+  },
+  "2611.41906v1": {
+    "authors": [
+      "Hongyi Tao",
+      "Dingzhi Yu",
+      "Difan Zou",
+      "Lijun Zhang"
+    ],
+    "category": "cs.AI",
+    "summary": "Matrix-sign optimizers such as Muon show strong empirical gains in LLM pretraining, yet a theoretical explanation for their superiority over standard Stochastic Gradient Descent (SGD) remains elusive. A fundamental barrier is that under classical Euclidean smoothness and finite variance assumptions, SGD is already minimax optimal, leaving no room for any worst-case complexity improvement. We show ",
+    "title": "When and Why Muon Wins: A Complexity-Theoretic Separation from SGD",
+    "url": "http://arxiv.org/abs/2611.41906v1"
+  },
+  "2611.41908v1": {
+    "authors": [
+      "Xueyi Liu",
+      "Haozhe Cui",
+      "Xizhe Feng",
+      "He Wang",
+      "Li Yi"
+    ],
+    "category": "cs.AI",
+    "summary": "Simulation-trained policies can fail entirely on real robots when dexterous manipulation requires precisely timed forces and contact transitions, even after actuator, delay, and contact calibration. We present a three-stage framework that advances such policies from zero success to reliable execution across ten pen-spinning tasks spanning rapid motion, changing frictional contacts, and geometrical",
+    "title": "RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement",
+    "url": "http://arxiv.org/abs/2611.41908v1"
+  },
+  "2611.41910v1": {
+    "authors": [
+      "Chenchen Jing",
+      "Hongli Guo",
+      "Huarong Jia",
+      "Tianwei Bai",
+      "Che Sun"
+    ],
+    "category": "cs.AI",
+    "summary": "Multi-modal large language models (MLLMs) achieve strong vision-language reasoning ability but remain vulnerable to jailbreak attacks that exploit subtle cross-modal cues to bypass safety mechanisms. Detecting such attacks is difficult because harmful data are scarce and rapidly evolving, while detectors trained on known patterns often fail to generalize. In this paper, we cast multi-modal jailbre",
+    "title": "SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection",
+    "url": "http://arxiv.org/abs/2611.41910v1"
+  }
+}
