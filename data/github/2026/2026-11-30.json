@@ -1,0 +1,218 @@
+{
+  "Python": [
+    {
+      "created": "2026-11-26",
+      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "name": "gary23w/f-ck_data_brokers",
+      "stars": 3386,
+      "url": "https://github.com/gary23w/f-ck_data_brokers"
+    },
+    {
+      "created": "2026-11-27",
+      "description": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.",
+      "name": "quartzdev666/windows-pdf-editor",
+      "stars": 2131,
+      "url": "https://github.com/quartzdev666/windows-pdf-editor"
+    },
+    {
+      "created": "2026-11-29",
+      "description": "Free open-source Windows PDF editor to merge, split, rotate, crop, and rearrange PDF pages with an intuitive GUI.",
+      "name": "Nest5599/windows-pdf-editor",
+      "stars": 947,
+      "url": "https://github.com/Nest5599/windows-pdf-editor"
+    },
+    {
+      "created": "2026-11-29",
+      "description": "Free open-source multiworld game randomizer for Windows with multiplayer item sharing and cross-game adventures.",
+      "name": "Glyph209/multiworld-game-randomizer-windows",
+      "stars": 941,
+      "url": "https://github.com/Glyph209/multiworld-game-randomizer-windows"
+    },
+    {
+      "created": "2026-11-29",
+      "description": "Free open-source RimWorld mod manager for Windows with automatic mod sorting, load order management, and mod organization.",
+      "name": "Lab27682/rimworld-mod-manager-windows",
+      "stars": 925,
+      "url": "https://github.com/Lab27682/rimworld-mod-manager-windows"
+    },
+    {
+      "created": "2026-11-24",
+      "description": "Experimental Xbox Series compatibility runtime for Windows x64, built in Rust.",
+      "name": "stellarr-studio/kelvaroq",
+      "stars": 695,
+      "url": "https://github.com/stellarr-studio/kelvaroq"
+    },
+    {
+      "created": "2026-11-30",
+      "description": "NSP Box, NSP Box Download Free Windows x64, NSP Box Pro Portable Studio Setup, Nsp Box Emulator",
+      "name": "stonemillkeystone33/nsp-box-emulator-x64",
+      "stars": 686,
+      "url": "https://github.com/stonemillkeystone33/nsp-box-emulator-x64"
+    },
+    {
+      "created": "2026-11-30",
+      "description": "Pro Tools Audio, Pro Tools Audio Windows, Pro Tools Audio, Pro Tools",
+      "name": "oatraven/pro-tools-audio-x64",
+      "stars": 675,
+      "url": "https://github.com/oatraven/pro-tools-audio-x64"
+    },
+    {
+      "created": "2026-11-25",
+      "description": "Recursive Self Improving Loopers: Autonomous Multi-Generation Recursive Self-Improvement (SelfWrite) & Banach Fixed-Point Alignment for Looped MoE Transformers",
+      "name": "eelbaz/Recursive-Self-Improving-Loopers",
+      "stars": 630,
+      "url": "https://github.com/eelbaz/Recursive-Self-Improving-Loopers"
+    },
+    {
+      "created": "2026-11-30",
+      "description": "Gemma 3, Gemma 3 Download Free Windows x64, Gemma 3 Pro Portable Setup Studio Edition, Gemma 3 Local AI",
+      "name": "chunkbuffer/gemma-3-local-ai-win64",
+      "stars": 619,
+      "url": "https://github.com/chunkbuffer/gemma-3-local-ai-win64"
+    }
+  ],
+  "Swift": [
+    {
+      "created": "2026-11-25",
+      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+      "name": "Reukix/Reloc",
+      "stars": 4282,
+      "url": "https://github.com/Reukix/Reloc"
+    },
+    {
+      "created": "2026-11-30",
+      "description": "Safe, open-source Swift SDK, macOS CLI, and wire protocol spec for Fujifilm X-series cameras (USB C1-C7 slots, BLE backup, Wi-Fi import, in-camera RAW conversion)",
+      "name": "maam00/fujikit",
+      "stars": 173,
+      "url": "https://github.com/maam00/fujikit"
+    },
+    {
+      "created": "2026-11-24",
+      "description": "Lightweight menu bar manager for macOS 27",
+      "name": "stepn1k/CapyBar",
+      "stars": 151,
+      "url": "https://github.com/stepn1k/CapyBar"
+    },
+    {
+      "created": "2026-11-24",
+      "description": "Mac app that shows the USB-C link speed next to the port when you plug in",
+      "name": "diegobruegger-prog/cablepeek",
+      "stars": 128,
+      "url": "https://github.com/diegobruegger-prog/cablepeek"
+    },
+    {
+      "created": "2026-11-24",
+      "description": "Native iOS/iPadOS & macOS SSH client with Ghostty terminal, live telemetry charts, SFTP, iCloud sync, and AI Fleet Assistant (forked from missuo/tamio)",
+      "name": "zxfccmm4/tamio",
+      "stars": 94,
+      "url": "https://github.com/zxfccmm4/tamio"
+    },
+    {
+      "created": "2026-11-29",
+      "description": "",
+      "name": "odilovicc/peek",
+      "stars": 89,
+      "url": "https://github.com/odilovicc/peek"
+    },
+    {
+      "created": "2026-11-24",
+      "description": "Verso for Immich: a native app for your Immich library on the iPhone, the iPad, the Apple TV, the Mac and Linux, with phone backup and the library as a drive in Files or Finder. Unofficial.",
+      "name": "jakobhviid/verso",
+      "stars": 85,
+      "url": "https://github.com/jakobhviid/verso"
+    },
+    {
+      "created": "2026-11-27",
+      "description": "Ultra-realistic rain on a misted window pane - a native, Metal-powered screen saver for macOS 26+.",
+      "name": "mariuszostrowski/rain",
+      "stars": 82,
+      "url": "https://github.com/mariuszostrowski/rain"
+    },
+    {
+      "created": "2026-11-27",
+      "description": "wloc iOS 源码（AGPL-3.0）：模拟本机定位，供 App 开发与测试使用",
+      "name": "ios151/wloc-ios-source",
+      "stars": 63,
+      "url": "https://github.com/ios151/wloc-ios-source"
+    },
+    {
+      "created": "2026-11-24",
+      "description": "Apple-inspired audio spectrum visualization for Swift and Web.",
+      "name": "kmgcc/apple-like-waves",
+      "stars": 57,
+      "url": "https://github.com/kmgcc/apple-like-waves"
+    }
+  ],
+  "Zig": [
+    {
+      "created": "2026-11-29",
+      "description": "oi coding agent",
+      "name": "egoist/oi",
+      "stars": 85,
+      "url": "https://github.com/egoist/oi"
+    },
+    {
+      "created": "2026-11-26",
+      "description": "Zero-copy shared-memory pub/sub for Zig, modelled on iceoryx2's architecture. 34 ns one-way on a shared core, ~100 ns across cores.",
+      "name": "5usu/zig-iceoryx",
+      "stars": 25,
+      "url": "https://github.com/5usu/zig-iceoryx"
+    },
+    {
+      "created": "2026-11-29",
+      "description": "alternative radmin client for linux and windows",
+      "name": "RshaCuDeVidro/larperRadmin",
+      "stars": 14,
+      "url": "https://github.com/RshaCuDeVidro/larperRadmin"
+    },
+    {
+      "created": "2026-11-29",
+      "description": "",
+      "name": "acidicoala/smoke",
+      "stars": 12,
+      "url": "https://github.com/acidicoala/smoke"
+    },
+    {
+      "created": "2026-11-24",
+      "description": "TF-Rewind (TensorFold Research): Exact checkpoint-free arbitrary-boundary state rewind for hybrid linear-attention LLMs (Qwen3.5/3.8, Gated DeltaNet) + bare-Metal Zig/Metal engine.",
+      "name": "ashhart/tf-rewind",
+      "stars": 7,
+      "url": "https://github.com/ashhart/tf-rewind"
+    },
+    {
+      "created": "2026-11-25",
+      "description": "Full GLM-5.3 (mlx-community 4-bit) on one Apple M5 Ultra with TensorFold: glm_ax Metal family + MTP speculative decoding",
+      "name": "drowzeys/keys-Apple-M5U-TF-Full-GLM5.3-MLX-4bit",
+      "stars": 7,
+      "url": "https://github.com/drowzeys/keys-Apple-M5U-TF-Full-GLM5.3-MLX-4bit"
+    },
+    {
+      "created": "2026-11-27",
+      "description": "A browser treemap UI for du, about 10x faster",
+      "name": "calvinalkan/diskview",
+      "stars": 4,
+      "url": "https://github.com/calvinalkan/diskview"
+    },
+    {
+      "created": "2026-11-28",
+      "description": "",
+      "name": "A1ZES/OceanLens",
+      "stars": 4,
+      "url": "https://github.com/A1ZES/OceanLens"
+    },
+    {
+      "created": "2026-11-26",
+      "description": "Rex sessions in a web browser",
+      "name": "lexlapax/rweb",
+      "stars": 4,
+      "url": "https://github.com/lexlapax/rweb"
+    },
+    {
+      "created": "2026-11-27",
+      "description": "A local Pomodoro timer for Linux.",
+      "name": "nuggocto/kelou",
+      "stars": 3,
+      "url": "https://github.com/nuggocto/kelou"
+    }
+  ]
+}
