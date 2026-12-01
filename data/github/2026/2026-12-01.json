@@ -1,0 +1,74 @@
+{
+  "Swift": [
+    {
+      "created": "2026-11-25",
+      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+      "name": "Reukix/Reloc",
+      "stars": 4324,
+      "url": "https://github.com/Reukix/Reloc"
+    },
+    {
+      "created": "2026-11-30",
+      "description": "Safe, open-source Swift SDK, macOS CLI, and wire protocol spec for Fujifilm X-series cameras (USB C1-C7 slots, BLE backup, Wi-Fi import, in-camera RAW conversion)",
+      "name": "maam00/fujikit",
+      "stars": 185,
+      "url": "https://github.com/maam00/fujikit"
+    },
+    {
+      "created": "2026-11-29",
+      "description": "",
+      "name": "odilovicc/peek",
+      "stars": 89,
+      "url": "https://github.com/odilovicc/peek"
+    },
+    {
+      "created": "2026-11-27",
+      "description": "Ultra-realistic rain on a misted window pane - a native, Metal-powered screen saver for macOS 26+.",
+      "name": "mariuszostrowski/rain",
+      "stars": 83,
+      "url": "https://github.com/mariuszostrowski/rain"
+    },
+    {
+      "created": "2026-11-27",
+      "description": "wloc iOS 源码（AGPL-3.0）：模拟本机定位，供 App 开发与测试使用",
+      "name": "ios151/wloc-ios-source",
+      "stars": 63,
+      "url": "https://github.com/ios151/wloc-ios-source"
+    },
+    {
+      "created": "2026-11-27",
+      "description": "Native Windows 11 File Explorer for macOS — Swift & AppKit, real Cut & Paste, direct-input address bar, 7z/ZIP browser, Dual-Pane, 20 languages",
+      "name": "iebb/arbor",
+      "stars": 43,
+      "url": "https://github.com/iebb/arbor"
+    },
+    {
+      "created": "2026-11-28",
+      "description": "Render Effect UI components in native SwiftUI apps on macOS and iOS. Successor to Effect AppKit.",
+      "name": "tanvesh01/effect-swiftui",
+      "stars": 40,
+      "url": "https://github.com/tanvesh01/effect-swiftui"
+    },
+    {
+      "created": "2026-11-26",
+      "description": "",
+      "name": "AsrielXuwu/swift-c001apk",
+      "stars": 38,
+      "url": "https://github.com/AsrielXuwu/swift-c001apk"
+    },
+    {
+      "created": "2026-11-25",
+      "description": "Talk to your Mac. Claude does the work. A macOS voice assistant that runs on your Claude subscription.",
+      "name": "mehulmpt/bol",
+      "stars": 35,
+      "url": "https://github.com/mehulmpt/bol"
+    },
+    {
+      "created": "2026-11-29",
+      "description": "免费开源的 macOS 截图与标注工具",
+      "name": "r0eXpeR/Jiemo",
+      "stars": 34,
+      "url": "https://github.com/r0eXpeR/Jiemo"
+    }
+  ]
+}
