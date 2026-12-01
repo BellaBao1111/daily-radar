@@ -1,4 +1,178 @@
 {
+  "2611.40473v1": {
+    "authors": [
+      "Ramtin Tabatabaei",
+      "Vassilis Kostakos",
+      "Wafa Johal"
+    ],
+    "category": "cs.HC",
+    "summary": "In human-robot collaboration, repeated failures are inevitable and can undermine trust and perceptions of robot intelligence. While some failures severely disrupt tasks and others are relatively benign, their cumulative impact on trust is not clearly understood. We investigated whether users perceive repeated failures of the same type differently from varied failures, and how robot awareness of it",
+    "title": "Oops, I Did It Again (But I Know It): Robot Failure Consistency and Awareness in Human-Robot Collaboration",
+    "url": "http://arxiv.org/abs/2611.40473v1"
+  },
+  "2611.40513v1": {
+    "authors": [
+      "Yan Zhang",
+      "Jarrod Knibbe",
+      "Jorge Goncalves",
+      "Wafa Johal"
+    ],
+    "category": "cs.HC",
+    "summary": "Effective human-robot collaboration depends critically on communication. Current robot design often places the communicative work, e.g. grounding (establishing mutual understanding and repairing misunderstandings), on the robot, reflecting a seemingly human-centred goal of minimising human effort. Research on human-human teams, however, suggests that communication is a shared accomplishment, raisi",
+    "title": "Grounding and Communication Effort in Human-Robot Collaboration: The Influence of Robot Response Strategies",
+    "url": "http://arxiv.org/abs/2611.40513v1"
+  },
+  "2611.40523v1": {
+    "authors": [
+      "Chanyeong Lim",
+      "Sumin Lee",
+      "Eunji Lee",
+      "Hyuk-Jae Lee",
+      "Nam-Joon Kim"
+    ],
+    "category": "cs.HC",
+    "summary": "Interactive video world models generate explorable scenes under real-time camera and text control. Following an authored story in these worlds requires control over which scene comes next and when the transition occurs. We present SCAPE, which guides an interactive video world through an authored story using a story graph and visual condition checks. From a short story text, SCAPE generates the gr",
+    "title": "SCAPE: Condition-Checked Story Graphs for Interactive Video World Models",
+    "url": "http://arxiv.org/abs/2611.40523v1"
+  },
+  "2611.40717v1": {
+    "authors": [
+      "Niklas Elmqvist",
+      "Peter W. S. Butcher",
+      "Panagiotis D. Ritsos"
+    ],
+    "category": "cs.HC",
+    "summary": "Visualization designers who move from the desktop to mobile, immersive, and situated settings are greeted by a bewildering array of new platforms, technologies, and terminology. Knowledge for designing these applications is scattered across virtual reality, augmented reality, and mobile computing. We address this gap with a pattern language of 13 design patterns for ubiquitous analytics. The langu",
+    "title": "Design Patterns for Ubiquitous, Immersive, and Situated Analytics",
+    "url": "http://arxiv.org/abs/2611.40717v1"
+  },
+  "2611.40748v1": {
+    "authors": [
+      "Olivier Las Vergnas"
+    ],
+    "category": "cs.HC",
+    "summary": "When post hoc AI-text detectors are used to assess intellectual work, the issue is not merely the reliability of their classifications but the relevance of the conception of text production underlying their use. This article argues that this conception, centred on textual provenance, is already obsolete as a general framework for understanding human-LLM collaboration. Drawing on a previously devel",
+    "title": "Claiming to Detect AI-Written Texts: An Already Obsolete Conception of Working with LLMs? -Extended Bilingual Research Edition (L'Esprit d'Archim{è}de, 2026, 16)",
+    "url": "http://arxiv.org/abs/2611.40748v1"
+  },
+  "2611.40840v1": {
+    "authors": [
+      "Maja Jønck Hjuler",
+      "Tuyet Katie Nhi Tran",
+      "Laurianne Sitbon"
+    ],
+    "category": "cs.HC",
+    "summary": "With the rapid advancement of Large Language Models (LLMs), LLM-generated text is increasingly being used as input for speech synthesis, yet little is known about its listenability compared to other linguistic registers. This paper presents a preliminary study of listenability across conversational, formal written, simplified written, and LLM-generated registers in terms of listener effort and com",
+    "title": "Listenability of Synthetic Speech: On the Effect of Linguistic Registers in Text-to-Speech Input",
+    "url": "http://arxiv.org/abs/2611.40840v1"
+  },
+  "2611.41099v1": {
+    "authors": [
+      "Romain Lacombe"
+    ],
+    "category": "cs.HC",
+    "summary": "Preparing for an ultratrail race is a months-long experiment in physiological adaptation. Training decisions must account for long-term goals, fitness gains, short-term fatigue, recovery, illness, weather, and physiological data uncertainty, with significant consequences for athlete health. We present Switchback, an open-source agent system that combines a structured constitution, user-owned memor",
+    "title": "Switchback: A Long-Horizon Agent System for Ultrarunning Training",
+    "url": "http://arxiv.org/abs/2611.41099v1"
+  },
+  "2611.41283v1": {
+    "authors": [
+      "Abu Jafar Saifullah",
+      "Tasmia Zerin",
+      "Zerina Begum",
+      "Kazi Sakib"
+    ],
+    "category": "cs.HC",
+    "summary": "Despite websites becoming integral to daily life, most of them are inaccessible to people with disabilities. While automated techniques exist to detect accessibility violations, prior work primarily relies on static analysis of HTML, CSS, and JavaScript. This analysis fails to determine violations which require live browser interaction. Several violations under the WCAG 2.4 focus-behavior Success ",
+    "title": "NavA11y: A Dynamic Analysis Approach for WCAG 2.4 Focus-Behavior Evaluation",
+    "url": "http://arxiv.org/abs/2611.41283v1"
+  },
+  "2611.41302v1": {
+    "authors": [
+      "Morgan Veyret",
+      "Quentin Brabant",
+      "G. Charbel N. Kindji",
+      "Lina Rojas-Barahona"
+    ],
+    "category": "cs.HC",
+    "summary": "We study the ability of fine-tuned small language models (SLMs) to simulate both realistic customer turns and entire conversations in a technical support messaging setting. To this end, we conduct experiments on a real customer-assistant conversations dataset, training SLM-based simulators from different families. We evaluate the simulators at both the turn and conversation levels, via a variety o",
+    "title": "Evaluating Customer Simulators: How Well Do They Mimic Humans?",
+    "url": "http://arxiv.org/abs/2611.41302v1"
+  },
+  "2611.41383v1": {
+    "authors": [
+      "Owais Aijaz",
+      "Nikhil Ranjan",
+      "Ahmer Tabassum",
+      "Amish Gupta",
+      "Abhyuday Prasad"
+    ],
+    "category": "cs.HC",
+    "summary": "Phone-use agents now reach 98% on AndroidWorld and 82% on MobileWorld's GUI tasks, yet the best model we test solves 10.5% of everyday multi-app tasks. We introduce PhoneBench, a benchmark of everyday phone requests on thirteen apps in an Android emulator, including self-hosted open-source stand-ins for Slack, X, Reddit, Instagram, Spotify and Google Drive. Its leaderboard split, PhoneBench-Hard (",
+    "title": "PhoneBench: Phone Agents Ace Existing Benchmarks but Fail Everyday Tasks",
+    "url": "http://arxiv.org/abs/2611.41383v1"
+  },
+  "2611.41402v1": {
+    "authors": [
+      "Wazeer Zulfikar",
+      "Sally Ahmed",
+      "Manasi Vaidya",
+      "Samarth KJ",
+      "Pattie Maes"
+    ],
+    "category": "cs.HC",
+    "summary": "Always-on wearable AI can support older adults' memory, but its continuous presence raises the question of when such support is worth its social and behavioral costs. We deployed Memoro 2, an always-on, audio-based AI memory agent, as a technology probe with 10 older adults aged 60 to 86 for 10 days in their own contexts. Memoro 2 supports memory through on-demand recall of past conversations, pro",
+    "title": "Always-On, But Worth It? How Older Adults Use a Wearable AI Memory Agent in Daily Life",
+    "url": "http://arxiv.org/abs/2611.41402v1"
+  },
+  "2611.41574v1": {
+    "authors": [
+      "Zhiyuan Lai",
+      "Wanxin Ran",
+      "Pu Yan",
+      "Zhouhan Chen"
+    ],
+    "category": "cs.HC",
+    "summary": "Public engagement with generative artificial intelligence (GenAI) combines widespread adoption with cautious evaluation, yet existing measures differ in what they conceptualize as trust. This study develops and evaluates a measure of public trust in GenAI in China and situates individual trust judgments within broader public discourse. Using a multistage mixed-methods design, we refined a literatu",
+    "title": "Public trust in generative artificial intelligence in China: A mixed-methods scale development and validation study",
+    "url": "http://arxiv.org/abs/2611.41574v1"
+  },
+  "2611.41597v1": {
+    "authors": [
+      "Swethasree Sribabu",
+      "Vishnu Raj",
+      "Gouthaman KV",
+      "Manivannan Muniyandi"
+    ],
+    "category": "cs.HC",
+    "summary": "A face-tracking headset already measures facial movement while a person watches, so a film could respond to its viewer without asking. We present FRAME VR, a face-responsive film system that runs entirely on a standalone virtual reality headset. At each cut, a per-viewer rule compares the viewer's nose wrinkling and upper-lip raising with their own resting face and chooses the next scene from thos",
+    "title": "FRAME VR: Facial-Reaction-Adaptive Movie Engine in VR",
+    "url": "http://arxiv.org/abs/2611.41597v1"
+  },
+  "2611.41631v1": {
+    "authors": [
+      "Daniel J. Noh",
+      "Luis Morales-Navarro",
+      "Yasmin B. Kafai"
+    ],
+    "category": "cs.HC",
+    "summary": "A Markov chain is a process that describes the probability of a future event based on the most recent event or sequence of events. Despite the foundational role of Markov chains in probabilistic modeling, now particularly relevant given the heightened attention towards generative language models, few efforts have addressed how young people can learn about them. Building on traditions of developing",
+    "title": "What Comes Next? Teens Learning About and Designing Markov Chains Through Unplugged AI Activities",
+    "url": "http://arxiv.org/abs/2611.41631v1"
+  },
+  "2611.41806v1": {
+    "authors": [
+      "Alessandra Luz",
+      "David Ledo",
+      "Qian Zhou",
+      "Frederik Brudy",
+      "Daniele Grandi"
+    ],
+    "category": "cs.HC",
+    "summary": "Creative processes encompass decision-driven factors and activities when making products or experiences. Throughout this process, \"Design Intent\" comes up as a common, yet nebulous, term to describe and assess this process. However, given the multifaceted nature of design intent, prior definitions are disjointed -- even implicit -- across many disciplines. Moreover, none portray direct accounts fr",
+    "title": "Towards Decoding Design Intent: Exploring Design Intent from Creative Practitioners' Perspective",
+    "url": "http://arxiv.org/abs/2611.41806v1"
+  },
   "2611.41807v1": {
     "authors": [
       "Dimitrios Andreakis",
