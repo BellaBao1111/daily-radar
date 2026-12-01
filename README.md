@@ -4,10 +4,11 @@ A small bot that keeps a daily log of what is happening in tech: the Hacker News
 front page, fast-rising new GitHub repositories, and fresh arXiv papers. Each run
 picks a random subset of sources, so coverage varies from day to day.
 
-**21** daily digests so far · snapshots: hn 14, github 15, arxiv 17
+**22** daily digests so far · snapshots: hn 15, github 16, arxiv 18
 
 ## Recent digests
 
+- [2026-12-01](digests/2026/2026-12-01.md)
 - [2026-11-30](digests/2026/2026-11-30.md)
 - [2026-11-29](digests/2026/2026-11-29.md)
 - [2026-11-28](digests/2026/2026-11-28.md)
@@ -21,11 +22,10 @@ picks a random subset of sources, so coverage varies from day to day.
 - [2026-11-20](digests/2026/2026-11-20.md)
 - [2026-11-19](digests/2026/2026-11-19.md)
 - [2026-11-18](digests/2026/2026-11-18.md)
-- [2026-11-17](digests/2026/2026-11-17.md)
 
 ## Trending on Hacker News this week
 
-`one` ×6 · `google` ×5 · `nvidia` ×5 · `anthropic` ×5 · `security` ×5 · `shit` ×5 · `running` ×4 · `over` ×4 · `all` ×4 · `own` ×4 · `agent` ×4 · `servers` ×4 · `without` ×4 · `send` ×4 · `first` ×4
+`one` ×6 · `linux` ×5 · `nvidia` ×5 · `agent` ×5 · `anthropic` ×5 · `google` ×5 · `shit` ×5 · `faster` ×4 · `pdf` ×4 · `over` ×4 · `all` ×4 · `browser` ×4 · `security` ×4 · `holy` ×4 · `interactive` ×3
 
 ## How it works
 
