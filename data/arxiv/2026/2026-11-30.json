@@ -1,0 +1,170 @@
+{
+  "2611.40409v1": {
+    "authors": [
+      "Ali Vakilian"
+    ],
+    "category": "cs.LG",
+    "summary": "In pairwise fair clustering, the input points are partitioned into $\\ell$ protected groups, and a clustering is called fair only if, inside every cluster, no group dominates any other group by more than a factor $t$: the number of points of any group is at most $t$ times the number of points of any other. We study algorithms that never violate this constraint and approximate the clustering cost. F",
+    "title": "Tight Approximations for Pairwise Fair Clustering via Scalar Repair on Tree Embeddings",
+    "url": "http://arxiv.org/abs/2611.40409v1"
+  },
+  "2611.40412v1": {
+    "authors": [
+      "Sowmya Bhatraju",
+      "Pavan Ghantasala",
+      "Yu Lin Tai",
+      "Ashutosh Porwal",
+      "Swati Srivastava"
+    ],
+    "category": "cs.LG",
+    "summary": "This paper aims to improve inventory management and assortment planning of a national retailer through reliable and efficient sales forecasting. It builds on the \"bottoms-up approach\" model currently used by the company by creating a robust regression model with optimal interaction terms, feature engineering, and hyper-parameter tuning using high-performance computing. Exploratory data analysis wa",
+    "title": "Sales Forecasting Using High-Performance Computing",
+    "url": "http://arxiv.org/abs/2611.40412v1"
+  },
+  "2611.40416v1": {
+    "authors": [
+      "Jihun Hamm",
+      "Yunbei Zhang"
+    ],
+    "category": "cs.LG",
+    "summary": "Language-model systems can self-improve by rewriting their own answers, prompts or contexts from feedback, while a rule decides which rewrite is deployed. Existing loops differ in that rule, and few rules come with a guarantee about what they deploy. We present a unified model, TAME, that covers most of them: a {proposer} is any procedure, from one edit to a whole run of an optimizer, and an {acce",
+    "title": "TAME: A Unified Acceptance Model for Self-Improvement Loops with Statistical Guarantees",
+    "url": "http://arxiv.org/abs/2611.40416v1"
+  },
+  "2611.40422v1": {
+    "authors": [
+      "Do Gyeong Han",
+      "Hyungrok Do"
+    ],
+    "category": "cs.LG",
+    "summary": "In clustered survival data, the hazard depends on patient characteristics and on the cluster, such as the treating center, and differences between clusters can change over follow-up. Existing methods typically describe the cluster effect by a time-constant frailty or by a separate baseline hazard for each cluster. These approaches have two major limitations: i) a time-constant effect does not desc",
+    "title": "Nonparametric Continuous-Time Neural Hazard Estimation under Heterogeneous Cluster Specific Effects",
+    "url": "http://arxiv.org/abs/2611.40422v1"
+  },
+  "2611.40429v1": {
+    "authors": [
+      "Gunwook Nam",
+      "Gaeun Sun",
+      "Yousung Jung"
+    ],
+    "category": "cs.LG",
+    "summary": "Molecular strings interface chemical structures with large language models (LLMs), yet the features supporting molecular reasoning remain unclear. We propose two design principles: unit-query alignment, whereby units correspond to queried chemical concepts, and representational locality, whereby structural edits remain local in the string. We instantiate both in LAUGHS, a hierarchy of named moieti",
+    "title": "Molecular Strings for LLM Reasoning: Unit-Query Alignment and Representational Locality as Design Principles",
+    "url": "http://arxiv.org/abs/2611.40429v1"
+  },
+  "2611.40439v1": {
+    "authors": [
+      "Jingyue Cong",
+      "Andy Song",
+      "Alexis Horde-Vo",
+      "Kai Wei",
+      "Li Shen"
+    ],
+    "category": "cs.LG",
+    "summary": "LLM unlearning is often implemented by assigning surrogate targets, such as refusal, uniformity, or likelihood suppression, to forget-related prompts. We argue that this surrogate assignment view is misaligned with the counterfactual goal of unlearning: recovering the retain-only predictive posterior. This mismatch is especially problematic in mixed-evidence regimes, where a response may be associ",
+    "title": "What Should Remain After Forgetting? Rethinking LLM Unlearning as Predictive Posterior Correction",
+    "url": "http://arxiv.org/abs/2611.40439v1"
+  },
+  "2611.40442v1": {
+    "authors": [
+      "Chirag Vashist",
+      "Vaibhav Santhosh",
+      "Tristan Engst",
+      "Yanshu Zhang",
+      "Ke Li"
+    ],
+    "category": "cs.LG",
+    "summary": "Evaluation metrics decide which image generative models are judged better, yet widely used metrics are either uninformative or unreliable. Generative performance should be evaluated across two separate axes: the realism of the generated samples and their coverage of the real distribution. Most popular metrics, like FID and $\\text{FD}_{\\text{DINOv2}}$, report a single symmetric score that conflates",
+    "title": "The Fault in Our Metrics: Revisiting Generative Model Evaluation with Chamfer Distance",
+    "url": "http://arxiv.org/abs/2611.40442v1"
+  },
+  "2611.40448v1": {
+    "authors": [
+      "Yifei Yuan",
+      "Xianlian Zhou"
+    ],
+    "category": "cs.LG",
+    "summary": "Generalist motion-tracking policies trained on hundreds of hours of motion capture reproduce diverse human movements with humanoid robots and torque-driven characters. However, extending this capability to musculoskeletal models remains costly because of their more complex joint structures and muscle geometry, together with the need to control hundreds of redundant muscles. We present Myodyssey, a",
+    "title": "Myodyssey: A Muscle-Driven Motion Generalist Trained through a Differentiable Musculoskeletal World Model",
+    "url": "http://arxiv.org/abs/2611.40448v1"
+  },
+  "2611.40453v1": {
+    "authors": [
+      "Duy Tran Thanh",
+      "Thien-Phuc Doan",
+      "Long Nguyen-Vu",
+      "Ngo Tan Vu Khanh"
+    ],
+    "category": "cs.LG",
+    "summary": "Vision-language-action (VLA) policies achieve strong results in robot manipulation. Their size makes deployment on robot hardware costly, so they are pruned. Current methods select the components to remove with importance scores borrowed from language-model pruning. These scores are computed without running the policy. They can select components that the closed-loop policy cannot run without. One ",
+    "title": "PruneCheck: Closed-Loop Selection for Safe Pruning of Vision-Language-Action Policies",
+    "url": "http://arxiv.org/abs/2611.40453v1"
+  },
+  "2611.40458v1": {
+    "authors": [
+      "Min-Young Yu",
+      "Hanul Kim"
+    ],
+    "category": "cs.LG",
+    "summary": "Communication barriers between site managers and a growing foreign workforce are a serious safety risk on construction sites. General-purpose translation applications misread construction-specific terminology, including Japanese-derived site slang, and such errors can become a latent cause of serious accidents. We propose a real-time, domain-specific translation system that combines a small langua",
+    "title": "Enhancing sLLM Translation for the Construction Domain via Fine-tuning and Retrieval-Augmented Generation",
+    "url": "http://arxiv.org/abs/2611.40458v1"
+  },
+  "2611.40477v1": {
+    "authors": [
+      "Yusuke Ozaki",
+      "Chong Liu"
+    ],
+    "category": "cs.LG",
+    "summary": "The Piyavskii-Shubert (PS) algorithm is a classical method for optimizing functions with Lipschitz constant $L$, but the order of the cumulative regret that it attains in Lipschitz bandits is not well understood. We analyze the cumulative regret of the PS algorithm and of its extension to noisy observations in the original space of input dimension $d$. In the noiseless setting, we show for every $",
+    "title": "Cumulative Regret Analysis of the Piyavskii-Shubert Algorithm in Lipschitz Bandits",
+    "url": "http://arxiv.org/abs/2611.40477v1"
+  },
+  "2611.40483v1": {
+    "authors": [
+      "Anirudh Sriram",
+      "Kabir Nagrecha",
+      "Athena Gao"
+    ],
+    "category": "cs.LG",
+    "summary": "Enterprise transformation work depends on facts that exist only inside one organization, so a strong general model can still fail at it. We introduce TILES, a 42-task benchmark of enterprise-transformation work in which every task is labeled by where its answer can come from: only the customer's systems (contamination-proof), public ERP knowledge (public), or the prompt alone (control). We measure",
+    "title": "TILES: Measuring What Enterprise Context Adds to Frontier Models on Enterprise Transformation Tasks",
+    "url": "http://arxiv.org/abs/2611.40483v1"
+  },
+  "2611.40488v1": {
+    "authors": [
+      "Kaige Liu",
+      "Wentao Dong",
+      "Kangning Yin",
+      "Yiming Sun",
+      "Yang Tang"
+    ],
+    "category": "cs.LG",
+    "summary": "High-dynamic robot-to-robot interaction, exemplified by boxing, remains a major challenge for fully autonomous humanoid operation. Existing adversarial policies are typically learned via self-play on a single humanoid embodiment. Although this paradigm has made significant progress, extending such capabilities to cross-embodiment scenarios remains an open challenge due to the diverse morphologies ",
+    "title": "X-Box: Hierarchical Cross-Embodiment Boxing for Humanoid Robots",
+    "url": "http://arxiv.org/abs/2611.40488v1"
+  },
+  "2611.40496v1": {
+    "authors": [
+      "Mengyao An",
+      "Haiping Huang"
+    ],
+    "category": "cs.LG",
+    "summary": "The next-token prediction ability of self-attention-based transformer is studied by using statistical mechanics and random matrix theory. Our study constructs an exact theory of free energy, state equation, and test-error scaling behavior in both finite and infinite context-length settings. In particular, a double descent phenomenon is revealed for zero-temperature learning, suggesting that the da",
+    "title": "Exact theory of next-token prediction",
+    "url": "http://arxiv.org/abs/2611.40496v1"
+  },
+  "2611.40499v1": {
+    "authors": [
+      "Yang Shen",
+      "Kavi Dey",
+      "Sam Hadden",
+      "Kathryn Volk",
+      "Daniel Tamayo"
+    ],
+    "category": "cs.LG",
+    "summary": "While fragments from asteroid collisions are born on nearly identical orbits, their shared eccentricity and inclination oscillations get out of phase with one another over time. This scrambling makes it hard to identify which fragments belong to the same collisional family when making observations at the present day. A powerful tool for overcoming this problem is the calculation of proper orbital ",
+    "title": "A machine learning model to predict proper orbital elements for main-belt asteroid family classification",
+    "url": "http://arxiv.org/abs/2611.40499v1"
+  }
+}
