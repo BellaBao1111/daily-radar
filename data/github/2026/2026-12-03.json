@@ -1,0 +1,218 @@
+{
+  "Go": [
+    {
+      "created": "2026-11-28",
+      "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+      "name": "Nwflower/Reims-Go",
+      "stars": 2005,
+      "url": "https://github.com/Nwflower/Reims-Go"
+    },
+    {
+      "created": "2026-11-30",
+      "description": "去你妈的限速，百度网盘不限速下载！",
+      "name": "Futureppo/fuck_baidunetdisk",
+      "stars": 753,
+      "url": "https://github.com/Futureppo/fuck_baidunetdisk"
+    },
+    {
+      "created": "2026-11-27",
+      "description": "A Kubernetes cluster whose nodes are browser tabs",
+      "name": "fzakaria/tabernetes",
+      "stars": 350,
+      "url": "https://github.com/fzakaria/tabernetes"
+    },
+    {
+      "created": "2026-11-27",
+      "description": "Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tools and a live console",
+      "name": "CodeGeek04/agent-desktop-fleet",
+      "stars": 254,
+      "url": "https://github.com/CodeGeek04/agent-desktop-fleet"
+    },
+    {
+      "created": "2026-11-30",
+      "description": "A fast, lightweight code editor rendered purely in native Go (no WebView) for macOS, Windows and Linux, with built-in LSP, Git graph, Markdown preview and terminal. | 基于纯 Go 原生渲染、无 WebView 的轻量极速跨平台代码编",
+      "name": "Licoy/huncrow",
+      "stars": 146,
+      "url": "https://github.com/Licoy/huncrow"
+    },
+    {
+      "created": "2026-12-01",
+      "description": "Turn a Raspberry Pi into a WiFi access point that sends everything through a VPN. Web panel, kill switch, Double VPN.",
+      "name": "rohamrajabzadeh/raspberry-vpn",
+      "stars": 144,
+      "url": "https://github.com/rohamrajabzadeh/raspberry-vpn"
+    },
+    {
+      "created": "2026-11-27",
+      "description": "git worktree, but copy-on-write on APFS, btrfs and XFS.",
+      "name": "dwisiswant0/git-coworktree",
+      "stars": 136,
+      "url": "https://github.com/dwisiswant0/git-coworktree"
+    },
+    {
+      "created": "2026-11-29",
+      "description": "BYOM / BYOK for Google Antigravity — add custom OpenAI-compatible & Anthropic models (OpenRouter, DeepSeek, Ollama, vLLM) to the model picker and Executor slot, side-by-side with native Gemini/Claude/",
+      "name": "minhdevtry/agy-byom",
+      "stars": 121,
+      "url": "https://github.com/minhdevtry/agy-byom"
+    },
+    {
+      "created": "2026-11-29",
+      "description": "Self-hosted homelab discovery: a live network map down to the switch port, racks, change tracking, service checks, health, backups and alerts. One self-contained binary.",
+      "name": "Bestbow35/rackward",
+      "stars": 65,
+      "url": "https://github.com/Bestbow35/rackward"
+    },
+    {
+      "created": "2026-11-28",
+      "description": "在线版本REA，基于DSH+REA",
+      "name": "wquguru/rea-anything",
+      "stars": 55,
+      "url": "https://github.com/wquguru/rea-anything"
+    }
+  ],
+  "Swift": [
+    {
+      "created": "2026-11-30",
+      "description": "Unofficial, open-source Swift SDK, macOS CLI, and wire protocol spec for Fujifilm X-series cameras (USB C1-C7 slots, BLE backup, Wi-Fi import, in-camera RAW conversion). Not affiliated with FUJIFILM.",
+      "name": "maam00/fujikit",
+      "stars": 232,
+      "url": "https://github.com/maam00/fujikit"
+    },
+    {
+      "created": "2026-12-01",
+      "description": "Unlock your Mac with a glance👀",
+      "name": "RyouDYFZ/RecognizeMe",
+      "stars": 221,
+      "url": "https://github.com/RyouDYFZ/RecognizeMe"
+    },
+    {
+      "created": "2026-12-02",
+      "description": "",
+      "name": "oliverbhull/silent-dictation",
+      "stars": 180,
+      "url": "https://github.com/oliverbhull/silent-dictation"
+    },
+    {
+      "created": "2026-12-01",
+      "description": "",
+      "name": "TelegramMessenger/Dictator",
+      "stars": 161,
+      "url": "https://github.com/TelegramMessenger/Dictator"
+    },
+    {
+      "created": "2026-11-30",
+      "description": "macOS menu bar app that runs the Decider v1.3 decision model locally on Apple silicon and serves the Decisions API on localhost.",
+      "name": "PyModel/verdict",
+      "stars": 118,
+      "url": "https://github.com/PyModel/verdict"
+    },
+    {
+      "created": "2026-11-27",
+      "description": "Ultra-realistic rain on a misted window pane - a native, Metal-powered screen saver for macOS 26+.",
+      "name": "mariuszostrowski/rain",
+      "stars": 111,
+      "url": "https://github.com/mariuszostrowski/rain"
+    },
+    {
+      "created": "2026-12-01",
+      "description": "面向 Claude Code CLI 开发者的原生防漏哨兵与 IP 纯净度检测面板（macOS Liquid Glass & Windows）| Native anti-leak sentinel, IP     purity & STUN/DNS audit, and process kill-switch for Claude Code CLI.",
+      "name": "cjakey188-sketch/CCMonitor",
+      "stars": 106,
+      "url": "https://github.com/cjakey188-sketch/CCMonitor"
+    },
+    {
+      "created": "2026-12-01",
+      "description": "An open-source Swift/AppKit implementation of the MainUI macOS interface — volume sidebar, disk details, menu-bar tray, custom dialogs, and 10-language localization. macOS 13+, MIT licensed.",
+      "name": "Amagicsoft-NTFS/NTFS-for-Mac",
+      "stars": 99,
+      "url": "https://github.com/Amagicsoft-NTFS/NTFS-for-Mac"
+    },
+    {
+      "created": "2026-11-29",
+      "description": "",
+      "name": "odilovicc/peek",
+      "stars": 89,
+      "url": "https://github.com/odilovicc/peek"
+    },
+    {
+      "created": "2026-11-30",
+      "description": "The browser where every project is its own world. Real Chromium, MV3 extensions, Claude & Codex agents, local or over SSH. macOS.",
+      "name": "ybouane/melon",
+      "stars": 85,
+      "url": "https://github.com/ybouane/melon"
+    }
+  ],
+  "TypeScript": [
+    {
+      "created": "2026-11-30",
+      "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+      "name": "Wangdev0/ebti",
+      "stars": 1159,
+      "url": "https://github.com/Wangdev0/ebti"
+    },
+    {
+      "created": "2026-11-30",
+      "description": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
+      "name": "antfu/img-auto-parallax",
+      "stars": 823,
+      "url": "https://github.com/antfu/img-auto-parallax"
+    },
+    {
+      "created": "2026-11-27",
+      "description": "yoji is a minimal agentic workspace that organizes everything you need in one place, so you can stay focused on what matters.",
+      "name": "firecrawl/yoji",
+      "stars": 540,
+      "url": "https://github.com/firecrawl/yoji"
+    },
+    {
+      "created": "2026-11-28",
+      "description": "GTA 6 on PC with one click. All the public port work merged with my own, in one launcher.",
+      "name": "tshadofr/Leila",
+      "stars": 511,
+      "url": "https://github.com/tshadofr/Leila"
+    },
+    {
+      "created": "2026-12-01",
+      "description": "A local-first family portal and 1920x1080 kitchen wall dashboard you can run anywhere and shape with AI.",
+      "name": "theNetworkChuck/the-burrow",
+      "stars": 237,
+      "url": "https://github.com/theNetworkChuck/the-burrow"
+    },
+    {
+      "created": "2026-11-28",
+      "description": "Logos of Vietnamese banks and merchant brands, with colours, statement spellings and MCCs. npx CLI, npm package, React components and a shadcn registry.",
+      "name": "RinNguyens/vnlogos",
+      "stars": 227,
+      "url": "https://github.com/RinNguyens/vnlogos"
+    },
+    {
+      "created": "2026-11-30",
+      "description": "乔木 UI 学习 Antigravity 插件：13,500+ 真实设计图库、62 个交互组件词典、44 种视觉风格与 Vibe Coding 复刻工作台 | Qiaomu UI Learn for Antigravity: 13,500+ designs, 62 interactive UI entries, 44 style presets & Vibe Coding studio.",
+      "name": "joeseesun/qiaomu-ui-learn-agy",
+      "stars": 180,
+      "url": "https://github.com/joeseesun/qiaomu-ui-learn-agy"
+    },
+    {
+      "created": "2026-11-29",
+      "description": "Flatwhite: a Liquid Glass dashboard for Home Assistant, with glass panels, one moving light, and rich cards for lights, music, coffee, TV, dishwasher, Tesla and robot vacuums.",
+      "name": "flatwhiteflow/flatwhite-ha",
+      "stars": 164,
+      "url": "https://github.com/flatwhiteflow/flatwhite-ha"
+    },
+    {
+      "created": "2026-12-02",
+      "description": "Ultra-fast, high-accuracy native CDP interactive browser QA engine & MCP server for AI coding agents.",
+      "name": "kasonye/browser-pilot",
+      "stars": 158,
+      "url": "https://github.com/kasonye/browser-pilot"
+    },
+    {
+      "created": "2026-11-27",
+      "description": "Strange, semi-interactive, voice-narrated lessons for learning Effect. Built with Effect v4.",
+      "name": "kitlangton/effect-institute",
+      "stars": 153,
+      "url": "https://github.com/kitlangton/effect-institute"
+    }
+  ]
+}
