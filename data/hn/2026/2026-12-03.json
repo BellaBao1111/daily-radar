@@ -1,8 +1,8 @@
 {
   "50702816": {
     "author": "NaOH",
-    "comments": 30,
-    "points": 54,
+    "comments": 34,
+    "points": 62,
     "title": "This Lady Is Hitting Every Shop in NYC (2024)",
     "url": "https://annekadet.substack.com/p/locavore"
   },
@@ -22,15 +22,15 @@
   },
   "50706368": {
     "author": "chanmeng",
-    "comments": 44,
-    "points": 146,
+    "comments": 51,
+    "points": 156,
     "title": "Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF",
     "url": "https://playground.archlang.uk/"
   },
   "50706875": {
     "author": "someben",
-    "comments": 40,
-    "points": 100,
+    "comments": 43,
+    "points": 105,
     "title": "Show HN: Simulating a 1975 dungeon board game to fix its class balance",
     "url": "https://github.com/someben/dungeon-bang"
   },
@@ -50,29 +50,36 @@
   },
   "50713045": {
     "author": "zeristor",
-    "comments": 30,
-    "points": 113,
+    "comments": 36,
+    "points": 121,
     "title": "Steller's sea cow: First historical extinction of a marine mammal at human hands",
     "url": "https://www.nhm.ac.uk/discover/stellers-sea-cow-first-historical-extinction-of-marine-mammal-at-human-hands.html"
   },
+  "50715556": {
+    "author": "cainxinth",
+    "comments": 12,
+    "points": 20,
+    "title": "Has Substack Stalled?",
+    "url": "https://nymag.com/intelligencer/article/substack-hamish-mckenzie-emily-sundberg-max-stein.html"
+  },
   "50730738": {
     "author": "intunderflow",
-    "comments": 1244,
-    "points": 2615,
+    "comments": 1272,
+    "points": 2696,
     "title": "NSA advises immediate transition to post-quantum cryptography",
     "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
   },
   "50736151": {
     "author": "thehoff",
-    "comments": 49,
-    "points": 69,
+    "comments": 65,
+    "points": 94,
     "title": "Man Hooks Up His 1994 Jeep Cherokee to ChatGPT",
     "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding"
   },
   "50736311": {
     "author": "lewww",
-    "comments": 31,
-    "points": 108,
+    "comments": 33,
+    "points": 124,
     "title": "Launching S3 Wormhole",
     "url": "https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html"
   },
@@ -120,8 +127,8 @@
   },
   "50742379": {
     "author": "nonadhocproblem",
-    "comments": 70,
-    "points": 228,
+    "comments": 73,
+    "points": 238,
     "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
     "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main"
   },
@@ -134,22 +141,22 @@
   },
   "50744609": {
     "author": "jupenur",
-    "comments": 359,
-    "points": 650,
+    "comments": 375,
+    "points": 673,
     "title": "Cloudflare will be fully post-quantum in 2027",
     "url": "https://blog.cloudflare.com/project-quantum-leap/"
   },
   "50744748": {
     "author": "surprisetalk",
-    "comments": 689,
-    "points": 1167,
+    "comments": 709,
+    "points": 1198,
     "title": "I wish we’d stop talking about how we’re going to cure cancer",
     "url": "https://www.science.org/content/blog-post/stop-it-just-stop-it"
   },
   "50745164": {
     "author": "archargelod",
-    "comments": 168,
-    "points": 147,
+    "comments": 185,
+    "points": 160,
     "title": "All software sucks (2007)",
     "url": "https://harmful.cat-v.org/software/"
   },
@@ -162,44 +169,51 @@
   },
   "50745638": {
     "author": "carteragecat",
-    "comments": 21,
-    "points": 44,
+    "comments": 27,
+    "points": 50,
     "title": "What Could Object Pascal Look Like in 2030?",
     "url": "https://blogs.remobjects.com/2026/12/02/a-vision-for-pascal-2030-at-ekon/"
   },
   "50745806": {
     "author": "acossta",
-    "comments": 5,
-    "points": 86,
+    "comments": 8,
+    "points": 104,
     "title": "Mistral Crash Dynamics, aka Crashtral",
     "url": "https://mistral.ai/news/mistral-crash-dynamics/"
   },
   "50746009": {
     "author": "zener79",
-    "comments": 34,
-    "points": 93,
+    "comments": 38,
+    "points": 104,
     "title": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
     "url": "https://github.com/giovantenne/nixorium"
   },
   "50746447": {
     "author": "randycupertino",
-    "comments": 136,
-    "points": 436,
+    "comments": 144,
+    "points": 457,
     "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
     "url": "https://www.grilled.media/feed-a-bee/"
   },
   "50747415": {
     "author": "JamesHist",
-    "comments": 149,
-    "points": 217,
+    "comments": 170,
+    "points": 244,
     "title": "Adobe Acrobat Pro 2020 perpetual license no longer supported",
     "url": "https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778"
   },
+  "50747426": {
+    "author": "healeycodes",
+    "comments": 10,
+    "points": 26,
+    "title": "Fingerprinting Chess Players by Their Move Timings",
+    "url": "https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings"
+  },
   "50747624": {
     "author": "cmrdporcupine",
-    "comments": 102,
-    "points": 308,
-    "title": "Introducing MiniMax M4",
+    "comments": 113,
+    "points": 339,
+    "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model",
     "url": "https://github.com/MiniMax-AI/MiniMax-M4"
   },
   "50747906": {
@@ -211,36 +225,36 @@
   },
   "50748168": {
     "author": "ModelForge",
-    "comments": 264,
-    "points": 325,
+    "comments": 312,
+    "points": 376,
     "title": "How Far Behind Are Open-Weight Models?",
     "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html"
   },
   "50748433": {
     "author": "choult",
-    "comments": 101,
-    "points": 289,
+    "comments": 106,
+    "points": 314,
     "title": "Laravel for COBOL",
     "url": "https://github.com/pihedy/laravel-cobol"
   },
   "50749041": {
     "author": "ssalbdivad",
-    "comments": 1,
-    "points": 15,
+    "comments": 3,
+    "points": 26,
     "title": "Show HN: ArkType 3.0 – Set-theoretic precompiled TS validator",
     "url": "https://arktype.io/docs/blog/3.0"
   },
   "50749139": {
     "author": "kylebarron",
-    "comments": 144,
-    "points": 341,
+    "comments": 172,
+    "points": 430,
     "title": "Rex is now available to everyone",
     "url": "https://www.superlogical.com/updates/rex-available-to-everyone"
   },
   "50749376": {
     "author": "magru",
-    "comments": 88,
-    "points": 441,
+    "comments": 126,
+    "points": 538,
     "title": "Prelude 9B open European model",
     "url": "https://openeurollm.eu/blog/prelude-announcement"
   },
@@ -253,15 +267,15 @@
   },
   "50750276": {
     "author": "tatersolid",
-    "comments": 22,
-    "points": 123,
+    "comments": 30,
+    "points": 176,
     "title": "Post-quantum key exchange in Tailscale v1.106",
     "url": "https://tailscale.com/blog/pqc-key-exchange"
   },
   "50750293": {
     "author": "leumon",
-    "comments": 4,
-    "points": 20,
+    "comments": 7,
+    "points": 46,
     "title": "Flux 3.1 Image",
     "url": "https://bfl.ai/blog/flux-3-1"
   },
@@ -274,10 +288,24 @@
   },
   "50751083": {
     "author": "lostmsu",
-    "comments": 20,
-    "points": 96,
-    "title": "NixOS 26.11 Released",
+    "comments": 73,
+    "points": 182,
+    "title": "NixOS 26.11",
     "url": "https://nixos.org/blog/announcements/2026/nixos-2611/"
+  },
+  "50751730": {
+    "author": "ectospheno",
+    "comments": 3,
+    "points": 21,
+    "title": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/"
+  },
+  "50751763": {
+    "author": "olaird25",
+    "comments": 13,
+    "points": 57,
+    "title": "Vitalik Buterin 2024: How to hard-fork to save most funds in a quantum emergency (2024)",
+    "url": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901"
   },
   "50751895": {
     "author": "veniallc",
@@ -285,5 +313,12 @@
     "points": 5,
     "title": "Bare-metal C LLM engine for a 2006 PS3 (150.7 tok/s, 137x llama.cpp)",
     "url": "https://github.com/veniallc/cell-llm"
+  },
+  "50751970": {
+    "author": "bobbitybobob",
+    "comments": 8,
+    "points": 25,
+    "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+    "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090"
   }
 }
