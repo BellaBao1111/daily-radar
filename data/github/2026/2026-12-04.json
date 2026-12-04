@@ -1,4 +1,76 @@
 {
+  "Kotlin": [
+    {
+      "created": "2026-11-30",
+      "description": "Native Android messenger client for DeepSeek Harness (DSH): pin sessions as named chats, no WebView, 2.8 MB APK, Kotlin + Compose",
+      "name": "bekov001/dsh-android",
+      "stars": 186,
+      "url": "https://github.com/bekov001/dsh-android"
+    },
+    {
+      "created": "2026-12-02",
+      "description": "轻量、纯净无广告的漫画 & 轻小说 Android 原生阅读器（Kotlin + Jetpack Compose + Material 3）",
+      "name": "sui1559/Copycopy",
+      "stars": 182,
+      "url": "https://github.com/sui1559/Copycopy"
+    },
+    {
+      "created": "2026-11-28",
+      "description": "Native Apple AirDrop (AWDL) on rooted Qualcomm Android phones — stock Wi-Fi FW, zero /boot or /vendor mods, SELinux Enforcing",
+      "name": "Th0rgal/qualcomm-airdrop",
+      "stars": 68,
+      "url": "https://github.com/Th0rgal/qualcomm-airdrop"
+    },
+    {
+      "created": "2026-11-28",
+      "description": "把 Android 设备变成 CarLife 车机端：支持本机自连，画面投屏至本机应用或浏览器。支持OPPO Car+、小米 Carwith、vivo Jovi Incar、荣耀车联。",
+      "name": "taksssss/carone",
+      "stars": 51,
+      "url": "https://github.com/taksssss/carone"
+    },
+    {
+      "created": "2026-12-01",
+      "description": "面向国行三星One UI 7及以上的免Root调校工具，调整隐藏设置、管理应用后台、停用预装和广告组件，每项修改都可以撤回",
+      "name": "liu14goal14-ux/XingTiao",
+      "stars": 44,
+      "url": "https://github.com/liu14goal14-ux/XingTiao"
+    },
+    {
+      "created": "2026-11-30",
+      "description": "Web players, live TV and a screensaver on the Android Auto screen, for when you're parked. An experiment built with Claude.",
+      "name": "macchinina/layby",
+      "stars": 35,
+      "url": "https://github.com/macchinina/layby"
+    },
+    {
+      "created": "2026-11-28",
+      "description": "",
+      "name": "Kehn-Marv/pockethost",
+      "stars": 29,
+      "url": "https://github.com/Kehn-Marv/pockethost"
+    },
+    {
+      "created": "2026-11-29",
+      "description": "김치닷(Kimchi Dot): 예약·쇼핑·회의록·전화·문자까지 268가지를 맡기는 안드로이드 AI 비서. EXAONE(무료)·ChatGPT·Gemini·Claude·DeepSeek 선택. Android AI assistant for life in Korea.",
+      "name": "johunsang/kimchidot",
+      "stars": 29,
+      "url": "https://github.com/johunsang/kimchidot"
+    },
+    {
+      "created": "2026-11-30",
+      "description": "隔着屏幕碰一碰 TA —— Android/iOS 触碰互动 App，支持自定义部位、道具振动红印、OpenAI / 自建后端 / MCP 桥接",
+      "name": "wxynora/pokepoke",
+      "stars": 29,
+      "url": "https://github.com/wxynora/pokepoke"
+    },
+    {
+      "created": "2026-11-30",
+      "description": "Manage your OpenWrt router from your phone: approve new devices, WiFi, guest WiFi, game mode, router app store, LuCI and terminal, over Tailscale. Android app + router package.",
+      "name": "darsaliq00/doorman",
+      "stars": 26,
+      "url": "https://github.com/darsaliq00/doorman"
+    }
+  ],
   "Rust": [
     {
       "created": "2026-12-02",
@@ -73,38 +145,38 @@
   ],
   "Swift": [
     {
-      "created": "2026-11-30",
-      "description": "Unofficial, open-source Swift SDK, macOS CLI, and wire protocol spec for Fujifilm X-series cameras (USB C1-C7 slots, BLE backup, Wi-Fi import, in-camera RAW conversion). Not affiliated with FUJIFILM.",
-      "name": "maam00/fujikit",
-      "stars": 233,
-      "url": "https://github.com/maam00/fujikit"
+      "created": "2026-12-01",
+      "description": "",
+      "name": "TelegramMessenger/Dictator",
+      "stars": 246,
+      "url": "https://github.com/TelegramMessenger/Dictator"
     },
     {
       "created": "2026-12-01",
       "description": "Unlock your Mac with a glance👀",
       "name": "RyouDYFZ/RecognizeMe",
-      "stars": 228,
+      "stars": 238,
       "url": "https://github.com/RyouDYFZ/RecognizeMe"
     },
     {
-      "created": "2026-12-01",
-      "description": "",
-      "name": "TelegramMessenger/Dictator",
-      "stars": 210,
-      "url": "https://github.com/TelegramMessenger/Dictator"
+      "created": "2026-11-30",
+      "description": "Unofficial, open-source Swift SDK, macOS CLI, and wire protocol spec for Fujifilm X-series cameras (USB C1-C7 slots, BLE backup, Wi-Fi import, in-camera RAW conversion). Not affiliated with FUJIFILM.",
+      "name": "maam00/fujikit",
+      "stars": 236,
+      "url": "https://github.com/maam00/fujikit"
     },
     {
       "created": "2026-12-02",
       "description": "",
       "name": "oliverbhull/silent-dictation",
-      "stars": 187,
+      "stars": 196,
       "url": "https://github.com/oliverbhull/silent-dictation"
     },
     {
       "created": "2026-12-01",
       "description": "An open-source Swift/AppKit implementation of the MainUI macOS interface — volume sidebar, disk details, menu-bar tray, custom dialogs, and 10-language localization. macOS 13+, MIT licensed.",
       "name": "Amagicsoft-NTFS/NTFS-for-Mac",
-      "stars": 132,
+      "stars": 136,
       "url": "https://github.com/Amagicsoft-NTFS/NTFS-for-Mac"
     },
     {
@@ -125,8 +197,15 @@
       "created": "2026-11-30",
       "description": "The browser where every project is its own world. Real Chromium, MV3 extensions, Claude & Codex agents, local or over SSH. macOS.",
       "name": "ybouane/melon",
-      "stars": 88,
+      "stars": 89,
       "url": "https://github.com/ybouane/melon"
+    },
+    {
+      "created": "2026-12-03",
+      "description": "macOS screen saver: a clownfish and its anemone drawn in ASCII, with an ambient loop",
+      "name": "a0s/ascii-reef",
+      "stars": 85,
+      "url": "https://github.com/a0s/ascii-reef"
     },
     {
       "created": "2026-11-28",
@@ -134,13 +213,6 @@
       "name": "jackn11/explorer",
       "stars": 82,
       "url": "https://github.com/jackn11/explorer"
-    },
-    {
-      "created": "2026-11-28",
-      "description": "",
-      "name": "TelegramMessenger/Loom",
-      "stars": 65,
-      "url": "https://github.com/TelegramMessenger/Loom"
     }
   ],
   "Zig": [
