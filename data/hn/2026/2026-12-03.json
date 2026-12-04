@@ -1,8 +1,8 @@
 {
   "50702816": {
     "author": "NaOH",
-    "comments": 34,
-    "points": 62,
+    "comments": 43,
+    "points": 103,
     "title": "This Lady Is Hitting Every Shop in NYC (2024)",
     "url": "https://annekadet.substack.com/p/locavore"
   },
@@ -22,8 +22,8 @@
   },
   "50706368": {
     "author": "chanmeng",
-    "comments": 51,
-    "points": 156,
+    "comments": 57,
+    "points": 190,
     "title": "Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF",
     "url": "https://playground.archlang.uk/"
   },
@@ -50,8 +50,8 @@
   },
   "50713045": {
     "author": "zeristor",
-    "comments": 36,
-    "points": 121,
+    "comments": 51,
+    "points": 145,
     "title": "Steller's sea cow: First historical extinction of a marine mammal at human hands",
     "url": "https://www.nhm.ac.uk/discover/stellers-sea-cow-first-historical-extinction-of-marine-mammal-at-human-hands.html"
   },
@@ -71,15 +71,15 @@
   },
   "50736151": {
     "author": "thehoff",
-    "comments": 65,
-    "points": 94,
-    "title": "Man Hooks Up His 1994 Jeep Cherokee to ChatGPT",
+    "comments": 99,
+    "points": 170,
+    "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
     "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding"
   },
   "50736311": {
     "author": "lewww",
-    "comments": 33,
-    "points": 124,
+    "comments": 46,
+    "points": 161,
     "title": "Launching S3 Wormhole",
     "url": "https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html"
   },
@@ -141,8 +141,8 @@
   },
   "50744609": {
     "author": "jupenur",
-    "comments": 375,
-    "points": 673,
+    "comments": 408,
+    "points": 763,
     "title": "Cloudflare will be fully post-quantum in 2027",
     "url": "https://blog.cloudflare.com/project-quantum-leap/"
   },
@@ -155,36 +155,36 @@
   },
   "50745164": {
     "author": "archargelod",
-    "comments": 185,
-    "points": 160,
+    "comments": 216,
+    "points": 185,
     "title": "All software sucks (2007)",
     "url": "https://harmful.cat-v.org/software/"
   },
   "50745210": {
     "author": "pioborgelt",
-    "comments": 89,
-    "points": 172,
+    "comments": 113,
+    "points": 214,
     "title": "Transferring Human Thoughts into Qwen",
     "url": "https://ruxytrace.com/research/thought-transfer/"
   },
   "50745638": {
     "author": "carteragecat",
-    "comments": 27,
-    "points": 50,
+    "comments": 34,
+    "points": 71,
     "title": "What Could Object Pascal Look Like in 2030?",
     "url": "https://blogs.remobjects.com/2026/12/02/a-vision-for-pascal-2030-at-ekon/"
   },
   "50745806": {
     "author": "acossta",
-    "comments": 8,
-    "points": 104,
+    "comments": 12,
+    "points": 145,
     "title": "Mistral Crash Dynamics, aka Crashtral",
     "url": "https://mistral.ai/news/mistral-crash-dynamics/"
   },
   "50746009": {
     "author": "zener79",
-    "comments": 38,
-    "points": 104,
+    "comments": 49,
+    "points": 127,
     "title": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
     "url": "https://github.com/giovantenne/nixorium"
   },
@@ -204,16 +204,16 @@
   },
   "50747426": {
     "author": "healeycodes",
-    "comments": 10,
-    "points": 26,
+    "comments": 28,
+    "points": 89,
     "title": "Fingerprinting Chess Players by Their Move Timings",
     "url": "https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings"
   },
   "50747624": {
     "author": "cmrdporcupine",
-    "comments": 113,
-    "points": 339,
-    "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model",
+    "comments": 145,
+    "points": 411,
+    "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
     "url": "https://github.com/MiniMax-AI/MiniMax-M4"
   },
   "50747906": {
@@ -225,15 +225,15 @@
   },
   "50748168": {
     "author": "ModelForge",
-    "comments": 312,
-    "points": 376,
+    "comments": 434,
+    "points": 517,
     "title": "How Far Behind Are Open-Weight Models?",
     "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html"
   },
   "50748433": {
     "author": "choult",
-    "comments": 106,
-    "points": 314,
+    "comments": 120,
+    "points": 382,
     "title": "Laravel for COBOL",
     "url": "https://github.com/pihedy/laravel-cobol"
   },
@@ -246,15 +246,15 @@
   },
   "50749139": {
     "author": "kylebarron",
-    "comments": 172,
-    "points": 430,
+    "comments": 236,
+    "points": 653,
     "title": "Rex is now available to everyone",
     "url": "https://www.superlogical.com/updates/rex-available-to-everyone"
   },
   "50749376": {
     "author": "magru",
-    "comments": 126,
-    "points": 538,
+    "comments": 203,
+    "points": 815,
     "title": "Prelude 9B open European model",
     "url": "https://openeurollm.eu/blog/prelude-announcement"
   },
@@ -267,15 +267,15 @@
   },
   "50750276": {
     "author": "tatersolid",
-    "comments": 30,
-    "points": 176,
+    "comments": 49,
+    "points": 314,
     "title": "Post-quantum key exchange in Tailscale v1.106",
     "url": "https://tailscale.com/blog/pqc-key-exchange"
   },
   "50750293": {
     "author": "leumon",
-    "comments": 7,
-    "points": 46,
+    "comments": 31,
+    "points": 104,
     "title": "Flux 3.1 Image",
     "url": "https://bfl.ai/blog/flux-3-1"
   },
@@ -288,8 +288,8 @@
   },
   "50751083": {
     "author": "lostmsu",
-    "comments": 73,
-    "points": 182,
+    "comments": 166,
+    "points": 397,
     "title": "NixOS 26.11",
     "url": "https://nixos.org/blog/announcements/2026/nixos-2611/"
   },
@@ -302,9 +302,9 @@
   },
   "50751763": {
     "author": "olaird25",
-    "comments": 13,
-    "points": 57,
-    "title": "Vitalik Buterin 2024: How to hard-fork to save most funds in a quantum emergency (2024)",
+    "comments": 39,
+    "points": 132,
+    "title": "How to hard-fork to save most funds in a quantum emergency (2024)",
     "url": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901"
   },
   "50751895": {
@@ -316,9 +316,65 @@
   },
   "50751970": {
     "author": "bobbitybobob",
-    "comments": 8,
-    "points": 25,
+    "comments": 44,
+    "points": 199,
     "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
     "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090"
+  },
+  "50752625": {
+    "author": "_____k",
+    "comments": 10,
+    "points": 36,
+    "title": "Honeypots that hack the hacking agent back",
+    "url": "https://github.com/NebuSec/ArtexPot"
+  },
+  "50752861": {
+    "author": "latexr",
+    "comments": 146,
+    "points": 221,
+    "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
+    "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/"
+  },
+  "50752914": {
+    "author": "nilbus",
+    "comments": 23,
+    "points": 27,
+    "title": "How I Stopped Dreading 9000-Line PRs and Remain the Engineer",
+    "url": "https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer"
+  },
+  "50753804": {
+    "author": "JumpCrisscross",
+    "comments": 262,
+    "points": 90,
+    "title": "Jensen Huang’s defiant approach during appearance before Senate committee",
+    "url": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031"
+  },
+  "50754549": {
+    "author": "alwillis",
+    "comments": 79,
+    "points": 59,
+    "title": "Personal Finance in Claude",
+    "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude"
+  },
+  "50754649": {
+    "author": "DASD",
+    "comments": 5,
+    "points": 10,
+    "title": "The post-quantum right answers for December 2026",
+    "url": "https://www.latacora.com/blog/post-quantum-right-answers-december-2026/"
+  },
+  "50754860": {
+    "author": "James_Stryker_D",
+    "comments": 33,
+    "points": 46,
+    "title": "I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong",
+    "url": "https://drawsolve.com/blog/building-with-ai"
+  },
+  "50754944": {
+    "author": "sea-gold",
+    "comments": 0,
+    "points": 7,
+    "title": "Certificate Transparency Search: All CT Logs, Free JSON API",
+    "url": "https://ctlogs.dev/"
   }
 }
