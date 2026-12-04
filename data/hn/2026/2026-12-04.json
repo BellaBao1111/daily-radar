@@ -169,8 +169,8 @@
   },
   "50756729": {
     "author": "arwt",
-    "comments": 143,
-    "points": 265,
+    "comments": 271,
+    "points": 497,
     "title": "Keeping HTTPS Connections Safe in Chrome",
     "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
   },
@@ -183,8 +183,8 @@
   },
   "50757517": {
     "author": "theanonymousone",
-    "comments": 155,
-    "points": 177,
+    "comments": 314,
+    "points": 427,
     "title": "Intellectual Debt After Generative AI",
     "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/"
   },
@@ -197,16 +197,198 @@
   },
   "50758376": {
     "author": "hannob",
-    "comments": 20,
-    "points": 85,
+    "comments": 65,
+    "points": 337,
     "title": "How I almost found the eMudhra d=4 Private Key",
     "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html"
   },
   "50758542": {
     "author": "ingve",
-    "comments": 6,
-    "points": 29,
+    "comments": 141,
+    "points": 273,
     "title": "An OS with no threads: The Actor Model",
     "url": "https://www.timdbg.com/posts/dbgos-actor-model/"
+  },
+  "50759568": {
+    "author": "owenthejumper",
+    "comments": 151,
+    "points": 286,
+    "title": "Got PQC?",
+    "url": "https://www.gotpqc.com"
+  },
+  "50759957": {
+    "author": "DeepLogin",
+    "comments": 239,
+    "points": 606,
+    "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
+    "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/"
+  },
+  "50760520": {
+    "author": "sheep1165",
+    "comments": 310,
+    "points": 541,
+    "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+    "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/"
+  },
+  "50761885": {
+    "author": "theanonymousone",
+    "comments": 39,
+    "points": 155,
+    "title": "Wax: A User-Friendly Syntax for WebAssembly",
+    "url": "https://tarides.com/blog/2026-11-26-wax/"
+  },
+  "50762368": {
+    "author": "kls0e",
+    "comments": 125,
+    "points": 319,
+    "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+    "url": "https://cleanyour.tv"
+  },
+  "50762554": {
+    "author": "rzk",
+    "comments": 157,
+    "points": 268,
+    "title": "HN Jobs Trends",
+    "url": "https://hnjobs.mathieularose.com/"
+  },
+  "50762585": {
+    "author": "cbeuw",
+    "comments": 456,
+    "points": 649,
+    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+    "url": "https://an.dywa.ng/ecc.html"
+  },
+  "50762625": {
+    "author": "deyvium",
+    "comments": 94,
+    "points": 188,
+    "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+    "url": "https://github.com/weavon/weavon"
+  },
+  "50763084": {
+    "author": "dimonomid",
+    "comments": 71,
+    "points": 105,
+    "title": "The spectrum between coding and vibe coding",
+    "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026"
+  },
+  "50763308": {
+    "author": "futurecat",
+    "comments": 42,
+    "points": 148,
+    "title": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
+    "url": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve"
+  },
+  "50763626": {
+    "author": "doppp",
+    "comments": 104,
+    "points": 152,
+    "title": "Icewind Dale",
+    "url": "https://www.filfre.net/2026/12/icewind-dale/"
+  },
+  "50763966": {
+    "author": "bpierre",
+    "comments": 35,
+    "points": 52,
+    "title": "Acute Effects of Fasting on Cognitive Performance: A Systematic Review",
+    "url": "https://psycnet.apa.org/fulltext/2026-76741-001.html"
+  },
+  "50764235": {
+    "author": "rachelshu",
+    "comments": 174,
+    "points": 258,
+    "title": "Into which trinitarian heresy hath ye fallen?",
+    "url": "https://blesswrong.com"
+  },
+  "50764364": {
+    "author": "gnabgib",
+    "comments": 50,
+    "points": 171,
+    "title": "Rare books destroyed in truck crash, upending Oakland man's future",
+    "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/"
+  },
+  "50764457": {
+    "author": "bongoherbert",
+    "comments": 0,
+    "points": 81,
+    "title": "Open Source Volumetric Capture",
+    "url": "https://ritmps.github.io/chumps/"
+  },
+  "50764475": {
+    "author": "speckx",
+    "comments": 115,
+    "points": 232,
+    "title": "Claude still falls for old jailbreak exploits",
+    "url": "https://spectrum.ieee.org/anthropic-ipo-security"
+  },
+  "50764602": {
+    "author": "abraham",
+    "comments": 68,
+    "points": 128,
+    "title": "Our next chapter: Thunderbird Technologies Corporation",
+    "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/"
+  },
+  "50764816": {
+    "author": "LubosD",
+    "comments": 17,
+    "points": 98,
+    "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
+    "url": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/"
+  },
+  "50765469": {
+    "author": "qtk8",
+    "comments": 7,
+    "points": 15,
+    "title": "Show HN: Plastic disk force chain simulator",
+    "url": "https://forcechains.jkool.dev/"
+  },
+  "50765576": {
+    "author": "doener",
+    "comments": 1,
+    "points": 20,
+    "title": "Hafenbaron – an economic simulation in the style of 'Ports of Call'",
+    "url": "https://amiga-news.de/en/news/AN-2026-12-00023-EN.html"
+  },
+  "50765700": {
+    "author": "georgehill",
+    "comments": 35,
+    "points": 85,
+    "title": "Measuring model capabilities for pacing the frontier",
+    "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+  },
+  "50765708": {
+    "author": "cyril-crutches",
+    "comments": 27,
+    "points": 77,
+    "title": "C64 3D first person game written in assembly by an LLM",
+    "url": "https://github.com/needlestack/lest-c64"
+  },
+  "50766453": {
+    "author": "waximabbax",
+    "comments": 4,
+    "points": 16,
+    "title": "Minimax M4 Benchmarks on Artificial Analysis",
+    "url": "https://artificialanalysis.ai/models/minimax-m4"
+  },
+  "50766754": {
+    "author": "MykhailoSailor",
+    "comments": 2,
+    "points": 12,
+    "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+    "url": "https://offlaneai.com/"
+  },
+  "50767100": {
+    "author": "arto",
+    "comments": 38,
+    "points": 119,
+    "title": "Bruce Schneier: I just heard from a reliable source that ECC P-256 was broken",
+    "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html"
+  },
+  "50767154": {
+    "author": "embeng4096",
+    "comments": 1,
+    "points": 10,
+    "title": "Post-Quantum GitHub SSH",
+    "url": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/"
   }
 }
