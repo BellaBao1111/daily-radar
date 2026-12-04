@@ -1,0 +1,186 @@
+{
+  "2612.04904v1": {
+    "authors": [
+      "Xiao Jin",
+      "Cong Liub",
+      "Bo Xiao",
+      "Zhenhua Yu"
+    ],
+    "category": "cs.HC",
+    "summary": "Continuous monitoring during functional electrical stimulation (FES) is challenging because stimulation artifacts can obscure surface electromyography. We developed an integrated mechanomyography--FES (MMG--FES) framework that uses muscle mechanical responses to guide stimulation. A capacitive MEMS microphone-based module recorded MMG during active FES across nine muscle groups. Root mean square (",
+    "title": "Dynamic Mechanomyography Analysis for Muscle-State-Aware Closed-Loop Functional Electrical Stimulation",
+    "url": "http://arxiv.org/abs/2612.04904v1"
+  },
+  "2612.05076v1": {
+    "authors": [
+      "Xinyu Li",
+      "Zijian Li",
+      "Mengyu Xia",
+      "Luzhen Tang",
+      "Jiaqi Xu"
+    ],
+    "category": "cs.HC",
+    "summary": "AI-simulated patients allow medical students to practise clinical reasoning while generating digital records of dialogue, notes, reflections and platform actions. Assessing clinical reasoning during these encounters remains challenging because final diagnoses provide limited information about reasoning processes, whereas direct observation is resource-intensive. Whether these digital records can p",
+    "title": "Dynamic Prediction of Diagnostic Success for Formative Triage in AI-simulated Patient Encounters",
+    "url": "http://arxiv.org/abs/2612.05076v1"
+  },
+  "2612.05143v1": {
+    "authors": [
+      "Tao Wu",
+      "Yan Li",
+      "William P McCarthy",
+      "Guangyu Zhao",
+      "Runhao Li"
+    ],
+    "category": "cs.HC",
+    "summary": "We study the problem of collaborative design creation on 2D computer-aided design (CAD). A human designer starts with a target design in mind. The designer then communicates to an AI agent over multiple iteration rounds on how to edit the design, using both freehand drawings and text, until it matches the target design. Analyzing 2,415 rounds of human-human collaborative design iteration from an e",
+    "title": "COMICA: A System for Collaborative Multimodal Iteration in Computer-Aided Design",
+    "url": "http://arxiv.org/abs/2612.05143v1"
+  },
+  "2612.05181v1": {
+    "authors": [
+      "Jinwook Kim",
+      "Chaeeun Lee",
+      "Hemant Bhaskar Surale",
+      "Seokjun Kang",
+      "Sang Ho Yoon"
+    ],
+    "category": "cs.HC",
+    "summary": "Multi-target interaction is essential to better support productivity in XR, yet the standard Gaze+Pinch model lacks seamless support for parallel multi-selection. Furthermore, while microgestures expand input expressivity, their practical integration with the primary Gaze+Pinch paradigm remains a critical gap in current research. To address this gap, we propose AreaCatcher, a set of techniques for",
+    "title": "AreaCatcher: Microgesture-Based Quasi-mode Parallel Multi-selection for Gaze+Pinch",
+    "url": "http://arxiv.org/abs/2612.05181v1"
+  },
+  "2612.05241v1": {
+    "authors": [
+      "Md Ismiel Hossen Abir",
+      "Nayeema Ferdous",
+      "AKM Bahalul Haque",
+      "Mohamad Al Saeed",
+      "Chong Peng Lean"
+    ],
+    "category": "cs.HC",
+    "summary": "Parkinson's disease (PD) is a progressive neurodegenerative disorder that presents significant diagnostic challenges. Hand-drawn spiral and wave patterns can provide useful information about motor problems related to PD. However, many existing automated methods require large labeled datasets for training. This study explores the use of the Contrastive Language-Image Pre-training (CLIP) model for z",
+    "title": "Zero-Shot and Few-Shot Detection of Parkinson's Disease from Hand-Drawn Wave and Spiral Patterns Using CLIP",
+    "url": "http://arxiv.org/abs/2612.05241v1"
+  },
+  "2612.05377v1": {
+    "authors": [
+      "Selin Dursun",
+      "Mian Irtiza Aftab",
+      "Safi Ullah",
+      "Dünya Baradari",
+      "Pattie Maes"
+    ],
+    "category": "cs.HC",
+    "summary": "Personalized visual systems must account for differences in taste while learning from limited judgments. We examine how the construction of taste profiles shapes their ability to represent individuals through secondary analyses of PAMELA aesthetic ratings, complemented by TASTE designer rankings. Personal models improve pairwise prediction over task-specific population references by 5.2 percentage",
+    "title": "Whose Taste Is It Anyway? How Visual Preference Models Represent Individuals",
+    "url": "http://arxiv.org/abs/2612.05377v1"
+  },
+  "2612.05502v1": {
+    "authors": [
+      "Azarang Etemadi",
+      "Pavankumar Chandankar",
+      "Gururaj Shetty"
+    ],
+    "category": "cs.HC",
+    "summary": "MayDay is an AI-driven workplace companion designed to enhance productivity by effectively managing interruptions, reducing cognitive load, and promoting overall well-being in the workplace. This AI system prioritizes critical notifications, filters non-essential distractions, and facilitates smooth resumption of tasks after interruptions. Additionally, MayDay promotes physical and mental well-bei",
+    "title": "MayDay, Workplace Companion AI",
+    "url": "http://arxiv.org/abs/2612.05502v1"
+  },
+  "2612.05573v1": {
+    "authors": [
+      "Lai Wei",
+      "Sark Pangrui Xing",
+      "Kenny K. N. Chow"
+    ],
+    "category": "cs.HC",
+    "summary": "Educational AI specifies teaching as tutoring and explanation that can be scaled out of the live hour. The repair that holds a live lecture together leaves little public trace. Sensing and teacher-facing tools can already collect traces and raise what the instructor sees; that seeing still has to become a teaching move that keeps both sides in the same field. In seven matched lecturer-student dyad",
+    "title": "Invisible Repair Work in Live Lectures: Where AI Can Augment the Lecturer-Student Loop",
+    "url": "http://arxiv.org/abs/2612.05573v1"
+  },
+  "2612.05758v1": {
+    "authors": [
+      "Christoph Trattner",
+      "Tobias Jovial Wessel",
+      "Yelyzaveta Lysova",
+      "Alain Starke"
+    ],
+    "category": "cs.HC",
+    "summary": "Asking people to judge for themselves before they see an AI answer is a common proposal for keeping users in control of AI-assisted decisions. We tested whether this sequence also leaves people better able to judge without the AI afterwards. In a two-session online experiment on health-claim verification, 552 participants practised ten claims with one of three interfaces: an AI answer shown before",
+    "title": "Deciding before AI advice: Greater perceived ownership, no later advantage in health-claim verification",
+    "url": "http://arxiv.org/abs/2612.05758v1"
+  },
+  "2612.05904v1": {
+    "authors": [
+      "Péter Ferenc Gyarmati",
+      "Trevor Manz",
+      "Dominik Moritz",
+      "Mennatallah El-Assady"
+    ],
+    "category": "cs.HC",
+    "summary": "Analysts delegate data work to coding agents and ask for changes by pointing at an output, such as a chart bar or a report number. Yet current tools pass the agent only that output, often as a screenshot, and leave out how it was computed and why. Without the earlier requests behind the computation, the agent can satisfy a new request but silently undo an earlier one. Drawing on 7,293 Observable n",
+    "title": "Where Did This Come From, and Why? Giving Agents the Computation and Intent Behind Every Output with marimo-lens",
+    "url": "http://arxiv.org/abs/2612.05904v1"
+  },
+  "2612.05953v1": {
+    "authors": [
+      "Zhao Zhang",
+      "Chao Peng",
+      "Peijie Dong",
+      "Laiheng Song",
+      "Guoqing Wang"
+    ],
+    "category": "cs.HC",
+    "summary": "Large language model (LLM) agents now carry out tasks that span hundreds of steps over hours or days, and people increasingly review such runs only at milestones or after they finish. To trust a run, a reviewer must tell which subgoals the agent pursued, which attempts failed, why it changed approach, and what caveats qualify its result; we call this property agent comprehensibility. The trace of ",
+    "title": "TraceMetis: Towards Agent Comprehensibility",
+    "url": "http://arxiv.org/abs/2612.05953v1"
+  },
+  "2612.05991v1": {
+    "authors": [
+      "Faaz Khan Mohammad",
+      "Sanket Salvi"
+    ],
+    "category": "cs.HC",
+    "summary": "Components that decide what an LLM application may say are ordinary software and need tests, but their correct behaviour is defined by meaning, so no specification lists their inputs. We report a case study of testing one such component: the matcher in Rapport, a spoken simulated psychiatric patient, which decides which of the patient's memories a student's question is about. If it misses a questi",
+    "title": "Testing a Safety-Critical Matching Component of an LLM-Based Simulated Patient: Blind Test Sets, Overfitted Cut-offs and a Cascade",
+    "url": "http://arxiv.org/abs/2612.05991v1"
+  },
+  "2612.06184v1": {
+    "authors": [
+      "Sanae Belfrouh",
+      "Fatima Zahra Salmam",
+      "Rahhal Errattahi",
+      "Owais Mujtaba Khanday",
+      "Mohamed Baha Ben Ticha"
+    ],
+    "category": "cs.HC",
+    "summary": "Objective. Imagined-speech brain-computer interfaces are evaluated almost entirely on Indo-European languages and on corpora recorded in a single session. We release DarijaEEG, to our knowledge the first EEG corpus of imagined and articulated speech in Moroccan Darija, together with a reproducible decoding benchmark. Approach. One native speaker produced fifteen care-giving words, imagined and art",
+    "title": "DarijaEEG: An EEG Corpus of Imagined and Articulated Speech in Moroccan Darija, with a Reproducible Decoding Benchmark",
+    "url": "http://arxiv.org/abs/2612.06184v1"
+  },
+  "2612.06236v1": {
+    "authors": [
+      "Mason O. Smith",
+      "Ash Srivastava",
+      "Chinmay Amrutkar",
+      "Wenlong Zhang"
+    ],
+    "category": "cs.HC",
+    "summary": "Teleoperated robots are subject to bidirectional network delay: the operator's downlink observations and uplink commands reach their destinations late. This work posits that operators compensate for the downlink delay by forming an uncertain belief about the undelayed state and choosing a risk-sensitive action for that state. The robot must then compensate for the uplink delay by using a human mod",
+    "title": "Compensating for Time Delay in Risk-Sensitive Teleoperation",
+    "url": "http://arxiv.org/abs/2612.06236v1"
+  },
+  "2612.06297v1": {
+    "authors": [
+      "Mingfei Chen",
+      "Amrita Mazumdar",
+      "Elie Aljalbout",
+      "Alperen Degirmenci",
+      "Shengze Wang"
+    ],
+    "category": "cs.HC",
+    "summary": "For general-purpose and humanoid robots to be useful in human-centric worlds (e.g., homes, clinics, and offices), they must be able to navigate safely in dynamic, multi-person environments and interact with people during an ongoing task. While existing works study social navigation or conversational interaction in isolation, we address both together and formulate this fundamental capability as int",
+    "title": "RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos",
+    "url": "http://arxiv.org/abs/2612.06297v1"
+  }
+}
