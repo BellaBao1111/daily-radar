@@ -1,0 +1,218 @@
+{
+  "Rust": [
+    {
+      "created": "2026-12-02",
+      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "name": "wrong-nebula/forma",
+      "stars": 6460,
+      "url": "https://github.com/wrong-nebula/forma"
+    },
+    {
+      "created": "2026-11-28",
+      "description": "",
+      "name": "lobomfz/VIctory-xmem",
+      "stars": 1957,
+      "url": "https://github.com/lobomfz/VIctory-xmem"
+    },
+    {
+      "created": "2026-11-30",
+      "description": "Truss is a programming language designed for agent-written software",
+      "name": "finiteloop/truss",
+      "stars": 795,
+      "url": "https://github.com/finiteloop/truss"
+    },
+    {
+      "created": "2026-11-28",
+      "description": "Native desktop apps in Rust, rendered on the CPU.",
+      "name": "DEEIX-AI/cpui",
+      "stars": 730,
+      "url": "https://github.com/DEEIX-AI/cpui"
+    },
+    {
+      "created": "2026-11-28",
+      "description": "Launcher open-source que mantém o Victory NVIDIA atualizado (com backup das releases). Não inclui arquivos do jogo.",
+      "name": "RParagon/Launcher-do-rafa",
+      "stars": 465,
+      "url": "https://github.com/RParagon/Launcher-do-rafa"
+    },
+    {
+      "created": "2026-11-28",
+      "description": "Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.",
+      "name": "itsthecsguy/ratchet",
+      "stars": 389,
+      "url": "https://github.com/itsthecsguy/ratchet"
+    },
+    {
+      "created": "2026-11-30",
+      "description": "Rust based PNG to SVG Vectorizer",
+      "name": "dqev/rustorizer",
+      "stars": 377,
+      "url": "https://github.com/dqev/rustorizer"
+    },
+    {
+      "created": "2026-11-28",
+      "description": "Crystaldiskinfo Pro for Windows 10/11. Reads S.M.A.R.T. data from HDDs, SSDs and NVMe drives, showing temperature, health status and power-on hours so you can spot a failing disk before it takes your ",
+      "name": "syncproxybyte/crystaldiskinfo-pro",
+      "stars": 337,
+      "url": "https://github.com/syncproxybyte/crystaldiskinfo-pro"
+    },
+    {
+      "created": "2026-11-28",
+      "description": "Mcdsp Fb 6500 V7 for Windows 10/11. Mixes and masters audio with a filter bank plugin, letting you shape frequencies across multiple bands for precise tonal control in music production.",
+      "name": "RizkiM4rtins66/mcdsp-fb-6500-v7",
+      "stars": 336,
+      "url": "https://github.com/RizkiM4rtins66/mcdsp-fb-6500-v7"
+    },
+    {
+      "created": "2026-12-01",
+      "description": "VIctory continued: a unified-memory / resizable-BAR memory model for running an Xbox Series title on PC (D3D12)",
+      "name": "SandBar-developer/VIctory-SandBar",
+      "stars": 336,
+      "url": "https://github.com/SandBar-developer/VIctory-SandBar"
+    }
+  ],
+  "Swift": [
+    {
+      "created": "2026-11-30",
+      "description": "Unofficial, open-source Swift SDK, macOS CLI, and wire protocol spec for Fujifilm X-series cameras (USB C1-C7 slots, BLE backup, Wi-Fi import, in-camera RAW conversion). Not affiliated with FUJIFILM.",
+      "name": "maam00/fujikit",
+      "stars": 233,
+      "url": "https://github.com/maam00/fujikit"
+    },
+    {
+      "created": "2026-12-01",
+      "description": "Unlock your Mac with a glance👀",
+      "name": "RyouDYFZ/RecognizeMe",
+      "stars": 228,
+      "url": "https://github.com/RyouDYFZ/RecognizeMe"
+    },
+    {
+      "created": "2026-12-01",
+      "description": "",
+      "name": "TelegramMessenger/Dictator",
+      "stars": 210,
+      "url": "https://github.com/TelegramMessenger/Dictator"
+    },
+    {
+      "created": "2026-12-02",
+      "description": "",
+      "name": "oliverbhull/silent-dictation",
+      "stars": 187,
+      "url": "https://github.com/oliverbhull/silent-dictation"
+    },
+    {
+      "created": "2026-12-01",
+      "description": "An open-source Swift/AppKit implementation of the MainUI macOS interface — volume sidebar, disk details, menu-bar tray, custom dialogs, and 10-language localization. macOS 13+, MIT licensed.",
+      "name": "Amagicsoft-NTFS/NTFS-for-Mac",
+      "stars": 132,
+      "url": "https://github.com/Amagicsoft-NTFS/NTFS-for-Mac"
+    },
+    {
+      "created": "2026-11-30",
+      "description": "macOS menu bar app that runs the Decider v1.3 decision model locally on Apple silicon and serves the Decisions API on localhost.",
+      "name": "PyModel/verdict",
+      "stars": 118,
+      "url": "https://github.com/PyModel/verdict"
+    },
+    {
+      "created": "2026-11-29",
+      "description": "",
+      "name": "odilovicc/peek",
+      "stars": 89,
+      "url": "https://github.com/odilovicc/peek"
+    },
+    {
+      "created": "2026-11-30",
+      "description": "The browser where every project is its own world. Real Chromium, MV3 extensions, Claude & Codex agents, local or over SSH. macOS.",
+      "name": "ybouane/melon",
+      "stars": 88,
+      "url": "https://github.com/ybouane/melon"
+    },
+    {
+      "created": "2026-11-28",
+      "description": "The open source version of Finder for the Mac, so you can change anything about it.",
+      "name": "jackn11/explorer",
+      "stars": 82,
+      "url": "https://github.com/jackn11/explorer"
+    },
+    {
+      "created": "2026-11-28",
+      "description": "",
+      "name": "TelegramMessenger/Loom",
+      "stars": 65,
+      "url": "https://github.com/TelegramMessenger/Loom"
+    }
+  ],
+  "Zig": [
+    {
+      "created": "2026-11-29",
+      "description": "oi coding agent",
+      "name": "egoist/oi",
+      "stars": 115,
+      "url": "https://github.com/egoist/oi"
+    },
+    {
+      "created": "2026-11-29",
+      "description": "",
+      "name": "acidicoala/smoke",
+      "stars": 24,
+      "url": "https://github.com/acidicoala/smoke"
+    },
+    {
+      "created": "2026-12-01",
+      "description": "RediWM is a Wayland compositor written in Zig (OpenGL ES) that includes  everything in one process",
+      "name": "Spemakqy10k/RediWM",
+      "stars": 20,
+      "url": "https://github.com/Spemakqy10k/RediWM"
+    },
+    {
+      "created": "2026-11-29",
+      "description": "alternative radmin client for linux and windows",
+      "name": "RshaCuDeVidro/larperRadmin",
+      "stars": 17,
+      "url": "https://github.com/RshaCuDeVidro/larperRadmin"
+    },
+    {
+      "created": "2026-12-03",
+      "description": "A cross-platform terminal workspace for remote development and AI agent workflows, powered by libghostty-vt",
+      "name": "ra2k1o2pewvd/WispTerm",
+      "stars": 8,
+      "url": "https://github.com/ra2k1o2pewvd/WispTerm"
+    },
+    {
+      "created": "2026-11-30",
+      "description": "Runtime for Darwin userland on Linux",
+      "name": "LilithSemi/brackish",
+      "stars": 6,
+      "url": "https://github.com/LilithSemi/brackish"
+    },
+    {
+      "created": "2026-11-28",
+      "description": "",
+      "name": "A1ZES/OceanLens",
+      "stars": 5,
+      "url": "https://github.com/A1ZES/OceanLens"
+    },
+    {
+      "created": "2026-12-04",
+      "description": "A quiet desk clone built with Gooey",
+      "name": "duanebester/quiet-desk",
+      "stars": 5,
+      "url": "https://github.com/duanebester/quiet-desk"
+    },
+    {
+      "created": "2026-12-02",
+      "description": "Tinker backend for Inkling 2 Mini (varloop) for RX 7900 XTX",
+      "name": "ojus1/Tinkling",
+      "stars": 4,
+      "url": "https://github.com/ojus1/Tinkling"
+    },
+    {
+      "created": "2026-12-01",
+      "description": "Let a coding agent work on another machine without putting your credentials on it: an MCP server over ssh with read, write, edit, bash and job tools.",
+      "name": "ddalcu/rtool",
+      "stars": 3,
+      "url": "https://github.com/ddalcu/rtool"
+    }
+  ]
+}
