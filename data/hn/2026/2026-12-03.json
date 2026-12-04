@@ -1,8 +1,8 @@
 {
   "50702816": {
     "author": "NaOH",
-    "comments": 43,
-    "points": 103,
+    "comments": 47,
+    "points": 121,
     "title": "This Lady Is Hitting Every Shop in NYC (2024)",
     "url": "https://annekadet.substack.com/p/locavore"
   },
@@ -23,7 +23,7 @@
   "50706368": {
     "author": "chanmeng",
     "comments": 57,
-    "points": 190,
+    "points": 207,
     "title": "Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF",
     "url": "https://playground.archlang.uk/"
   },
@@ -50,8 +50,8 @@
   },
   "50713045": {
     "author": "zeristor",
-    "comments": 51,
-    "points": 145,
+    "comments": 55,
+    "points": 163,
     "title": "Steller's sea cow: First historical extinction of a marine mammal at human hands",
     "url": "https://www.nhm.ac.uk/discover/stellers-sea-cow-first-historical-extinction-of-marine-mammal-at-human-hands.html"
   },
@@ -71,15 +71,15 @@
   },
   "50736151": {
     "author": "thehoff",
-    "comments": 99,
-    "points": 170,
+    "comments": 109,
+    "points": 201,
     "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
     "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding"
   },
   "50736311": {
     "author": "lewww",
-    "comments": 46,
-    "points": 161,
+    "comments": 53,
+    "points": 186,
     "title": "Launching S3 Wormhole",
     "url": "https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html"
   },
@@ -118,6 +118,13 @@
     "title": "Agent harnesses need their eBPF",
     "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/"
   },
+  "50741720": {
+    "author": "adrianbyte",
+    "comments": 6,
+    "points": 10,
+    "title": "Show HN: Custom X64-86 Operating System Written from Scratch",
+    "url": "https://github.com/adriantips/boltossource"
+  },
   "50741799": {
     "author": "grmmph",
     "comments": 0,
@@ -141,8 +148,8 @@
   },
   "50744609": {
     "author": "jupenur",
-    "comments": 408,
-    "points": 763,
+    "comments": 416,
+    "points": 797,
     "title": "Cloudflare will be fully post-quantum in 2027",
     "url": "https://blog.cloudflare.com/project-quantum-leap/"
   },
@@ -155,8 +162,8 @@
   },
   "50745164": {
     "author": "archargelod",
-    "comments": 216,
-    "points": 185,
+    "comments": 225,
+    "points": 195,
     "title": "All software sucks (2007)",
     "url": "https://harmful.cat-v.org/software/"
   },
@@ -204,15 +211,15 @@
   },
   "50747426": {
     "author": "healeycodes",
-    "comments": 28,
-    "points": 89,
+    "comments": 35,
+    "points": 112,
     "title": "Fingerprinting Chess Players by Their Move Timings",
     "url": "https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings"
   },
   "50747624": {
     "author": "cmrdporcupine",
-    "comments": 145,
-    "points": 411,
+    "comments": 150,
+    "points": 454,
     "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
     "url": "https://github.com/MiniMax-AI/MiniMax-M4"
   },
@@ -225,15 +232,15 @@
   },
   "50748168": {
     "author": "ModelForge",
-    "comments": 434,
-    "points": 517,
-    "title": "How Far Behind Are Open-Weight Models?",
+    "comments": 478,
+    "points": 592,
+    "title": "How far behind are open-weight models?",
     "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html"
   },
   "50748433": {
     "author": "choult",
-    "comments": 120,
-    "points": 382,
+    "comments": 128,
+    "points": 411,
     "title": "Laravel for COBOL",
     "url": "https://github.com/pihedy/laravel-cobol"
   },
@@ -246,15 +253,15 @@
   },
   "50749139": {
     "author": "kylebarron",
-    "comments": 236,
-    "points": 653,
+    "comments": 264,
+    "points": 766,
     "title": "Rex is now available to everyone",
     "url": "https://www.superlogical.com/updates/rex-available-to-everyone"
   },
   "50749376": {
     "author": "magru",
-    "comments": 203,
-    "points": 815,
+    "comments": 211,
+    "points": 843,
     "title": "Prelude 9B open European model",
     "url": "https://openeurollm.eu/blog/prelude-announcement"
   },
@@ -267,15 +274,15 @@
   },
   "50750276": {
     "author": "tatersolid",
-    "comments": 49,
-    "points": 314,
+    "comments": 66,
+    "points": 371,
     "title": "Post-quantum key exchange in Tailscale v1.106",
     "url": "https://tailscale.com/blog/pqc-key-exchange"
   },
   "50750293": {
     "author": "leumon",
-    "comments": 31,
-    "points": 104,
+    "comments": 41,
+    "points": 126,
     "title": "Flux 3.1 Image",
     "url": "https://bfl.ai/blog/flux-3-1"
   },
@@ -288,8 +295,8 @@
   },
   "50751083": {
     "author": "lostmsu",
-    "comments": 166,
-    "points": 397,
+    "comments": 182,
+    "points": 431,
     "title": "NixOS 26.11",
     "url": "https://nixos.org/blog/announcements/2026/nixos-2611/"
   },
@@ -302,8 +309,8 @@
   },
   "50751763": {
     "author": "olaird25",
-    "comments": 39,
-    "points": 132,
+    "comments": 52,
+    "points": 147,
     "title": "How to hard-fork to save most funds in a quantum emergency (2024)",
     "url": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901"
   },
@@ -316,22 +323,22 @@
   },
   "50751970": {
     "author": "bobbitybobob",
-    "comments": 44,
-    "points": 199,
+    "comments": 57,
+    "points": 270,
     "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
     "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090"
   },
   "50752625": {
     "author": "_____k",
-    "comments": 10,
-    "points": 36,
+    "comments": 19,
+    "points": 63,
     "title": "Honeypots that hack the hacking agent back",
     "url": "https://github.com/NebuSec/ArtexPot"
   },
   "50752861": {
     "author": "latexr",
-    "comments": 146,
-    "points": 221,
+    "comments": 189,
+    "points": 254,
     "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
     "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/"
   },
@@ -344,37 +351,65 @@
   },
   "50753804": {
     "author": "JumpCrisscross",
-    "comments": 262,
-    "points": 90,
+    "comments": 478,
+    "points": 155,
     "title": "Jensen Huang’s defiant approach during appearance before Senate committee",
     "url": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031"
   },
   "50754549": {
     "author": "alwillis",
-    "comments": 79,
-    "points": 59,
+    "comments": 130,
+    "points": 119,
     "title": "Personal Finance in Claude",
     "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude"
   },
   "50754649": {
     "author": "DASD",
-    "comments": 5,
-    "points": 10,
+    "comments": 9,
+    "points": 24,
     "title": "The post-quantum right answers for December 2026",
     "url": "https://www.latacora.com/blog/post-quantum-right-answers-december-2026/"
   },
   "50754860": {
     "author": "James_Stryker_D",
-    "comments": 33,
-    "points": 46,
-    "title": "I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong",
+    "comments": 188,
+    "points": 324,
+    "title": "I quit big tech to build with AI",
     "url": "https://drawsolve.com/blog/building-with-ai"
   },
   "50754944": {
     "author": "sea-gold",
     "comments": 0,
-    "points": 7,
+    "points": 23,
     "title": "Certificate Transparency Search: All CT Logs, Free JSON API",
     "url": "https://ctlogs.dev/"
+  },
+  "50755297": {
+    "author": "bariumbitmap",
+    "comments": 7,
+    "points": 24,
+    "title": "Am I a developer or just a good Googler? (2013)",
+    "url": "https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler"
+  },
+  "50755448": {
+    "author": "Philpax",
+    "comments": 76,
+    "points": 384,
+    "title": "Qwen4-35B-A3B",
+    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+  },
+  "50756365": {
+    "author": "ryan_j_naughton",
+    "comments": 15,
+    "points": 29,
+    "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+    "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble"
+  },
+  "50756380": {
+    "author": "FiderHi",
+    "comments": 0,
+    "points": 38,
+    "title": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
+    "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10"
   }
 }
