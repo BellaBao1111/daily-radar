@@ -11,7 +11,7 @@
       "created": "2026-12-02",
       "description": "轻量、纯净无广告的漫画 & 轻小说 Android 原生阅读器（Kotlin + Jetpack Compose + Material 3）",
       "name": "sui1559/Copycopy",
-      "stars": 182,
+      "stars": 184,
       "url": "https://github.com/sui1559/Copycopy"
     },
     {
@@ -39,7 +39,7 @@
       "created": "2026-11-30",
       "description": "Web players, live TV and a screensaver on the Android Auto screen, for when you're parked. An experiment built with Claude.",
       "name": "macchinina/layby",
-      "stars": 35,
+      "stars": 38,
       "url": "https://github.com/macchinina/layby"
     },
     {
@@ -64,11 +64,11 @@
       "url": "https://github.com/wxynora/pokepoke"
     },
     {
-      "created": "2026-11-30",
-      "description": "Manage your OpenWrt router from your phone: approve new devices, WiFi, guest WiFi, game mode, router app store, LuCI and terminal, over Tailscale. Android app + router package.",
-      "name": "darsaliq00/doorman",
-      "stars": 26,
-      "url": "https://github.com/darsaliq00/doorman"
+      "created": "2026-12-03",
+      "description": "An open-source, iOS-inspired Android App Store built with Kotlin, Jetpack Compose, and real-time Liquid Glass GPU refraction. Features multi-mirror downloads, Shizuku/Root silent installs & auto-updat",
+      "name": "IQ200Y/Appndroid-Store",
+      "stars": 27,
+      "url": "https://github.com/IQ200Y/Appndroid-Store"
     }
   ],
   "Rust": [
