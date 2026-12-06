@@ -1,0 +1,218 @@
+{
+  "Kotlin": [
+    {
+      "created": "2026-12-02",
+      "description": "轻量、纯净无广告的漫画 & 轻小说 Android 原生阅读器（Kotlin + Jetpack Compose + Material 3）",
+      "name": "sui1559/Copycopy",
+      "stars": 233,
+      "url": "https://github.com/sui1559/Copycopy"
+    },
+    {
+      "created": "2026-11-30",
+      "description": "Native Android messenger client for DeepSeek Harness (DSH): pin sessions as named chats, no WebView, 2.8 MB APK, Kotlin + Compose",
+      "name": "bekov001/dsh-android",
+      "stars": 186,
+      "url": "https://github.com/bekov001/dsh-android"
+    },
+    {
+      "created": "2026-11-30",
+      "description": "Web players, live TV and a screensaver on the Android Auto screen, for when you're parked. An experiment built with Claude.",
+      "name": "macchinina/layby",
+      "stars": 60,
+      "url": "https://github.com/macchinina/layby"
+    },
+    {
+      "created": "2026-12-01",
+      "description": "面向国行三星One UI 7及以上的免Root调校工具，调整隐藏设置、管理应用后台、停用预装和广告组件，每项修改都可以撤回",
+      "name": "liu14goal14-ux/XingTiao",
+      "stars": 51,
+      "url": "https://github.com/liu14goal14-ux/XingTiao"
+    },
+    {
+      "created": "2026-12-03",
+      "description": "An open-source, iOS-inspired Android App Store built with Kotlin, Jetpack Compose, and real-time Liquid Glass GPU refraction. Features multi-mirror downloads, Shizuku/Root silent installs & auto-updat",
+      "name": "IQ200Y/Appndroid-Store",
+      "stars": 32,
+      "url": "https://github.com/IQ200Y/Appndroid-Store"
+    },
+    {
+      "created": "2026-11-30",
+      "description": "非官方开源 DeepSeek 安卓客户端（Kotlin + Jetpack Compose）：界面与动效高度还原、通知栏实时进度、自带 API Key。Unofficial open-source DeepSeek client for Android.",
+      "name": "ikunboy982688/ggchat",
+      "stars": 30,
+      "url": "https://github.com/ikunboy982688/ggchat"
+    },
+    {
+      "created": "2026-11-30",
+      "description": "隔着屏幕碰一碰 TA —— Android/iOS 触碰互动 App，支持自定义部位、道具振动红印、OpenAI / 自建后端 / MCP 桥接",
+      "name": "wxynora/pokepoke",
+      "stars": 30,
+      "url": "https://github.com/wxynora/pokepoke"
+    },
+    {
+      "created": "2026-11-29",
+      "description": "김치닷(Kimchi Dot): 예약·쇼핑·회의록·전화·문자까지 268가지를 맡기는 안드로이드 AI 비서. EXAONE(무료)·ChatGPT·Gemini·Claude·DeepSeek 선택. Android AI assistant for life in Korea.",
+      "name": "johunsang/kimchidot",
+      "stars": 29,
+      "url": "https://github.com/johunsang/kimchidot"
+    },
+    {
+      "created": "2026-11-30",
+      "description": "Manage your OpenWrt router from your phone: approve new devices, WiFi, guest WiFi, game mode, router app store, LuCI and terminal, over Tailscale. Android app + router package.",
+      "name": "darsaliq00/doorman",
+      "stars": 28,
+      "url": "https://github.com/darsaliq00/doorman"
+    },
+    {
+      "created": "2026-12-04",
+      "description": "",
+      "name": "Nevodev/Cirro",
+      "stars": 28,
+      "url": "https://github.com/Nevodev/Cirro"
+    }
+  ],
+  "Rust": [
+    {
+      "created": "2026-12-02",
+      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "name": "wrong-nebula/forma",
+      "stars": 9815,
+      "url": "https://github.com/wrong-nebula/forma"
+    },
+    {
+      "created": "2026-12-01",
+      "description": "MCP Filesystem Tools",
+      "name": "openai/mcpfs",
+      "stars": 1691,
+      "url": "https://github.com/openai/mcpfs"
+    },
+    {
+      "created": "2026-11-30",
+      "description": "Truss is a programming language designed for agent-written software",
+      "name": "finiteloop/truss",
+      "stars": 844,
+      "url": "https://github.com/finiteloop/truss"
+    },
+    {
+      "created": "2026-12-04",
+      "description": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
+      "name": "DimitriFourny/vibeOS",
+      "stars": 600,
+      "url": "https://github.com/DimitriFourny/vibeOS"
+    },
+    {
+      "created": "2026-12-02",
+      "description": "Lightweight native Discord client for Windows, Linux and macOS, written in Rust. No Electron, no browser engine.",
+      "name": "VRonGitHub/RustCord",
+      "stars": 561,
+      "url": "https://github.com/VRonGitHub/RustCord"
+    },
+    {
+      "created": "2026-11-30",
+      "description": "Rust based PNG to SVG Vectorizer",
+      "name": "dqev/rustorizer",
+      "stars": 390,
+      "url": "https://github.com/dqev/rustorizer"
+    },
+    {
+      "created": "2026-12-01",
+      "description": "VIctory continued: a unified-memory / resizable-BAR memory model for running an Xbox Series title on PC (D3D12)",
+      "name": "SandBar-developer/VIctory-SandBar",
+      "stars": 340,
+      "url": "https://github.com/SandBar-developer/VIctory-SandBar"
+    },
+    {
+      "created": "2026-11-29",
+      "description": "Free poker tracker: winnings graph with all-in EV, bb/100 by stake and position, hands played and your biggest pots, all from your own hand histories.",
+      "name": "CacheTherapistGrow/poker-stackbook",
+      "stars": 273,
+      "url": "https://github.com/CacheTherapistGrow/poker-stackbook"
+    },
+    {
+      "created": "2026-11-29",
+      "description": "Free push/fold calculator for tournaments: pick your position, stack in big blinds and payout structure, get the exact shove or fold answer with ICM equity.",
+      "name": "CyanMillerSaw/poker-pushfold",
+      "stars": 267,
+      "url": "https://github.com/CyanMillerSaw/poker-pushfold"
+    },
+    {
+      "created": "2026-12-01",
+      "description": "",
+      "name": "VGLALALA/ReVictory-RDNA3",
+      "stars": 265,
+      "url": "https://github.com/VGLALALA/ReVictory-RDNA3"
+    }
+  ],
+  "TypeScript": [
+    {
+      "created": "2026-11-30",
+      "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+      "name": "Wangdev0/ebti",
+      "stars": 1162,
+      "url": "https://github.com/Wangdev0/ebti"
+    },
+    {
+      "created": "2026-11-30",
+      "description": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
+      "name": "antfu/img-auto-parallax",
+      "stars": 915,
+      "url": "https://github.com/antfu/img-auto-parallax"
+    },
+    {
+      "created": "2026-11-30",
+      "description": "懂你课程的 AI 学习副驾 · AI study copilot for Canvas students: GPA, timetable, notes, practice and college planning (Windows & macOS)",
+      "name": "Donglai-Wang/scholar-board",
+      "stars": 354,
+      "url": "https://github.com/Donglai-Wang/scholar-board"
+    },
+    {
+      "created": "2026-12-05",
+      "description": "Fast terminal apps in TypeScript, compiled to native",
+      "name": "vercel-labs/tui",
+      "stars": 343,
+      "url": "https://github.com/vercel-labs/tui"
+    },
+    {
+      "created": "2026-12-01",
+      "description": "A local-first family portal and 1920x1080 kitchen wall dashboard you can run anywhere and shape with AI.",
+      "name": "theNetworkChuck/the-burrow",
+      "stars": 293,
+      "url": "https://github.com/theNetworkChuck/the-burrow"
+    },
+    {
+      "created": "2026-11-29",
+      "description": "Flatwhite: a Liquid Glass dashboard for Home Assistant, with glass panels, one moving light, and rich cards for lights, music, coffee, TV, dishwasher, Tesla and robot vacuums.",
+      "name": "flatwhiteflow/flatwhite-ha",
+      "stars": 257,
+      "url": "https://github.com/flatwhiteflow/flatwhite-ha"
+    },
+    {
+      "created": "2026-12-05",
+      "description": "JASTX Market - AI-native quantitative trading system by NOKI Research Group. Project Home: https://jastx.com | Trading Portal: https://www.jastxmarket.com/ |Born from the Core DNA of TradingView. Pion",
+      "name": "nazribenla/jastxmarket",
+      "stars": 201,
+      "url": "https://github.com/nazribenla/jastxmarket"
+    },
+    {
+      "created": "2026-11-30",
+      "description": "乔木 UI 学习 Antigravity 插件：13,500+ 真实设计图库、62 个交互组件词典、44 种视觉风格与 Vibe Coding 复刻工作台 | Qiaomu UI Learn for Antigravity: 13,500+ designs, 62 interactive UI entries, 44 style presets & Vibe Coding studio.",
+      "name": "joeseesun/qiaomu-ui-learn-agy",
+      "stars": 183,
+      "url": "https://github.com/joeseesun/qiaomu-ui-learn-agy"
+    },
+    {
+      "created": "2026-12-05",
+      "description": "小电视空降助手（Re 复活版？）",
+      "name": "BilibiliSponsorBlock/plugin",
+      "stars": 179,
+      "url": "https://github.com/BilibiliSponsorBlock/plugin"
+    },
+    {
+      "created": "2026-12-02",
+      "description": "Ultra-fast, high-accuracy native CDP interactive browser QA engine & MCP server for AI coding agents.",
+      "name": "kasonye/browser-pilot",
+      "stars": 161,
+      "url": "https://github.com/kasonye/browser-pilot"
+    }
+  ]
+}
