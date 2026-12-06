@@ -4,7 +4,7 @@
       "created": "2026-12-02",
       "description": "轻量、纯净无广告的漫画 & 轻小说 Android 原生阅读器（Kotlin + Jetpack Compose + Material 3）",
       "name": "sui1559/Copycopy",
-      "stars": 233,
+      "stars": 238,
       "url": "https://github.com/sui1559/Copycopy"
     },
     {
@@ -18,7 +18,7 @@
       "created": "2026-11-30",
       "description": "Web players, live TV and a screensaver on the Android Auto screen, for when you're parked. An experiment built with Claude.",
       "name": "macchinina/layby",
-      "stars": 60,
+      "stars": 61,
       "url": "https://github.com/macchinina/layby"
     },
     {
@@ -39,7 +39,7 @@
       "created": "2026-11-30",
       "description": "非官方开源 DeepSeek 安卓客户端（Kotlin + Jetpack Compose）：界面与动效高度还原、通知栏实时进度、自带 API Key。Unofficial open-source DeepSeek client for Android.",
       "name": "ikunboy982688/ggchat",
-      "stars": 30,
+      "stars": 31,
       "url": "https://github.com/ikunboy982688/ggchat"
     },
     {
@@ -50,18 +50,18 @@
       "url": "https://github.com/wxynora/pokepoke"
     },
     {
+      "created": "2026-11-30",
+      "description": "Manage your OpenWrt router from your phone: approve new devices, WiFi, guest WiFi, game mode, router app store, LuCI and terminal, over Tailscale. Android app + router package.",
+      "name": "darsaliq00/doorman",
+      "stars": 29,
+      "url": "https://github.com/darsaliq00/doorman"
+    },
+    {
       "created": "2026-11-29",
       "description": "김치닷(Kimchi Dot): 예약·쇼핑·회의록·전화·문자까지 268가지를 맡기는 안드로이드 AI 비서. EXAONE(무료)·ChatGPT·Gemini·Claude·DeepSeek 선택. Android AI assistant for life in Korea.",
       "name": "johunsang/kimchidot",
       "stars": 29,
       "url": "https://github.com/johunsang/kimchidot"
-    },
-    {
-      "created": "2026-11-30",
-      "description": "Manage your OpenWrt router from your phone: approve new devices, WiFi, guest WiFi, game mode, router app store, LuCI and terminal, over Tailscale. Android app + router package.",
-      "name": "darsaliq00/doorman",
-      "stars": 28,
-      "url": "https://github.com/darsaliq00/doorman"
     },
     {
       "created": "2026-12-04",
