@@ -1,0 +1,355 @@
+{
+  "2612.05686v1": {
+    "authors": [
+      "Boyang Ma",
+      "Jinku Li",
+      "Ming Li",
+      "Jiasi Weng",
+      "Yue Zhang"
+    ],
+    "category": "cs.SE",
+    "summary": "The Model Context Protocol (MCP) enables large language model (LLM) agents to interact with Internet of Things (IoT) devices through standardized tools. However, authorizing tool invocations does not necessarily authorize their resulting device effects. Discrepancies in execution paths, operation semantics, and authorization states may produce unauthorized effects, a problem we term device-effect ",
+    "title": "Uncovering Device-Effect Authorization Inconsistencies in MCP-Based IoT Systems",
+    "url": "http://arxiv.org/abs/2612.05686v1"
+  },
+  "2612.05714v1": {
+    "authors": [
+      "Hanzhang Ma",
+      "Qianjun Zheng",
+      "Bohua Zou",
+      "Debayan Roy",
+      "Sudeep Kanav"
+    ],
+    "category": "cs.SE",
+    "summary": "On-device large language model (LLM) inference on heterogeneous edge systems-on-chip (SoCs) can improve privacy, latency, and energy efficiency. However, efficiently exploiting CPU-NPU heterogeneity is challenging because matrix multiplication (MM) performance varies substantially across tensor geometries and accelerator configurations, while NPU execution may also face limited accelerator-address",
+    "title": "Optimizing LLM Inference on Heterogeneous Edge SoCs with Operator-Level Controls",
+    "url": "http://arxiv.org/abs/2612.05714v1"
+  },
+  "2612.05832v1": {
+    "authors": [
+      "Yujia Fan",
+      "Zhengdong Huang",
+      "Jieming Zheng",
+      "Xiangyu Yan",
+      "Sinan Wang"
+    ],
+    "category": "cs.SE",
+    "summary": "Reinforcement Learning (RL) has emerged as a promising paradigm for addressing complex decision-making challenges in software engineering (SE). As RL is increasingly applied to SE tasks, existing RL4SE studies exhibit substantial diversity in problem formulations, algorithm usage, and MDP modeling. In response, this systematic literature review surveys and synthesizes 146 studies published between",
+    "title": "The State of RL4SE: A Task-Oriented Review of Research on Reinforcement Learning for Software Engineering",
+    "url": "http://arxiv.org/abs/2612.05832v1"
+  },
+  "2612.05851v1": {
+    "authors": [
+      "Oskar Hovmøller Dinesen",
+      "Christian Gram Kalhauge"
+    ],
+    "category": "cs.SE",
+    "summary": "Program equivalence is a notoriously undecidable problem, consequently, all approaches to determining whether two programs are equivalent are either imprecise or incomplete. In practical applications, developers often rely on proxy measures, such as the syntactic similarity of programs. In this paper, we formalize what it means for a similarity measure to be semantically descriptive and provide a ",
+    "title": "Semantically Descriptive Similarity",
+    "url": "http://arxiv.org/abs/2612.05851v1"
+  },
+  "2612.05893v1": {
+    "authors": [
+      "Abhishek Kaushik",
+      "Jordan Feldstein",
+      "Dalila Pîrvu",
+      "Krishnendu Ray",
+      "Leo Tsourides"
+    ],
+    "category": "cs.SE",
+    "summary": "In exact search and optimization, programs must decide which partial solutions to represent, update, and retain. An incorrect decision can remove information needed to reach the optimum, even when the program passes every hidden test. We examine fifteen programs written by coding agents for seven exact optimization tasks. Each passed every hidden test and received full verifier reward, yet each is",
+    "title": "Diagnosing State Validity in Agent-Generated Code",
+    "url": "http://arxiv.org/abs/2612.05893v1"
+  },
+  "2612.05953v1": {
+    "authors": [
+      "Zhao Zhang",
+      "Chao Peng",
+      "Peijie Dong",
+      "Laiheng Song",
+      "Guoqing Wang"
+    ],
+    "category": "cs.SE",
+    "summary": "Large language model (LLM) agents now carry out tasks that span hundreds of steps over hours or days, and people increasingly review such runs only at milestones or after they finish. To trust a run, a reviewer must tell which subgoals the agent pursued, which attempts failed, why it changed approach, and what caveats qualify its result; we call this property agent comprehensibility. The trace of ",
+    "title": "TraceMetis: Towards Agent Comprehensibility",
+    "url": "http://arxiv.org/abs/2612.05953v1"
+  },
+  "2612.05991v1": {
+    "authors": [
+      "Faaz Khan Mohammad",
+      "Sanket Salvi"
+    ],
+    "category": "cs.SE",
+    "summary": "Components that decide what an LLM application may say are ordinary software and need tests, but their correct behaviour is defined by meaning, so no specification lists their inputs. We report a case study of testing one such component: the matcher in Rapport, a spoken simulated psychiatric patient, which decides which of the patient's memories a student's question is about. If it misses a questi",
+    "title": "Testing a Safety-Critical Matching Component of an LLM-Based Simulated Patient: Blind Test Sets, Overfitted Cut-offs and a Cascade",
+    "url": "http://arxiv.org/abs/2612.05991v1"
+  },
+  "2612.05992v1": {
+    "authors": [
+      "Rui Fernandes",
+      "Nuno Lopes",
+      "Joaquim Gonçalves",
+      "John Cosgrove"
+    ],
+    "category": "cs.SE",
+    "summary": "Cyber Ranges, usually known as digital twins for Cybersecurity used to learn and practice, are currently in their automation and integration era. The use of safe environments for Pentesting playgrounds is the optimal approach when referring to the Ethical Hacking learning process to avoid damage or interruption of real services. Currently, platforms that allow the creation and management of vulner",
+    "title": "RECOON - Research Environment for Cyber Offensive Operations on Networks",
+    "url": "http://arxiv.org/abs/2612.05992v1"
+  },
+  "2612.05996v1": {
+    "authors": [
+      "Deepak Kumar Jain"
+    ],
+    "category": "cs.SE",
+    "summary": "Language-model agents can propose operational fixes, but a plausible proposal is not authorization to change a production service. This article describes SAFE-IR, an open source Java and Spring Boot prototype that separates remediation proposals from a deterministic gate, Evidence-Constrained Remediation Authorization (ECRA). A rule-based or locally hosted Ollama proposer suggests an action; ECRA ",
+    "title": "SAFE-IR: Evidence-Constrained Authorization for Agentic Incident Recovery",
+    "url": "http://arxiv.org/abs/2612.05996v1"
+  },
+  "2612.06013v1": {
+    "authors": [
+      "Igor Konnov"
+    ],
+    "category": "cs.SE",
+    "summary": "In 2026, frontier AI tools have adopted the TLA+ trifecta (TLC, Apalache, and TLAPS) for protocol verification, alongside Lean 4. As LLMs rely on the verdicts of model checkers and proof assistants to guide specification and verification, these formal verification tools must themselves be as free of bugs as possible. Until recently, soundness and completeness issues in these tools were mostly foun",
+    "title": "Who Checks the Model Checkers: Hardened Testing of TLA+ Tools",
+    "url": "http://arxiv.org/abs/2612.06013v1"
+  },
+  "2612.06042v1": {
+    "authors": [
+      "Naveen Babu Narayanan Nair"
+    ],
+    "category": "cs.SE",
+    "summary": "Context: Software suppliers publish Vulnerability Exploitability eXchange (VEX) documents: machine-readable software artifacts that tell downstream tools a product is not affected by a known vulnerability. Scanners and pipelines act on them automatically, so their quality decides which vulnerabilities engineers see. Objective: We assess VEX artifacts as engineering outputs: are their claims explai",
+    "title": "Not Affected, Says Who? An Empirical Study of the Transparency and Verifiability of Vulnerability Exploitability eXchange (VEX) Claims",
+    "url": "http://arxiv.org/abs/2612.06042v1"
+  },
+  "2612.06106v1": {
+    "authors": [
+      "Krishna Upadhyay",
+      "Daniel Liu",
+      "A. B. Siddique",
+      "Umar Farooq"
+    ],
+    "category": "cs.SE",
+    "summary": "Software that relies on public-key cryptography must migrate to post-quantum cryptography (PQC). Migration requires changes to how software generates and encodes keys, which algorithms it offers to peers, and how it derives shared secrets and produces signatures. Because systems upgrade at different times, migrated software must remain compatible with peers that still use classical algorithms. We ",
+    "title": "PQCMigrate-Bench: Can LLM Agents perform Real-World Post-Quantum Cryptographic Migrations?",
+    "url": "http://arxiv.org/abs/2612.06106v1"
+  },
+  "2612.06172v1": {
+    "authors": [
+      "Zainb Maged Arafa Zahran",
+      "Fatma Yousuf Mohamed Abu Al Wafa",
+      "Wafaa Mohamed Elsayed Ahmed",
+      "Mostafa Mohamed Mostafa Mohamed Elsayed",
+      "Timofey Sanko"
+    ],
+    "category": "cs.SE",
+    "summary": "AI coding agents now open millions of pull requests (PRs) on GitHub, and their descriptions often contain emoji. If each agent uses emoji in its own way, emoji could act as a fingerprint that reveals which agent wrote a PR. However, many of these emoji come from templates: footers, title prefixes and other text that the tool or its configuration adds to many PRs, rather than text the agent writes ",
+    "title": "Style or Signature? Emoji Fingerprints of AI Coding Agents in Pull Requests",
+    "url": "http://arxiv.org/abs/2612.06172v1"
+  },
+  "2612.06192v1": {
+    "authors": [
+      "Haoning Xu",
+      "Zhaoqing Li",
+      "Shuang Liu",
+      "Huimeng Wang",
+      "Youjun Chen"
+    ],
+    "category": "cs.AI",
+    "summary": "Speech language models encode a few seconds of audio as hundreds of acoustic tokens. Predicting several tokens in one forward pass can shorten synthesis, but inserting extra prediction positions during training leaves less room for real speech in each sequence. We introduce Mask-Driven Speech Multi-Token Prediction (MSMTP), which replaces contiguous spans of speech tokens with masks at their origi",
+    "title": "Fast Training, Faster Inference: Mask-Driven Multi-Token Prediction for Speech LLMs",
+    "url": "http://arxiv.org/abs/2612.06192v1"
+  },
+  "2612.06202v1": {
+    "authors": [
+      "Pantazis Deligiannis",
+      "Rahee Ghosh Peshawaria",
+      "Gabriela Martinez Sanchez",
+      "Galen Hunt"
+    ],
+    "category": "cs.SE",
+    "summary": "Code migrations recur as platforms, dependencies, and architectural requirements change, and they are costly in legacy code. When each owning team migrates its own code, teams repeat the same reasoning, implementation, and validation, and the migration is complete only when every team finds time for it among its other work. Coding agents can adapt edits to each codebase, but the user directing a m",
+    "title": "Compose: Orchestrating Coding Agents for Large-Scale Multi-Repository Code Migrations",
+    "url": "http://arxiv.org/abs/2612.06202v1"
+  },
+  "2612.06203v1": {
+    "authors": [
+      "Erik Lindstrand",
+      "Michal Spano",
+      "Mariia Zabolotnia",
+      "Francisco Gomes de Oliveira Neto"
+    ],
+    "category": "cs.SE",
+    "summary": "Large Language Models (LLMs) have recently shown promise for automating requirements-test (RT) trace generation, a task that supports software maintenance and evolution by maintaining alignment between requirements and testing artifacts. However, the computational cost of deploying full-precision LLMs can limit their practical use in development environments. In this paper, we investigate whether ",
+    "title": "Cost-Effective Maintenance of Requirements-Test Alignment via Quantized LLMs",
+    "url": "http://arxiv.org/abs/2612.06203v1"
+  },
+  "2612.06215v1": {
+    "authors": [
+      "Holle Meding",
+      "Aurel Daugs"
+    ],
+    "category": "cs.AI",
+    "summary": "The integration of LLMs into historical research raises methodological and epistemological challenges. This analysis addresses five key issues: (1) hallucinations, (2) chrono-insensitivity, (3) informational presentism and Anglocentrism, (4) human alignment and content moderation, and (5) opacity. Against this backdrop, we demonstrate the potential of LLMs for Named Entity Recognition (NER) throug",
+    "title": "On the use and limitations of large language models in historical scholarship",
+    "url": "http://arxiv.org/abs/2612.06215v1"
+  },
+  "2612.06223v1": {
+    "authors": [
+      "Andy Zeyi Liu",
+      "Haoran Sun",
+      "Yagiz Devre",
+      "Lukas Kuhn",
+      "Michael Li"
+    ],
+    "category": "cs.AI",
+    "summary": "The Joint-Embedding Predictive Architecture (JEPA) is a new paradigm of machine learning that learns and predicts in representation space rather than input space, and has thus received wide interest due to its promise in vision and robotics. However, until now, there has been no systematic study of how JEPA pretraining scales. In this work, we study a video JEPA model, LeVJEPA, and derive its scal",
+    "title": "Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning",
+    "url": "http://arxiv.org/abs/2612.06223v1"
+  },
+  "2612.06225v1": {
+    "authors": [
+      "Mehrnaz Asadi",
+      "Parsa Razmara",
+      "Saba A. Farahani",
+      "S. Alireza Seyyed Mousavi",
+      "Hung Cao"
+    ],
+    "category": "cs.AI",
+    "summary": "Identifying heard language from neural activity requires models that align distributed, time-varying brain signals with linguistic representations. We introduce GLANCE (Global-Local Alignment of Neural and Contextual Embeddings), a framework for sentence retrieval from stereo-electroencephalography (sEEG) recorded during naturalistic movie viewing. GLANCE combines recurrent temporal encoding and s",
+    "title": "GLANCE: Global-Local Alignment of Neural and Contextual Embeddings for Brain-Language Sentence Retrieval",
+    "url": "http://arxiv.org/abs/2612.06225v1"
+  },
+  "2612.06243v1": {
+    "authors": [
+      "Mohit Singh Chauhan",
+      "Dylan Bouchard"
+    ],
+    "category": "cs.AI",
+    "summary": "Uncertainty quantification (UQ) methods detect hallucinations by assigning each LLM response a confidence score based on its token probabilities, self-consistency among sampled responses, or the model's self-assessment. Regulation increasingly requires watermarking of LLM-generated text, which changes how the model selects tokens and thereby alters the signals that UQ methods rely on. We evaluate ",
+    "title": "Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification for LLMs",
+    "url": "http://arxiv.org/abs/2612.06243v1"
+  },
+  "2612.06259v1": {
+    "authors": [
+      "Kehlani Fay",
+      "Michael Tolley",
+      "Sha Yi",
+      "Xiaolong Wang"
+    ],
+    "category": "cs.AI",
+    "summary": "Designing a robot requires expertise in both complex mechanics and control, and relies on slow cycles of guessing, prototyping, and testing to find where design and behavior align. This raises a fundamental question: can robot design be made as simple as describing what we want a robot to do? We present Language to Co-Design (L2D), a training-free co-design framework that turns a prompt and a star",
+    "title": "Language to Co-Design (L2D): Towards Self Evolving Robots",
+    "url": "http://arxiv.org/abs/2612.06259v1"
+  },
+  "2612.06285v1": {
+    "authors": [
+      "Amir Jalalirad",
+      "Tribhuvanesh Orekondy",
+      "Aleix Torres-Camps",
+      "Alex Batlle Casellas",
+      "Aleksandr Ermolov"
+    ],
+    "category": "cs.AI",
+    "summary": "Most work on autonomous phone control treats efficiency as a question of agent design alone: shrink or speed up the policy while leaving the environment it acts in - almost always a real, GUI-first application, driven through screenshots and a vision-language backbone - untouched. This default is not incidental: public benchmarks that control include the controlling of real apps don't offer workar",
+    "title": "FireAnt: Efficient on-device agentic phone control",
+    "url": "http://arxiv.org/abs/2612.06285v1"
+  },
+  "2612.06293v1": {
+    "authors": [
+      "Saman Motamed",
+      "Minghao Chen",
+      "Luc Van Gool",
+      "Iro Laina"
+    ],
+    "category": "cs.AI",
+    "summary": "Many visual question answering (VQA) tasks on video depend on how specific objects move, change and interact, such as which one moved, what hit it, how many landed in a basket, or whether what happened was physically plausible. A person could answer such questions from a clip that shows only the objects, with everything else blanked out. Is that enough for a video language model (VLM), and if not,",
+    "title": "Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning",
+    "url": "http://arxiv.org/abs/2612.06293v1"
+  },
+  "2612.06297v1": {
+    "authors": [
+      "Mingfei Chen",
+      "Amrita Mazumdar",
+      "Elie Aljalbout",
+      "Alperen Degirmenci",
+      "Shengze Wang"
+    ],
+    "category": "cs.AI",
+    "summary": "For general-purpose and humanoid robots to be useful in human-centric worlds (e.g., homes, clinics, and offices), they must be able to navigate safely in dynamic, multi-person environments and interact with people during an ongoing task. While existing works study social navigation or conversational interaction in isolation, we address both together and formulate this fundamental capability as int",
+    "title": "RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos",
+    "url": "http://arxiv.org/abs/2612.06297v1"
+  },
+  "2612.06302v1": {
+    "authors": [
+      "Maya Vishnevsky",
+      "Shelly Golan",
+      "Guy Ohayon",
+      "Daniel Cohen-Or",
+      "Or Patashnik"
+    ],
+    "category": "cs.AI",
+    "summary": "Creativity is commonly understood as the production of content that is both novel and meaningful. While existing diffusion models can synthesize images that appear to generalize beyond the training data, their creative capacity remains limited. In this paper, we present a method for fine-tuning a diffusion model to generate highly creative image samples that extend beyond its initial output distri",
+    "title": "Self-Reinforcing Creativity in Diffusion Generative Models",
+    "url": "http://arxiv.org/abs/2612.06302v1"
+  },
+  "2612.06304v1": {
+    "authors": [
+      "Florent Chiaroni",
+      "Ola Ahmad"
+    ],
+    "category": "cs.AI",
+    "summary": "Modern visual foundation models have demonstrated remarkable semantic representation capabilities. Yet, their dense features often lack the instance-level discrimination needed to separate individual objects, particularly those belonging to the same category. As a result, extracting instance-level predictions from frozen backbones commonly requires sophisticated task-specific decoders. We challeng",
+    "title": "MINDI: The Missing Instance Dimension in Visual Foundation Models",
+    "url": "http://arxiv.org/abs/2612.06304v1"
+  },
+  "2612.06308v1": {
+    "authors": [
+      "Ziyao Shangguan",
+      "Ann Song",
+      "Tesca Fitzgerald"
+    ],
+    "category": "cs.AI",
+    "summary": "Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value of relationships among internal signals, such as attention weights, value vectors, and hidden states, and their evolution during execution remains underexplored. We hypothesize that these patterns can s",
+    "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
+    "url": "http://arxiv.org/abs/2612.06308v1"
+  },
+  "2612.06312v1": {
+    "authors": [
+      "Jerry Xiong",
+      "Ying Shen",
+      "Ismini Lourentzou"
+    ],
+    "category": "cs.AI",
+    "summary": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusion models are typically highly expensive to train, which can often limit open-source research to fine-tuning of existing models or inference-time approaches with limited flexibility. In this work, we ",
+    "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+    "url": "http://arxiv.org/abs/2612.06312v1"
+  },
+  "2612.06318v1": {
+    "authors": [
+      "Mian-Heng Shan",
+      "Cheng-De Fan",
+      "Cheng-Yu Yang",
+      "Cheng-Kuan Lin",
+      "Yu-Chee Tseng"
+    ],
+    "category": "cs.AI",
+    "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However, storing module-level features and their historical states introduces substantial cache memory overhead. To solve this pr",
+    "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+    "url": "http://arxiv.org/abs/2612.06318v1"
+  },
+  "2612.06322v1": {
+    "authors": [
+      "Seokju Cho",
+      "Chan Hee Song",
+      "Abhishek Badki",
+      "Hang Su",
+      "Bowen Wen"
+    ],
+    "category": "cs.AI",
+    "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and r",
+    "title": "Agentic Geometric Perception",
+    "url": "http://arxiv.org/abs/2612.06322v1"
+  }
+}
