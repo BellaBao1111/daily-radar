@@ -4,10 +4,11 @@ A small bot that keeps a daily log of what is happening in tech: the Hacker News
 front page, fast-rising new GitHub repositories, and fresh arXiv papers. Each run
 picks a random subset of sources, so coverage varies from day to day.
 
-**26** daily digests so far · snapshots: hn 18, github 20, arxiv 20
+**27** daily digests so far · snapshots: hn 18, github 20, arxiv 21
 
 ## Recent digests
 
+- [2026-12-06](digests/2026/2026-12-06.md)
 - [2026-12-05](digests/2026/2026-12-05.md)
 - [2026-12-04](digests/2026/2026-12-04.md)
 - [2026-12-03](digests/2026/2026-12-03.md)
@@ -21,11 +22,10 @@ picks a random subset of sources, so coverage varies from day to day.
 - [2026-11-25](digests/2026/2026-11-25.md)
 - [2026-11-24](digests/2026/2026-11-24.md)
 - [2026-11-23](digests/2026/2026-11-23.md)
-- [2026-11-22](digests/2026/2026-11-22.md)
 
 ## Trending on Hacker News this week
 
-`post-quantum` ×10 · `model` ×8 · `their` ×5 · `open-weight` ×5 · `now` ×5 · `quantum` ×5 · `agent` ×5 · `cryptography` ×5 · `all` ×5 · `linux` ×5 · `models` ×4 · `open` ×4 · `software` ×4 · `google` ×4 · `nsa` ×4
+`post-quantum` ×9 · `model` ×8 · `open-weight` ×5 · `now` ×5 · `quantum` ×5 · `linux` ×5 · `their` ×4 · `models` ×4 · `open` ×4 · `agent` ×4 · `nsa` ×4 · `help` ×4 · `cryptography` ×4 · `man` ×3 · `his` ×3
 
 ## How it works
 
