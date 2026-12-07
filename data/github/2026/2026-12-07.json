@@ -1,0 +1,74 @@
+{
+  "Python": [
+    {
+      "created": "2026-12-02",
+      "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+      "name": "luka0x12/Lyra",
+      "stars": 1756,
+      "url": "https://github.com/luka0x12/Lyra"
+    },
+    {
+      "created": "2026-12-01",
+      "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
+      "name": "seeARMS/keystone",
+      "stars": 1233,
+      "url": "https://github.com/seeARMS/keystone"
+    },
+    {
+      "created": "2026-12-03",
+      "description": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
+      "name": "RX-003/g1-multiline-research",
+      "stars": 1033,
+      "url": "https://github.com/RX-003/g1-multiline-research"
+    },
+    {
+      "created": "2026-12-03",
+      "description": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
+      "name": "sarvarbekabdupattoyev/dictator-win",
+      "stars": 758,
+      "url": "https://github.com/sarvarbekabdupattoyev/dictator-win"
+    },
+    {
+      "created": "2026-12-04",
+      "description": "📚 《从零开始设计智能体》",
+      "name": "datawhalechina/how-agentic",
+      "stars": 628,
+      "url": "https://github.com/datawhalechina/how-agentic"
+    },
+    {
+      "created": "2026-12-04",
+      "description": "face recognition, face recognition sdk, face detection, face match, face attributes, open source face recognition",
+      "name": "viante-ai/free-face-recognition",
+      "stars": 455,
+      "url": "https://github.com/viante-ai/free-face-recognition"
+    },
+    {
+      "created": "2026-12-01",
+      "description": "Compile Linux into eBPF and make it a dynamically composable operating system",
+      "name": "eunomia-bpf/ebpfos",
+      "stars": 364,
+      "url": "https://github.com/eunomia-bpf/ebpfos"
+    },
+    {
+      "created": "2026-12-05",
+      "description": "Cut CPU usage by up to 82%-84% (5.6x-6.4x faster) and model size by 67% for Ceva-IP/DPDFNet real-time speech enhancement",
+      "name": "suyash-singh101/fast-dpdfnet",
+      "stars": 280,
+      "url": "https://github.com/suyash-singh101/fast-dpdfnet"
+    },
+    {
+      "created": "2026-12-01",
+      "description": "BEN3 — Image and video background removal",
+      "name": "PramaLLC/BEN3",
+      "stars": 225,
+      "url": "https://github.com/PramaLLC/BEN3"
+    },
+    {
+      "created": "2026-12-03",
+      "description": "Google Play Billing 9.1.0 multi-line subscription tool",
+      "name": "florianjsun/google-one-multiline",
+      "stars": 221,
+      "url": "https://github.com/florianjsun/google-one-multiline"
+    }
+  ]
+}
