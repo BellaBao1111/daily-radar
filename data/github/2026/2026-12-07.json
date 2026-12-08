@@ -71,33 +71,105 @@
       "url": "https://github.com/d3xvn/pawn"
     }
   ],
+  "Rust": [
+    {
+      "created": "2026-12-02",
+      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "name": "wrong-nebula/sculta",
+      "stars": 13159,
+      "url": "https://github.com/wrong-nebula/sculta"
+    },
+    {
+      "created": "2026-12-01",
+      "description": "MCP Filesystem Tools",
+      "name": "openai/mcpfs",
+      "stars": 3067,
+      "url": "https://github.com/openai/mcpfs"
+    },
+    {
+      "created": "2026-12-04",
+      "description": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
+      "name": "DimitriFourny/vibeOS",
+      "stars": 876,
+      "url": "https://github.com/DimitriFourny/vibeOS"
+    },
+    {
+      "created": "2026-12-03",
+      "description": "Blender MCP, in Rust. 20x faster tool calls.",
+      "name": "EL4CTEO/rust-blender-mcp",
+      "stars": 835,
+      "url": "https://github.com/EL4CTEO/rust-blender-mcp"
+    },
+    {
+      "created": "2026-12-03",
+      "description": "The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop & Gaming built on nvdriver",
+      "name": "nvdriver/nvdriver-windows",
+      "stars": 796,
+      "url": "https://github.com/nvdriver/nvdriver-windows"
+    },
+    {
+      "created": "2026-12-02",
+      "description": "Lightweight native Discord client for Windows, Linux and macOS, written in Rust. No Electron, no browser engine.",
+      "name": "VRonGitHub/RustCord",
+      "stars": 698,
+      "url": "https://github.com/VRonGitHub/RustCord"
+    },
+    {
+      "created": "2026-12-07",
+      "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+      "name": "sai2fast/zword",
+      "stars": 628,
+      "url": "https://github.com/sai2fast/zword"
+    },
+    {
+      "created": "2026-12-01",
+      "description": "",
+      "name": "VGLALALA/ReVictory-RDNA3",
+      "stars": 333,
+      "url": "https://github.com/VGLALALA/ReVictory-RDNA3"
+    },
+    {
+      "created": "2026-12-01",
+      "description": "VIctory continued: a unified-memory / resizable-BAR memory model for running an Xbox Series title on PC (D3D12)",
+      "name": "SandBar-developer/VIctory-SandBar",
+      "stars": 330,
+      "url": "https://github.com/SandBar-developer/VIctory-SandBar"
+    },
+    {
+      "created": "2026-12-01",
+      "description": "General-purpose Xbox Series X|S (GDK) compatibility layer with a native Metal backend for Apple Silicon macOS",
+      "name": "0xjohnnydev/macbox-gdk",
+      "stars": 319,
+      "url": "https://github.com/0xjohnnydev/macbox-gdk"
+    }
+  ],
   "Swift": [
     {
       "created": "2026-12-01",
       "description": "Cleans up after your coding agents like Claude Code and Codex. Entirely local utility, skill, and menu bar extension.",
       "name": "sidharthrajaram/walle",
-      "stars": 536,
+      "stars": 540,
       "url": "https://github.com/sidharthrajaram/walle"
     },
     {
       "created": "2026-12-01",
       "description": "",
       "name": "TelegramMessenger/Dictator",
-      "stars": 379,
+      "stars": 381,
       "url": "https://github.com/TelegramMessenger/Dictator"
     },
     {
       "created": "2026-12-06",
       "description": "微信实验室：在 iPhone 上开关微信灰度实验，不注入、不重签、不越狱",
       "name": "huami1314/WCLab",
-      "stars": 346,
+      "stars": 375,
       "url": "https://github.com/huami1314/WCLab"
     },
     {
       "created": "2026-12-01",
       "description": "Unlock your Mac with a glance👀",
       "name": "RyouDYFZ/RecognizeMe",
-      "stars": 330,
+      "stars": 335,
       "url": "https://github.com/RyouDYFZ/RecognizeMe"
     },
     {
@@ -111,7 +183,7 @@
       "created": "2026-12-04",
       "description": "支持 iOS 与 Android 系统的 Google AI Studio 本地 API 网关",
       "name": "GoldenglowMeow/GGGateway",
-      "stars": 165,
+      "stars": 169,
       "url": "https://github.com/GoldenglowMeow/GGGateway"
     },
     {
@@ -125,21 +197,21 @@
       "created": "2026-12-03",
       "description": "macOS screen saver: a clownfish and its anemone drawn in ASCII, with an ambient loop",
       "name": "a0s/ascii-reef",
-      "stars": 134,
+      "stars": 135,
       "url": "https://github.com/a0s/ascii-reef"
     },
     {
       "created": "2026-12-01",
       "description": "LiveContainer 3.8.14 + 补丁版 SideStore 0.7.0 + 内置 StikDebug 3.2.2 / StikJIT 2.0.1 三合一增强版（系统游戏模式、三项内存权限保留、本机无线自配对、零额外 App ID）",
       "name": "123huaiyy/LiveContainer-Ultimate",
-      "stars": 116,
+      "stars": 118,
       "url": "https://github.com/123huaiyy/LiveContainer-Ultimate"
     },
     {
       "created": "2026-12-03",
       "description": "Native clipboard history, screenshot & scrolling capture, auto-zoom screen recording, pin-to-screen, collage & local Todo/QR workbench for macOS (Swift 6) and Windows (C# / WinUI 3 AOT)",
       "name": "k7airos/PastePlus",
-      "stars": 112,
+      "stars": 115,
       "url": "https://github.com/k7airos/PastePlus"
     }
   ],
@@ -213,6 +285,78 @@
       "name": "nazribenla/jastxmarket",
       "stars": 220,
       "url": "https://github.com/nazribenla/jastxmarket"
+    }
+  ],
+  "Zig": [
+    {
+      "created": "2026-12-06",
+      "description": "Local 3D UI cinema stage & deterministic 4K renderer",
+      "name": "0xBreadguy/dolly",
+      "stars": 60,
+      "url": "https://github.com/0xBreadguy/dolly"
+    },
+    {
+      "created": "2026-12-05",
+      "description": "A small Zig + Metal inference engine and terminal coding agent for Qwen4-35B-A3B on Apple Silicon",
+      "name": "ddalcu/mote",
+      "stars": 54,
+      "url": "https://github.com/ddalcu/mote"
+    },
+    {
+      "created": "2026-12-06",
+      "description": "Qwen4-35B-A3B FP8 for DGX Spark with Cyber Ablitirated lane",
+      "name": "MiaAI-Lab/Qwen4-35B-FP8-DGX-Spark",
+      "stars": 54,
+      "url": "https://github.com/MiaAI-Lab/Qwen4-35B-FP8-DGX-Spark"
+    },
+    {
+      "created": "2026-12-01",
+      "description": "RediWM is a Wayland compositor written in Zig (OpenGL ES) that includes  everything in one process",
+      "name": "stephenjc0/RediWM",
+      "stars": 20,
+      "url": "https://github.com/stephenjc0/RediWM"
+    },
+    {
+      "created": "2026-12-03",
+      "description": "A cross-platform terminal workspace for remote development and AI agent workflows, powered by libghostty-vt",
+      "name": "muhammad-a-khan/WispTerm",
+      "stars": 8,
+      "url": "https://github.com/muhammad-a-khan/WispTerm"
+    },
+    {
+      "created": "2026-12-04",
+      "description": "A quiet desk clone built with Gooey",
+      "name": "duanebester/quiet-desk",
+      "stars": 7,
+      "url": "https://github.com/duanebester/quiet-desk"
+    },
+    {
+      "created": "2026-12-04",
+      "description": "Terminal coding agent written in Zig with sandboxed QuickJS codemode, MCP, and lossless session journals",
+      "name": "mikeyobrien/simplex-agent",
+      "stars": 6,
+      "url": "https://github.com/mikeyobrien/simplex-agent"
+    },
+    {
+      "created": "2026-12-06",
+      "description": "Standalone Zig + Clay + instanced GLES3/OpenGL UI micro-engine with deterministic headless EGL/CGL verification",
+      "name": "0xBreadguy/kiln",
+      "stars": 6,
+      "url": "https://github.com/0xBreadguy/kiln"
+    },
+    {
+      "created": "2026-12-02",
+      "description": "Tinker backend for Inkling 2 Mini (varloop) for RX 7900 XTX",
+      "name": "ojus1/Tinkling",
+      "stars": 5,
+      "url": "https://github.com/ojus1/Tinkling"
+    },
+    {
+      "created": "2026-12-07",
+      "description": "An embedded database for faceted search",
+      "name": "karlseguin/facetdb",
+      "stars": 5,
+      "url": "https://github.com/karlseguin/facetdb"
     }
   ]
 }
