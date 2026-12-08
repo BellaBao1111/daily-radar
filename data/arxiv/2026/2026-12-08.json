@@ -1,0 +1,193 @@
+{
+  "2612.11650v1": {
+    "authors": [
+      "Travimadox Webb",
+      "Paul Amayo",
+      "Talifhani Nemaangani"
+    ],
+    "category": "cs.CV",
+    "summary": "Plant-level agricultural tasks require maps that preserve crop geometry while remaining adaptable to changes in crop type, growth stage, and deployment objective. Conventional semantic mapping systems typically inherit a fixed detector vocabulary, while many open-vocabulary perception models remain too computationally expensive for continuous onboard use. This paper presents Semantic Agricultural ",
+    "title": "From Words to Rows: Prompt-Conditioned Real-Time Semantic Mapping for Agricultural Robots",
+    "url": "http://arxiv.org/abs/2612.11650v1"
+  },
+  "2612.11655v1": {
+    "authors": [
+      "Zichao Shen",
+      "Shuai Yang",
+      "Atar Babgei",
+      "Gregory Davis",
+      "Michael Crisp"
+    ],
+    "category": "cs.CV",
+    "summary": "Multi-person activity recognition requires separating simultaneous activities, maintaining individual trajectories, and identifying participants' roles during interactions. We propose an end-to-end millimetre-wave (mmWave) radar system, RaSTAR (mmWave Radar Sensing, Tracking and Activity Recognition), for continuous person-level activity recognition of multiple moving people. From preprocessed sce",
+    "title": "RaSTAR: Joint Multi-Person Tracking and Interaction-Aware Activity Recognition in Motion with mmWave Radar",
+    "url": "http://arxiv.org/abs/2612.11655v1"
+  },
+  "2612.11656v1": {
+    "authors": [
+      "Yikun Miao",
+      "Hongrui Yin",
+      "Zhiming Liu",
+      "Teng Xi",
+      "Xiaoyi Pang"
+    ],
+    "category": "cs.CV",
+    "summary": "World Action Models (WAMs) have emerged as a promising paradigm for embodied intelligence by leveraging video models to capture physical dynamics and guide robot behavior. However, the representation gap between video and robot actions often requires additional inverse dynamics models (IDMs) or action experts to translate generated videos into executable actions, leaving visual prediction and robo",
+    "title": "UniWAVE: Unifying World as Video for Embodied Intelligence",
+    "url": "http://arxiv.org/abs/2612.11656v1"
+  },
+  "2612.11670v1": {
+    "authors": [
+      "Yueyang Li",
+      "Lingyu Lyu",
+      "Deyi Ji",
+      "Tianrun Chen",
+      "Qi Zhu"
+    ],
+    "category": "cs.CV",
+    "summary": "Reasoning segmentation requires models to infer targets from implicit user intent and generate pixel-level masks, but the scarcity of high-quality annotations limits model improvement and domain transfer. To address this challenge, we propose QuestSeg, a self-evolving framework that jointly improves task generation and target localization using only unlabeled images. The Questioner learns to gener",
+    "title": "QuestSeg: Learning to Ask and Answer for Reasoning Segmentation Through Self-Evolution",
+    "url": "http://arxiv.org/abs/2612.11670v1"
+  },
+  "2612.11686v1": {
+    "authors": [
+      "Jiahan Zhang",
+      "Shaoteng Liu",
+      "Tianyu Wang",
+      "Chongjian Ge",
+      "Soo Ye Kim"
+    ],
+    "category": "cs.CV",
+    "summary": "4D composition places subjects from image and video references in a shared scene and controls their motion and the camera. Existing methods address these tasks with separate models. We observe that a pretrained video model renders reference appearance well but often struggles to match each region of a guidance video to the correct reference. Building on this observation, we introduce WorldBind, a ",
+    "title": "WorldBind: Explicit Correspondence Makes 4D Composition Easy",
+    "url": "http://arxiv.org/abs/2612.11686v1"
+  },
+  "2612.11698v1": {
+    "authors": [
+      "Chih-Hao Lin",
+      "Jin Huang",
+      "Haoxiang Li",
+      "Shenlong Wang"
+    ],
+    "category": "cs.CV",
+    "summary": "Image and video editors regenerate every token, even for a local edit, so unedited content drifts and every edit pays the cost of a whole new image. We find that a local edit lives in a few latent tokens: pasting only these tokens into the input latent preserves the edit and leaves everything else intact. Inspired by this, we present Revelio, which edits only the tokens that should change. A map p",
+    "title": "Fantastic Tokens and Where to Edit Them: Fast, Faithful Editing with Sparse Edit Maps",
+    "url": "http://arxiv.org/abs/2612.11698v1"
+  },
+  "2612.11701v1": {
+    "authors": [
+      "Shubham Patle",
+      "Muhammad Zaigham Zaheer",
+      "Mustansar Fiaz",
+      "Hanoona Abdul Rasheed",
+      "Fahad Shahbaz Khan"
+    ],
+    "category": "cs.CV",
+    "summary": "Earth observation (EO) localization is challenging due to large scene sizes, complex backgrounds, large variations in object scale and varying numbers of target objects. Existing remote-sensing vision-language models (RSVLMs) typically perform localization tasks, such as grounding, detection, and pointing by autoregressively generating bounding-box coordinates. As the object count increases, this ",
+    "title": "Parallel Instance Decoding for Language-Guided Localization in Aerial Images",
+    "url": "http://arxiv.org/abs/2612.11701v1"
+  },
+  "2612.11702v1": {
+    "authors": [
+      "Chaofan Luo",
+      "Zihao Yang",
+      "Wangbo Yu",
+      "Wenbo Hu",
+      "Xiao-Lei Li"
+    ],
+    "category": "cs.CV",
+    "summary": "Recent advances in LLM-based 3D modeling have made it possible to pair agent-built coarse proxies with video diffusion renderers, enabling a hybrid generation paradigm for interactive video world models. Scaling this paradigm requires models to handle diverse proxy types and varying levels of detail while maintaining consistent appearance across long trajectories and repeated visits. However, exis",
+    "title": "WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling",
+    "url": "http://arxiv.org/abs/2612.11702v1"
+  },
+  "2612.11706v1": {
+    "authors": [
+      "Zixiang Zhao",
+      "Yanfei Gong",
+      "Hyojun Go",
+      "Ping Liu",
+      "Konrad Schindler"
+    ],
+    "category": "cs.CV",
+    "summary": "Generating visually appealing videos with plausible physical dynamics requires aligning distinct objectives under a limited inference budget. For conventional Best-of-N selection, one must fully generate every candidate, while reward guidance on decoded videos incurs repeated reconstruction and differentiation costs. We propose PALA (Physics-first, Aesthetics-Later Alignment), a framework that rea",
+    "title": "Physics First, Aesthetics Later: Efficient Inference-Time Reward Alignment for Video Generation",
+    "url": "http://arxiv.org/abs/2612.11706v1"
+  },
+  "2612.11709v1": {
+    "authors": [
+      "Shihao Wang",
+      "Zhiyuan Qi",
+      "Xinyu Wei",
+      "Yanjun Guo",
+      "Pengfei Wang"
+    ],
+    "category": "cs.CV",
+    "summary": "Driven by large-scale, multi-domain 3D data, recent monocular 3D detectors generalize across novel categories, scenes, and cameras. However, most only support simple, direct prompts (e.g., category names, points, boxes) to identify targets. Natural requests, by contrast, often specify targets implicitly: they describe objects by appearance and spatial relations, indicate them through intent, or co",
+    "title": "WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild",
+    "url": "http://arxiv.org/abs/2612.11709v1"
+  },
+  "2612.11710v1": {
+    "authors": [
+      "Shantanu Jaiswal",
+      "Mihir Prabhudesai",
+      "Nikash Bhardwaj",
+      "Zheyang Qin",
+      "Amir Zadeh"
+    ],
+    "category": "cs.CV",
+    "summary": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, compute cost, and visual quality. We study this question by systematically evaluating test-time strategies including sampler-depth scaling, breadth-oriented parallel sampling, step-by-step construction,",
+    "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+    "url": "http://arxiv.org/abs/2612.11710v1"
+  },
+  "2612.11712v1": {
+    "authors": [
+      "Zehan Zheng",
+      "Wei Cao",
+      "Chenlong Wang",
+      "Xingrui Wang",
+      "Esther Xu Fei"
+    ],
+    "category": "cs.CV",
+    "summary": "Most 3D shapes are represented as meshes or other dense formats, which are unstructured and difficult to edit. Code offers a compelling alternative: programs express shapes as structured, editable compositions of parametric operations and can be generated autoregressively by leveraging the priors of large language models. However, existing image-to-program methods are either restricted to mechanic",
+    "title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
+    "url": "http://arxiv.org/abs/2612.11712v1"
+  },
+  "2612.11715v1": {
+    "authors": [
+      "Xingyu Chen",
+      "Yue Chen",
+      "Huachen Gao",
+      "Baorui Ma",
+      "Andreas Geiger"
+    ],
+    "category": "cs.CV",
+    "summary": "Looped transformers reuse parameters for iterative reasoning, but full attention incurs costs linear in recurrent depth and quadratic in input token count. We introduce LoopViM, a looped visual memory transformer that supports recurrent visual reasoning through a compact working memory while retaining dense features for fine-grained prediction. Initialized from sampled input features, the memory p",
+    "title": "LoopViM: Looped Visual Memory Transformer",
+    "url": "http://arxiv.org/abs/2612.11715v1"
+  },
+  "2612.11716v1": {
+    "authors": [
+      "Ananta R. Bhattarai",
+      "Helge Rhodin",
+      "Vladislav Golyanik",
+      "Kaede Shiohara"
+    ],
+    "category": "cs.CV",
+    "summary": "Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this one-to-many mapping. Generative methods can, but they trade lip accuracy against sample diversity, and latency against animation quality. We propose EVATalk, which builds on the Empirical Variational ",
+    "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
+    "url": "http://arxiv.org/abs/2612.11716v1"
+  },
+  "2612.11717v1": {
+    "authors": [
+      "Yujie Guo",
+      "Lingteng Qiu",
+      "Yihui Yang",
+      "Yudong Jin",
+      "Rui Peng"
+    ],
+    "category": "cs.CV",
+    "summary": "On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward methods rapidly reconstruct scenes by predicting Gaussian representations aligned with individual input observations, such as views or timesteps. This observation-wise discrete prediction prevents them f",
+    "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
+    "url": "http://arxiv.org/abs/2612.11717v1"
+  }
+}
