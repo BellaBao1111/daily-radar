@@ -1,0 +1,346 @@
+{
+  "2612.08552v1": {
+    "authors": [
+      "Mingqiu Wang",
+      "Rong Jiang",
+      "Keming Yu"
+    ],
+    "category": "cs.LG",
+    "summary": "In the era of big data, the rapid proliferation of massive datasets has significantly propelled the advancement of generative artificial intelligence. However, training large-scale models entails substantial computational costs and resource consumption. Thus, reducing the computational burden while maintaining model accuracy has emerged as a critical research topic. Optimal subsampling provides a ",
+    "title": "Optimal subsampling with variable selection for single-index models",
+    "url": "http://arxiv.org/abs/2612.08552v1"
+  },
+  "2612.08568v1": {
+    "authors": [
+      "Dun Yuan",
+      "Di Wu",
+      "Xue Liu"
+    ],
+    "category": "cs.LG",
+    "summary": "Reinforcement learning from human feedback (RLHF) with proximal policy optimization (PPO) is widely used but often yields less diverse outputs than supervised fine-tuning, suggesting an effect in which the policy's support contracts during on-policy optimization. We formalize this \"policy contraction\" with the Support Retention Ratio (SRR) - the share of SFT completions that retain non-negligible ",
+    "title": "Escaping Policy Contraction: Contraction-Aware PPO (CaPPO) for Stable Language Model Fine-Tuning",
+    "url": "http://arxiv.org/abs/2612.08568v1"
+  },
+  "2612.08577v1": {
+    "authors": [
+      "Xuanyu Yang"
+    ],
+    "category": "cs.LG",
+    "summary": "When an animal makes an error in a working-memory task, it may have lost the item or applied the wrong rule, and behavior alone cannot tell these apart. Neural recordings could, but a variable that is decodable from an area need not be used there. We studied where a context-dependent rule is carried in recurrent networks built from two modules: an item module (I) that receives the items and a task",
+    "title": "Where does the rule live? Width allocation and trial stage shape the division of labor in recurrent networks for working memory",
+    "url": "http://arxiv.org/abs/2612.08577v1"
+  },
+  "2612.08594v1": {
+    "authors": [
+      "Jun Li"
+    ],
+    "category": "cs.LG",
+    "summary": "We derive a recursion in depth for the distribution of the squared Frobenius norm of the zonotope generator matrices that govern the decision boundary of a random Gaussian deep ReLU binary classifier. For a network of depth $L$, let $Γ_L=\\mathbb{E}[Z_L]$ be the expectation of the squared norm $Z_L$ over the distribution of the network parameters. We show that for weight variances $(σ_l^2)_{l=1}^{L",
+    "title": "Tropical Boundary Complexity of Deep ReLU Binary Classifiers",
+    "url": "http://arxiv.org/abs/2612.08594v1"
+  },
+  "2612.08607v1": {
+    "authors": [
+      "Mohammed Ishaq Ansari",
+      "Naveed Akhtar"
+    ],
+    "category": "cs.LG",
+    "summary": "World models let a robot plan by predicting the outcomes of its commands before executing them. Once trained, however, a world model is frozen at the physics of its training data, while the physics of a deployed robot can change at any time. For instance, when a motor starts responding more strongly than before, the model's predictions err in the same direction at every step, and the planner fails",
+    "title": "What-If Weights: Adapting a Frozen World Model to Physical Faults with a Few Dials",
+    "url": "http://arxiv.org/abs/2612.08607v1"
+  },
+  "2612.08611v1": {
+    "authors": [
+      "Kai S. Yun",
+      "Andrea Goertzen",
+      "Zeyang Li",
+      "Sunbochen Tang",
+      "Navid Azizan"
+    ],
+    "category": "cs.LG",
+    "summary": "Humanoids have achieved highly agile whole-body movements by tracking human reference motions, yet reacting effectively to rapidly approaching threats remains a critical challenge. Boxing defense is a demanding instance of this challenge, as a humanoid must evade a punch within roughly half a second and then quickly return to a balanced stance, ready for the next attack. These two requirements are",
+    "title": "Vision-Based Punch Evasion and Rapid Stance Recovery for Humanoid Boxing Defense",
+    "url": "http://arxiv.org/abs/2612.08611v1"
+  },
+  "2612.08612v1": {
+    "authors": [
+      "Ram Subramanian Iyer",
+      " Anubhab",
+      "Pramit Kumar Pal",
+      "Arnab Raha",
+      "Abhishek Moitra"
+    ],
+    "category": "cs.LG",
+    "summary": "As Spiking Neural Networks (SNNs) scale to handle complex tasks, their escalating parameter and compute demands necessitate chiplet-based implementations. However, chiplet-based SNN deployment incurs two distinct challenges attributed to the leaky-integrate-and-fire (LIF) activation: 1) substantial memory requirements for membrane state storage across timesteps, 2) inter-chiplet communication enta",
+    "title": "LIME: LIF Compression and Micro-architecture Design for Efficient SNN-Chiplet Deployment",
+    "url": "http://arxiv.org/abs/2612.08612v1"
+  },
+  "2612.08619v1": {
+    "authors": [
+      "Xingche Guo",
+      "Yuan Bian",
+      "Yuanjia Wang"
+    ],
+    "category": "cs.LG",
+    "summary": "In reward learning tasks, people can change both how strongly feedback updates their expectations and how strongly those expectations guide their choices. Standard reinforcement learning (RL) models hold both the choice policy and learning rate fixed, while recent RL-hidden Markov models (RL-HMMs) allow only the policy to switch across latent states. We introduce strategy and rate switching in rei",
+    "title": "Disentangling learning-rate shifts from strategy switches in human reward learning",
+    "url": "http://arxiv.org/abs/2612.08619v1"
+  },
+  "2612.08620v1": {
+    "authors": [
+      "Adrian Mittal"
+    ],
+    "category": "cs.LG",
+    "summary": "In a ring of torsionally coupled pendulums with a global coupling, a nearly uniform swing is destabilized by a type-III instability and, after several swing periods, concentrates its energy on a few pendulums. In earlier work we predicted where this hotspot forms from early-time data, using spatial smoothing and a convolutional and recurrent neural network. Here we start from the physics of the in",
+    "title": "Physics-guided machine-learning prediction of spontaneous energy localization in a sine-Gordon pendulum ring",
+    "url": "http://arxiv.org/abs/2612.08620v1"
+  },
+  "2612.08621v1": {
+    "authors": [
+      "Sangho Yun",
+      "Minsoo Kim",
+      "Hwanjo Yu"
+    ],
+    "category": "cs.LG",
+    "summary": "An attacker who alters the weights, the instruction, or the camera images of a vision-language-action (VLA) policy can make the robot drop an object, push with excessive force, or move at excessive speed. The owner cannot certify these components before deployment and must stop the harms at run time. Existing runtime defenses monitor the policy's inputs, internal states, or outputs, all of which s",
+    "title": "DETOX: Runtime Defense for Vision-Language-Action Models under Attack",
+    "url": "http://arxiv.org/abs/2612.08621v1"
+  },
+  "2612.08624v1": {
+    "authors": [
+      "Sangho Yun",
+      "Minsoo Kim",
+      "Hwanjo Yu"
+    ],
+    "category": "cs.LG",
+    "summary": "Vision-language-action (VLA) policies output action chunks that a controller and the robot body, jointly termed System 0, convert into motion. During deployment, System 0 departs from the nominal System 0 under which the demonstrations were recorded, so a chunk no longer produces its nominal execution, the motion that the nominal System 0 produces from the same state. We hypothesize that this diff",
+    "title": "System 0.5: Learning to Restore Nominal VLA Execution Under Unknown Low-Level Changes",
+    "url": "http://arxiv.org/abs/2612.08624v1"
+  },
+  "2612.08628v1": {
+    "authors": [
+      "Xiaoheng Ma",
+      "Yichen Lai",
+      "Jinhao Zhang",
+      "Hongrui Wang",
+      "Fan Zhang"
+    ],
+    "category": "cs.LG",
+    "summary": "World action models (WAMs) use the rich representations of video-pretrained world models for robot control, but existing methods typically rely on large action experts and dense world--action interactions. Through feature interventions across three representative WAM formulations, we find that selectively retaining approximately one quarter of the most action-sensitive world features preserves clo",
+    "title": "RAPID-WAM: Rethinking the World-Action Interface for Compact Action Decoding",
+    "url": "http://arxiv.org/abs/2612.08628v1"
+  },
+  "2612.08638v1": {
+    "authors": [
+      "Hee Bin Yoo"
+    ],
+    "category": "cs.LG",
+    "summary": "Deep neural networks have achieved remarkable success, yet their internal mechanisms remain underexplored. In particular, how representations emerge, how they generalize, and how information can be modified are largely unknown, because most studies treat these networks as black-box systems. This dissertation addresses this gap by developing a theoretical framework that models the emergence of lear",
+    "title": "Emergence and Generalization of Neural Representations: From Learning to Unlearning",
+    "url": "http://arxiv.org/abs/2612.08638v1"
+  },
+  "2612.08641v1": {
+    "authors": [
+      "Jinhee Park",
+      "Hee Bin Yoo",
+      "Minjun Kim",
+      "Byoung-Tak Zhang",
+      "Junseok Kwon"
+    ],
+    "category": "cs.LG",
+    "summary": "Recent studies have revealed Neural Collapse (NC) in deep classifiers, where last-layer weights and features align into an equiangular tight frame (ETF), concentrating class information along specific embedding directions. However, conventional fine-tuning typically disregards this structure, initializing task-specific classifier heads randomly. To explicitly leverage this phenomenon, we propose a",
+    "title": "Neural Collapse-Informed Initialization with Perturbation Injection in Classification-based Metric Learning",
+    "url": "http://arxiv.org/abs/2612.08641v1"
+  },
+  "2612.08646v1": {
+    "authors": [
+      "Darius Muglich",
+      "Niklas Lauffer",
+      "Tin Dizdarević",
+      "Jakob Foerster"
+    ],
+    "category": "cs.LG",
+    "summary": "Human players in cooperative games often rely on conventions: reusable patterns of play that coordinate well when used by the whole team, but can fail otherwise. Evaluating agents in this setting is difficult because human demonstration datasets are usually unlabeled: trajectories do not identify which player, group, or convention produced them. As a result, standard proxy-based evaluations can mi",
+    "title": "Ad-Hoc Teamwork from Human Demonstrations",
+    "url": "http://arxiv.org/abs/2612.08646v1"
+  },
+  "2612.09101v1": {
+    "authors": [
+      "Arkaprabha Basu",
+      "Chaitat Utintu",
+      "Yi-Zhe Song"
+    ],
+    "category": "cs.CV",
+    "summary": "A storyboard sketch does two jobs: it establishes who a character is, and it specifies where and how that character appears in one shot. Current sketch-guided multi-shot video generation asks for both from every shot: the same character is redrawn per shot, and every redraw can change its identity. Only the first job is irreplaceable: a character that does not yet exist cannot be photographed, and",
+    "title": "Draw Once, Tell the Story: Multi-Shot Video Generation from a Single Character Sketch",
+    "url": "http://arxiv.org/abs/2612.09101v1"
+  },
+  "2612.09103v1": {
+    "authors": [
+      "Jeonghun Baek",
+      "Eunchung Noh",
+      "Yusuke Matsui",
+      "Kiyoharu Aizawa"
+    ],
+    "category": "cs.CV",
+    "summary": "Character box combination (CBC) generates pseudo-word images by merging individual character images, providing a simple and efficient way to create synthetic data. While previous studies have confirmed the effectiveness of CBC, it has mainly been validated on text with simple backgrounds. However, in real-world scenarios, text data often has complex backgrounds. This is especially common in low-re",
+    "title": "Character Box and Segment Combination: Simple and Effective Synthetic Data for Low-Resource Text Recognition",
+    "url": "http://arxiv.org/abs/2612.09103v1"
+  },
+  "2612.09105v1": {
+    "authors": [
+      "Yuhan Shu",
+      "Lifeng Han",
+      "Ziyi Li",
+      "Xiaohu Du",
+      "Yinqi Liu"
+    ],
+    "category": "cs.CV",
+    "summary": "Bronze inscriptions are a major written source for early China, and dating them from the form of their script is a specialist skill. We ask whether glyph images date a vessel beyond what its characters already say, and find that the answer depends on what is controlled. We encode 18,448 glyph images with frozen vision models, train linear probes, aggregate glyphs into a vessel-level date by a naiv",
+    "title": "Does Glyph Form Date Chinese Bronze Inscriptions? Controlling for Lexicon and Medium",
+    "url": "http://arxiv.org/abs/2612.09105v1"
+  },
+  "2612.09119v1": {
+    "authors": [
+      "Raghav Kachroo"
+    ],
+    "category": "cs.CV",
+    "summary": "Few-step distillation makes large video models more practical to deploy, but its effect on physical prediction is unclear. Physics in 2-Steps reports a LightX2V Wan 2.1 student scoring 6.8 points above its teacher on the original Physics-IQ benchmark. We compare teacher and student inference configurations for two generations of Wan image-to-video models on Physics-IQ Verified, using analysis rule",
+    "title": "Different Students, Different Physics: Teacher-Student Comparisons on Physics-IQ Verified",
+    "url": "http://arxiv.org/abs/2612.09119v1"
+  },
+  "2612.09138v1": {
+    "authors": [
+      "Shahram Najam Syed",
+      "Arthur Jakobsson",
+      "Chien Erh Lin",
+      "Prayuj Sachdev",
+      "Jeffrey Ichnowski"
+    ],
+    "category": "cs.CV",
+    "summary": "A camera-conditioned robot policy can fail in vision-denied scenes, where its camera cannot observe the object it must manipulate, even if that object remains within reach and touch can sense it. We hypothesize that the visual-token space of a frozen policy can serve as an interface for a sense absent from its training. To test this, we propose THING, a method that translates active touch into tha",
+    "title": "THING: Driving Frozen Vision-Based Robot Policies by Active Touch",
+    "url": "http://arxiv.org/abs/2612.09138v1"
+  },
+  "2612.09139v1": {
+    "authors": [
+      "Usman Haider",
+      "Lukasz Szemet",
+      "Daniel Kelly",
+      "Vasileios Sergis",
+      "Andrew C. Daly"
+    ],
+    "category": "cs.CV",
+    "summary": "Real-time control of extrusion-based bioprinting is important for achieving consistent print fidelity, reproducible strand geometry, and reliable construct fabrication. However, maintaining stable extrusion remains challenging because bioink flow can vary with material properties, nozzle geometry, mechanical imperfections, and environmental conditions.} In this work, we propose a segmentation-base",
+    "title": "Vision-based reinforcement learning framework for real-time control of extrusion-based bioprinting",
+    "url": "http://arxiv.org/abs/2612.09139v1"
+  },
+  "2612.09141v1": {
+    "authors": [
+      "Jingxuan Kang",
+      "Dongyuan Zheng",
+      "Guanqun Cao"
+    ],
+    "category": "cs.CV",
+    "summary": "Tactile sensors differ in transduction mechanism and output format, leaving perception models trained on one sensor unusable on another. Existing methods either learn a shared latent space or translate signals between sensors, and they often require paired presses or large-scale pretraining. Heterogeneous sensors, however, already share a physically defined quantity: contact geometry. We introduce",
+    "title": "Explicit Contact Fields: Cross-Sensor Tactile Representation without a Shared Latent Space",
+    "url": "http://arxiv.org/abs/2612.09141v1"
+  },
+  "2612.09152v1": {
+    "authors": [
+      "Chao Liu",
+      "Yinhan Zhang",
+      "Yi He",
+      "Yue Ma",
+      "Anyi Rao"
+    ],
+    "category": "cs.CV",
+    "summary": "High-resolution text-to-image generation aims to synthesize images far beyond the training resolution of a diffusion model from a text prompt alone. Existing training-free methods either run a large backbone on the whole canvas, which leaves its trained token grid and pays quadratic attention at the target size, or fuse predictions over native-resolution windows. The latter keeps every call native",
+    "title": "LoopHR: Efficient High-Resolution Image Generation via Detail-Aware Loop Allocation",
+    "url": "http://arxiv.org/abs/2612.09152v1"
+  },
+  "2612.09161v1": {
+    "authors": [
+      "Sungheon Jeong",
+      "Ryozo Masukawa",
+      "Sanggeon Yun",
+      "Mohsen Imani"
+    ],
+    "category": "cs.CV",
+    "summary": "Long-horizon video generation requires planning and reasoning across many steps, which current video generators do not provide. Given a text prompt, they generate a clip, but they cannot decide what should happen next or which earlier content should follow in terms of context. Language-model agents plan and reason well, yet they cannot generate video themselves. The two have been difficult to comb",
+    "title": "Agent-Controlled Visual Memory for Video Generation",
+    "url": "http://arxiv.org/abs/2612.09161v1"
+  },
+  "2612.09178v1": {
+    "authors": [
+      "Changxu Zhang",
+      "Zhaoze Wang",
+      "Yangbin Peng",
+      "Tai Fei",
+      "Wentong Liao"
+    ],
+    "category": "cs.CV",
+    "summary": "Automotive radar measures range and radial velocity in darkness and adverse weather, yet conventional radar object detection relies on costly annotations for predefined categories. Transferring open-vocabulary semantics from pretrained vision models offers an alternative, but is hindered by ambiguous correspondence between image pixels and coarse radar cells. We introduce LoCaR, a framework for te",
+    "title": "Echocabulary: Label-Free Text-Queried Localization in Raw Radar",
+    "url": "http://arxiv.org/abs/2612.09178v1"
+  },
+  "2612.09192v1": {
+    "authors": [
+      "Giulio Trovato",
+      "Cristian Sbrolli"
+    ],
+    "category": "cs.CV",
+    "summary": "When an object is hidden, humans remember both what it looks like and where it is. We ask whether video-language models (VLMs) do. In rendered scenes, a moving camera passes through a pose from which every object is hidden behind a block; while all objects are hidden, two of them swap colours or swap places. The hidden frames carry no information about the change, and every video has a visible twi",
+    "title": "Out of Sight, Out of Place: Colour Survives Occlusion in Video-Language Models, Location Does Not",
+    "url": "http://arxiv.org/abs/2612.09192v1"
+  },
+  "2612.09212v1": {
+    "authors": [
+      "Jakub Gregorek",
+      "Paraskevas Pegios",
+      "Balázs Dárius Szakter",
+      "Fabio Montello",
+      "Theodora Kontogianni"
+    ],
+    "category": "cs.CV",
+    "summary": "Transformer-based monocular depth estimators are accurate but costly, spending the same amount of computation on every scene regardless of its geometric complexity. While token reduction offers a possible remedy, existing token reduction methods ignore scene geometry. In this work, we propose a geometry-aware token reduction approach specifically tailored to zero-shot monocular depth estimation. W",
+    "title": "Geometry-Aware Token Reduction for Zero-Shot Monocular Depth Estimation",
+    "url": "http://arxiv.org/abs/2612.09212v1"
+  },
+  "2612.09221v1": {
+    "authors": [
+      "Hossein Entezari Zarch",
+      "Lingyi Liu",
+      "Binh Tang",
+      "Baolin Li",
+      "Shaojing Li"
+    ],
+    "category": "cs.CV",
+    "summary": "Diffusion Transformers (DiTs) enable high-quality video generation but incur substantial computational costs due to quadratic spatiotemporal attention, particularly at high resolutions and long video durations. Existing sparse attention methods reduce these costs by selectively computing important attention interactions, but their sparsity parameters do not directly translate into predictable runt",
+    "title": "TASC: Sparse Attention for Video Diffusion with User-Specified Speedup Targets",
+    "url": "http://arxiv.org/abs/2612.09221v1"
+  },
+  "2612.09231v1": {
+    "authors": [
+      "Jason Toskov",
+      "Oriol Barbany",
+      "Rishubh Singh",
+      "Jinya Sakurai",
+      "Efe Tarhan"
+    ],
+    "category": "cs.CV",
+    "summary": "The physical world is spatially three-dimensional, yet existing large-scale multimodal models are often built mostly around 1D, 2D and 2.5D modalities. To move toward a more complete and actionable understanding of physical reality, methods that natively model and generate across 1D, 2D, and 3D modalities are desirable. We present OmniDiMM, an any-to-any foundation model trained on diverse 3D incl",
+    "title": "OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling",
+    "url": "http://arxiv.org/abs/2612.09231v1"
+  },
+  "2612.09237v1": {
+    "authors": [
+      "Yasin Hasanpoor",
+      "Hamidreza Jafarnejadsani"
+    ],
+    "category": "cs.CV",
+    "summary": "Micro aerial vehicles (MAVs) are well suited to indoor inspection because they are small and agile. In GPS- denied indoor spaces, size, weight, and power limits make a single forward RGB camera an appealing sensor. This paper presents a layered navigation system that flies a small quadrotor to a commanded position through unknown clutter using only a monocular camera. Obstacle geometry and positio",
+    "title": "Goal-Directed Monocular Navigation for a Micro-Aerial Vehicle in Unknown Indoor Clutter",
+    "url": "http://arxiv.org/abs/2612.09237v1"
+  }
+}
