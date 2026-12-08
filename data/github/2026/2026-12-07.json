@@ -4,36 +4,36 @@
       "created": "2026-12-02",
       "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
       "name": "luka0x12/Lyra",
-      "stars": 1756,
+      "stars": 1829,
       "url": "https://github.com/luka0x12/Lyra"
     },
     {
       "created": "2026-12-01",
       "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
       "name": "seeARMS/keystone",
-      "stars": 1233,
+      "stars": 1335,
       "url": "https://github.com/seeARMS/keystone"
     },
     {
       "created": "2026-12-03",
       "description": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
       "name": "RX-003/g1-multiline-research",
-      "stars": 1033,
+      "stars": 1111,
       "url": "https://github.com/RX-003/g1-multiline-research"
-    },
-    {
-      "created": "2026-12-03",
-      "description": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
-      "name": "sarvarbekabdupattoyev/dictator-win",
-      "stars": 758,
-      "url": "https://github.com/sarvarbekabdupattoyev/dictator-win"
     },
     {
       "created": "2026-12-04",
       "description": "📚 《从零开始设计智能体》",
       "name": "datawhalechina/how-agentic",
-      "stars": 628,
+      "stars": 940,
       "url": "https://github.com/datawhalechina/how-agentic"
+    },
+    {
+      "created": "2026-12-03",
+      "description": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
+      "name": "sarvarbekabdupattoyev/dictator-win",
+      "stars": 819,
+      "url": "https://github.com/sarvarbekabdupattoyev/dictator-win"
     },
     {
       "created": "2026-12-04",
@@ -43,32 +43,176 @@
       "url": "https://github.com/viante-ai/free-face-recognition"
     },
     {
-      "created": "2026-12-01",
-      "description": "Compile Linux into eBPF and make it a dynamically composable operating system",
-      "name": "eunomia-bpf/ebpfos",
-      "stars": 364,
-      "url": "https://github.com/eunomia-bpf/ebpfos"
-    },
-    {
       "created": "2026-12-05",
       "description": "Cut CPU usage by up to 82%-84% (5.6x-6.4x faster) and model size by 67% for Ceva-IP/DPDFNet real-time speech enhancement",
       "name": "suyash-singh101/fast-dpdfnet",
-      "stars": 280,
+      "stars": 394,
       "url": "https://github.com/suyash-singh101/fast-dpdfnet"
     },
     {
       "created": "2026-12-01",
-      "description": "BEN3 — Image and video background removal",
-      "name": "PramaLLC/BEN3",
-      "stars": 225,
-      "url": "https://github.com/PramaLLC/BEN3"
+      "description": "Compile Linux into eBPF and make it a dynamically composable operating system",
+      "name": "eunomia-bpf/ebpfos",
+      "stars": 375,
+      "url": "https://github.com/eunomia-bpf/ebpfos"
+    },
+    {
+      "created": "2026-12-07",
+      "description": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
+      "name": "shengshu-ai/Vidu-S3",
+      "stars": 333,
+      "url": "https://github.com/shengshu-ai/Vidu-S3"
+    },
+    {
+      "created": "2026-12-06",
+      "description": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
+      "name": "d3xvn/pawn",
+      "stars": 301,
+      "url": "https://github.com/d3xvn/pawn"
+    }
+  ],
+  "Swift": [
+    {
+      "created": "2026-12-01",
+      "description": "Cleans up after your coding agents like Claude Code and Codex. Entirely local utility, skill, and menu bar extension.",
+      "name": "sidharthrajaram/walle",
+      "stars": 536,
+      "url": "https://github.com/sidharthrajaram/walle"
+    },
+    {
+      "created": "2026-12-01",
+      "description": "",
+      "name": "TelegramMessenger/Dictator",
+      "stars": 379,
+      "url": "https://github.com/TelegramMessenger/Dictator"
+    },
+    {
+      "created": "2026-12-06",
+      "description": "微信实验室：在 iPhone 上开关微信灰度实验，不注入、不重签、不越狱",
+      "name": "huami1314/WCLab",
+      "stars": 346,
+      "url": "https://github.com/huami1314/WCLab"
+    },
+    {
+      "created": "2026-12-01",
+      "description": "Unlock your Mac with a glance👀",
+      "name": "RyouDYFZ/RecognizeMe",
+      "stars": 330,
+      "url": "https://github.com/RyouDYFZ/RecognizeMe"
+    },
+    {
+      "created": "2026-12-02",
+      "description": "",
+      "name": "oliverbhull/silent-dictation",
+      "stars": 209,
+      "url": "https://github.com/oliverbhull/silent-dictation"
+    },
+    {
+      "created": "2026-12-04",
+      "description": "支持 iOS 与 Android 系统的 Google AI Studio 本地 API 网关",
+      "name": "GoldenglowMeow/GGGateway",
+      "stars": 165,
+      "url": "https://github.com/GoldenglowMeow/GGGateway"
+    },
+    {
+      "created": "2026-12-01",
+      "description": "An open-source Swift/AppKit implementation of the MainUI macOS interface — volume sidebar, disk details, menu-bar tray, custom dialogs, and 10-language localization. macOS 13+, MIT licensed.",
+      "name": "Amagicsoft-NTFS/NTFS-for-Mac",
+      "stars": 163,
+      "url": "https://github.com/Amagicsoft-NTFS/NTFS-for-Mac"
     },
     {
       "created": "2026-12-03",
-      "description": "Google Play Billing 9.1.0 multi-line subscription tool",
-      "name": "florianjsun/google-one-multiline",
-      "stars": 221,
-      "url": "https://github.com/florianjsun/google-one-multiline"
+      "description": "macOS screen saver: a clownfish and its anemone drawn in ASCII, with an ambient loop",
+      "name": "a0s/ascii-reef",
+      "stars": 134,
+      "url": "https://github.com/a0s/ascii-reef"
+    },
+    {
+      "created": "2026-12-01",
+      "description": "LiveContainer 3.8.14 + 补丁版 SideStore 0.7.0 + 内置 StikDebug 3.2.2 / StikJIT 2.0.1 三合一增强版（系统游戏模式、三项内存权限保留、本机无线自配对、零额外 App ID）",
+      "name": "123huaiyy/LiveContainer-Ultimate",
+      "stars": 116,
+      "url": "https://github.com/123huaiyy/LiveContainer-Ultimate"
+    },
+    {
+      "created": "2026-12-03",
+      "description": "Native clipboard history, screenshot & scrolling capture, auto-zoom screen recording, pin-to-screen, collage & local Todo/QR workbench for macOS (Swift 6) and Windows (C# / WinUI 3 AOT)",
+      "name": "k7airos/PastePlus",
+      "stars": 112,
+      "url": "https://github.com/k7airos/PastePlus"
+    }
+  ],
+  "TypeScript": [
+    {
+      "created": "2026-12-05",
+      "description": "小电视空降助手（Re 复活版？）",
+      "name": "BilibiliSponsorBlock/plugin",
+      "stars": 659,
+      "url": "https://github.com/BilibiliSponsorBlock/plugin"
+    },
+    {
+      "created": "2026-12-05",
+      "description": "Fast terminal apps in TypeScript, compiled to native",
+      "name": "vercel-labs/tui",
+      "stars": 626,
+      "url": "https://github.com/vercel-labs/tui"
+    },
+    {
+      "created": "2026-12-05",
+      "description": "A whole AI team. In one app, on your server. Made in Armenia and Russia.",
+      "name": "coytx/gora",
+      "stars": 419,
+      "url": "https://github.com/coytx/gora"
+    },
+    {
+      "created": "2026-12-01",
+      "description": "A local-first family portal and 1920x1080 kitchen wall dashboard you can run anywhere and shape with AI.",
+      "name": "theNetworkChuck/the-burrow",
+      "stars": 344,
+      "url": "https://github.com/theNetworkChuck/the-burrow"
+    },
+    {
+      "created": "2026-12-05",
+      "description": "喂鱼的 AI 剪辑 Skills，单月涨粉6w：人后大字 + 圆窗关系图（Claude Code / Codex），个人免费，禁止商用 CC BY-NC-SA 4.0",
+      "name": "sakuraoxo-clio/weiyu-vibevideo-skills",
+      "stars": 333,
+      "url": "https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills"
+    },
+    {
+      "created": "2026-12-02",
+      "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built ",
+      "name": "mrnote-ai/MRNote",
+      "stars": 321,
+      "url": "https://github.com/mrnote-ai/MRNote"
+    },
+    {
+      "created": "2026-12-06",
+      "description": "",
+      "name": "bruceblay/materia-ui",
+      "stars": 296,
+      "url": "https://github.com/bruceblay/materia-ui"
+    },
+    {
+      "created": "2026-12-05",
+      "description": "🫀 Sistema para clínicas grátis e open source: agenda com sinal no Pix, recepção com caixa, prontuário com corpo 3D, WhatsApp com IA, financeiro, CRM e o site da clínica. Roda no seu PC ou VPS.",
+      "name": "matheusmongarde/pulse",
+      "stars": 236,
+      "url": "https://github.com/matheusmongarde/pulse"
+    },
+    {
+      "created": "2026-12-03",
+      "description": "Zero-server virtualized micro-LOD geometry engine for WebGPU — 100M+ triangles over static HTTP/2 Range requests",
+      "name": "ericflo/webgpu-virtual-mesh",
+      "stars": 235,
+      "url": "https://github.com/ericflo/webgpu-virtual-mesh"
+    },
+    {
+      "created": "2026-12-05",
+      "description": "JASTX Market - AI-native quantitative trading system by NOKI Research Group. Project Home: https://jastx.com | Trading Portal: https://www.jastxmarket.com/ |Born from the Core DNA of TradingView. Pion",
+      "name": "nazribenla/jastxmarket",
+      "stars": 220,
+      "url": "https://github.com/nazribenla/jastxmarket"
     }
   ]
 }
