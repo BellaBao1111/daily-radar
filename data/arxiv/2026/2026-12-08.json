@@ -189,5 +189,187 @@
     "summary": "On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward methods rapidly reconstruct scenes by predicting Gaussian representations aligned with individual input observations, such as views or timesteps. This observation-wise discrete prediction prevents them f",
     "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
     "url": "http://arxiv.org/abs/2612.11717v1"
+  },
+  "2612.12289v1": {
+    "authors": [
+      "Jason Chen",
+      "Toan Nguyen",
+      "Yue Wang",
+      "Daniel Seita"
+    ],
+    "category": "cs.CV",
+    "summary": "Whole-body motion tracking enables humanoids to imitate diverse behaviors, yet extending existing trained policies to a new embodiment typically requires substantial retraining with large-scale motion data and compute. We present AgentMimic, which transfers a tracking policy pretrained on one humanoid to new humanoids by directly editing its weights, without gradient-based training. Editing the we",
+    "title": "AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing",
+    "url": "http://arxiv.org/abs/2612.12289v1"
+  },
+  "2612.12298v1": {
+    "authors": [
+      "Md Mubtasim Ahasan",
+      "Pranjal Kumar Nandi",
+      "Aman Chadha",
+      "Amin Ahsan Ali",
+      "Md Mofijul Islam"
+    ],
+    "category": "cs.CV",
+    "summary": "Embodied agents use gestures while speaking and listening, and thus require online motion generation conditioned only on the observed speech. However, existing methods often leak future information through their speech encoding and motion decoding. A bidirectional encoder, such as HuBERT, run over the whole window, gives every frame access to later speech despite a causal mask, and a symmetric mot",
+    "title": "UpBeat: Learning to Move Without Looking Ahead for Streaming Co-Speech Motion Generation",
+    "url": "http://arxiv.org/abs/2612.12298v1"
+  },
+  "2612.12299v1": {
+    "authors": [
+      "Ghassan AlRegib",
+      "Mohit Prabhushankar"
+    ],
+    "category": "cs.CV",
+    "summary": "Foundation models have transformed artificial intelligence by providing general-purpose representations that can be adapted to a wide range of tasks and modalities. As these models become increasingly integrated into real-world systems, robustness can no longer be viewed as a single property evaluated at deployment. Instead, robustness emerges throughout the entire lifecycle of a foundation model,",
+    "title": "Robustness in Foundation Models",
+    "url": "http://arxiv.org/abs/2612.12299v1"
+  },
+  "2612.12306v1": {
+    "authors": [
+      "Xingming Li",
+      "Xixiang He",
+      "Qiyao Sun",
+      "Ao Cheng",
+      "Xuanyu Ji"
+    ],
+    "category": "cs.CV",
+    "summary": "Explicit reasoning improves performance on complex tasks by allocating additional computation before answering. Whether these gains extend to multimodal knowledge conflict remains unclear, because visual evidence, textual context, and parametric priors may support different answers. Existing evaluations mostly cover one source pair or a fixed direction, making it difficult to distinguish source-de",
+    "title": "Seeing the Conflict, Choosing Wrong: Diagnosing Explicit Reasoning Under Multimodal Knowledge Conflict",
+    "url": "http://arxiv.org/abs/2612.12306v1"
+  },
+  "2612.12318v1": {
+    "authors": [
+      "Siddharth Sachdeva",
+      "Sidharth Tadeparti",
+      "Hugo Ingelsson",
+      "Isabel Lopez",
+      "Aaditya Nalawade"
+    ],
+    "category": "cs.CV",
+    "summary": "Accurate tree species maps are needed for measuring and advancing carbon, biodiversity, and food-security outcomes in agroforestry, but labeled species data do not exist at scale. Data are particularly sparse in tropical countries, such as India, which have the greatest potential for agroforestry expansion. We develop a framework to scale groundtruth data to build tree species maps using a cross-v",
+    "title": "Agroforestree: A Multimodal Dataset for Individual Tree Detection and Species Identification",
+    "url": "http://arxiv.org/abs/2612.12318v1"
+  },
+  "2612.12319v1": {
+    "authors": [
+      "Junyang Chen",
+      "Jiangxin Dong",
+      "Hao Chen",
+      "Xindong Zhang",
+      "Jinshan Pan"
+    ],
+    "category": "cs.CV",
+    "summary": "We propose AGPOSR, an image super-resolution framework that adaptively orchestrates generative priors to meet the restoration needs of each region. Two observations motivate our design. Prior adaptation can yield content-specific restoration capabilities, and even regions of the same content type can benefit from different enhancement strengths. Building on the potential of prior adaptation, we fi",
+    "title": "AGPOSR: Adaptive Generative Prior Orchestration for Image Super-Resolution",
+    "url": "http://arxiv.org/abs/2612.12319v1"
+  },
+  "2612.12321v1": {
+    "authors": [
+      "Dong Duong",
+      "Anil Bhujel",
+      "Daniel Morris"
+    ],
+    "category": "cs.CV",
+    "summary": "Individual animal re-identification (Re-ID) in group-housed pens is needed for tracking through occlusions but is difficult because of high visual similarity between animals. Ear tags provide unique, fixed identity for each animal and are widely used in swine herds, but are only intermittently visible to a fixed camera. We present SwineTagNet, which combines a tag localizer trained on synthetic im",
+    "title": "Synthetic-to-Real Ear Tag Detection and Reading for Swine Re-Identification and Long-Term Tracking",
+    "url": "http://arxiv.org/abs/2612.12321v1"
+  },
+  "2612.12323v1": {
+    "authors": [
+      "Ahmad Elallaf",
+      "Noah Sizemore",
+      "Yu Zhang",
+      "Nathan Jacobs",
+      "Gongbo Liang"
+    ],
+    "category": "cs.CV",
+    "summary": "Satellite imagery enables scalable estimation of roadway crash risk without ground-level sensing. Existing satellite-based models, however, infer risk from visual appearance alone and therefore cannot distinguish visually similar roadways situated in different geographic contexts. We present STARR, a probabilistic crash risk model that conditions a Beta-distribution output on geographic locations ",
+    "title": "Location-Conditioned Crash Risk Estimation from Satellite Imagery",
+    "url": "http://arxiv.org/abs/2612.12323v1"
+  },
+  "2612.12324v1": {
+    "authors": [
+      "Jiahui Zhang",
+      "Feng Qiao",
+      "M. Usman Rafique",
+      "Yu Zhang"
+    ],
+    "category": "cs.CV",
+    "summary": "Active 3D mapping aims to reconstruct an unknown environment efficiently within a limited movement budget. Existing methods rely on deterministic occupancy predictors that smooth over ambiguous unseen geometry, requiring slow and exhaustive trajectory search to compensate for imprecise predictions during early exploration. We present Seen2Map, a framework that improves both exploration performance",
+    "title": "Seen2Map: Generative 3D Scene Priors for Active Mapping",
+    "url": "http://arxiv.org/abs/2612.12324v1"
+  },
+  "2612.12332v1": {
+    "authors": [
+      "Mehak Saleem",
+      "Eunjeong Hyeon"
+    ],
+    "category": "cs.CV",
+    "summary": "Autonomous vehicles plan their motion around the bounding boxes predicted for surrounding objects' locations, and underestimated prediction can cause an unsafe maneuver. Thus, quantifying prediction uncertainty and providing statistical bounds on the errors are crucial. Conformal prediction (CP) provides such bounds by enlarging predicted boxes to contain the true boxes with a guaranteed probabili",
+    "title": "Scene-Level Conformal Guarantees for Bird's-Eye-View Object Detection with Per-Axis Uncertainty Scales",
+    "url": "http://arxiv.org/abs/2612.12332v1"
+  },
+  "2612.12336v1": {
+    "authors": [
+      "Congyu Wang",
+      "Long Sun",
+      "Jiangxin Dong",
+      "Jinshan Pan"
+    ],
+    "category": "cs.CV",
+    "summary": "Generative real-world image super-resolution can produce perceptually convincing restorations but may introduce localized hallucinations. Repeated generation may leave the original errors unresolved while altering regions that have already been faithfully restored. This motivates selective revision of an existing restoration. However, identifying an unreliable region does not indicate whether a pa",
+    "title": "ReViseSR: Revising Generative Real-World Super-Resolution Where It Fails",
+    "url": "http://arxiv.org/abs/2612.12336v1"
+  },
+  "2612.12339v1": {
+    "authors": [
+      "Xiang Gao",
+      "Hui Tian",
+      "Yanming Zhu",
+      "Xuefei Yin",
+      "Alan Wee-Chung Liew"
+    ],
+    "category": "cs.CV",
+    "summary": "EEG-based visual decoding aims to identify visual stimuli from neural activity and provides a computational tool for investigating brain-to-vision correspondence. Existing methods commonly align EEG signals with visual representations in a single embedding space, overlooking the hierarchical organization of visual processing and temporal dynamics of neural responses. To address these limitations, ",
+    "title": "Rewiring Brain-to-Vision Mapping: Hierarchical Embedding Alignment for Brain Decoding",
+    "url": "http://arxiv.org/abs/2612.12339v1"
+  },
+  "2612.12341v1": {
+    "authors": [
+      "Ruoyu Wang",
+      "Qingdong He",
+      "Xu Peng",
+      "Yu Wu",
+      "Yabiao Wang"
+    ],
+    "category": "cs.CV",
+    "summary": "Long-horizon autoregressive (AR) video generation requires compact memory that preserves persistent information while adapting to evolving content. Existing methods typically preserve history through post-hoc selection or compression of previously generated visual representations and reuse them as static context. While effective for preserving past information, these static memories cannot adapt t",
+    "title": "ARMem: Autoregressive Latent Memory for Streaming Video Generation",
+    "url": "http://arxiv.org/abs/2612.12341v1"
+  },
+  "2612.12344v1": {
+    "authors": [
+      "Qirui Chen",
+      "Lunjie Zhu",
+      "Yumeng Zhang",
+      "Jun Zhang"
+    ],
+    "category": "cs.CV",
+    "summary": "Joint audio-video diffusion transformers have achieved remarkable generation quality, but they suffer from high computational costs. In particular, attention consumes 66% of the denoising time in MiniMax-H3. Since video tokens form over 98% of the sequence, their computation dominates this cost. Existing sparse attention methods overlook the role of audio in joint generation, while current joint a",
+    "title": "StripeAttn: Continuous Temporal Stripes for Training-Free Sparse Attention in Joint Audio-Video Generation",
+    "url": "http://arxiv.org/abs/2612.12344v1"
+  },
+  "2612.12350v1": {
+    "authors": [
+      "He Gao",
+      "Baoxiang Huang",
+      "Milena Radenkovic",
+      "Ge Chen"
+    ],
+    "category": "cs.CV",
+    "summary": "SAR-to-optical image translation (S2OIT) aims to convert all-weather, day-and-night Synthetic Aperture Radar (SAR) observations into intuitive optical representations. However, this translation is fundamentally challenged by a cross-frequency uncertainty: high spatial frequency responses in SAR images can indicate either sharp boundaries that must be preserved or speckle that should be smoothed, w",
+    "title": "Learning Heterogeneous Spatial Frequency Mappings for SAR-to-Optical Image Translation via Mixture-of-Experts Routing",
+    "url": "http://arxiv.org/abs/2612.12350v1"
   }
 }
