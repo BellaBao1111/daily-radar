@@ -1,0 +1,146 @@
+{
+  "C++": [
+    {
+      "created": "2026-12-05",
+      "description": "",
+      "name": "MiniMax-AI/MFlashKV",
+      "stars": 2619,
+      "url": "https://github.com/MiniMax-AI/MFlashKV"
+    },
+    {
+      "created": "2026-12-09",
+      "description": "",
+      "name": "tiann/iDroid",
+      "stars": 918,
+      "url": "https://github.com/tiann/iDroid"
+    },
+    {
+      "created": "2026-12-07",
+      "description": "Windows 10/11 DWM (dwm.exe) & input stability daemon: fixes desktop and mouse stutter under heavy CPU/GPU load via core isolation, WDDM GPU priority, and DWM auto-heal",
+      "name": "LoreanXavier/WinCompositorGuard",
+      "stars": 416,
+      "url": "https://github.com/LoreanXavier/WinCompositorGuard"
+    },
+    {
+      "created": "2026-12-03",
+      "description": "《蓝色星原: 旅谣》开源辅助工具 by Cabbird Team",
+      "name": "CabbirdAP/Kibo",
+      "stars": 366,
+      "url": "https://github.com/CabbirdAP/Kibo"
+    },
+    {
+      "created": "2026-12-07",
+      "description": "60 FPS WebGPU neural physics optimizer (22.5 KB FP16 SRAM, 2-level V-cycle, VT+EE Planar-DAT, cloth + Neo-Hookean tets + ABD)",
+      "name": "wrong-nebula/tinyNeDO",
+      "stars": 280,
+      "url": "https://github.com/wrong-nebula/tinyNeDO"
+    },
+    {
+      "created": "2026-12-07",
+      "description": "Independent PHOTON reconstruction and .photon tools.",
+      "name": "kiyo2010/Fujitsu-Kozuchi-PHOTON-Rebuilt-Ver",
+      "stars": 276,
+      "url": "https://github.com/kiyo2010/Fujitsu-Kozuchi-PHOTON-Rebuilt-Ver"
+    },
+    {
+      "created": "2026-12-03",
+      "description": "GTA VI Mod Menu / Trainer for VIctory, foxhound & darner",
+      "name": "ACDevkit/Kerosene",
+      "stars": 259,
+      "url": "https://github.com/ACDevkit/Kerosene"
+    },
+    {
+      "created": "2026-12-04",
+      "description": "Run a 35B model at 125+ tok/s on an 8 GB laptop GPU with 128K context.",
+      "name": "dialectmaterial/extensa",
+      "stars": 173,
+      "url": "https://github.com/dialectmaterial/extensa"
+    },
+    {
+      "created": "2026-12-04",
+      "description": "Fast C++20/CUDA NVFP4 inference engine for Qwen4-35B-A3B on Blackwell (RTX 5090 / PRO 6000) — DFlash2, 256K ctx, native --loop",
+      "name": "satellitedown/qwengine",
+      "stars": 166,
+      "url": "https://github.com/satellitedown/qwengine"
+    },
+    {
+      "created": "2026-12-08",
+      "description": "LarpCity Neo: experimental C++ edition of LarpCity. NOT the regular release (that is larpcity/larp).",
+      "name": "larpcity/larpcity-neo",
+      "stars": 154,
+      "url": "https://github.com/larpcity/larpcity-neo"
+    }
+  ],
+  "Swift": [
+    {
+      "created": "2026-12-06",
+      "description": "微信实验室：在 iPhone 上开关微信灰度实验，不注入、不重签、不越狱",
+      "name": "huami1314/WCLab",
+      "stars": 462,
+      "url": "https://github.com/huami1314/WCLab"
+    },
+    {
+      "created": "2026-12-04",
+      "description": "A native macOS project management tool",
+      "name": "igorsyrbu/openboard",
+      "stars": 449,
+      "url": "https://github.com/igorsyrbu/openboard"
+    },
+    {
+      "created": "2026-12-04",
+      "description": "支持 iOS 与 Android 系统的 Google AI Studio 本地 API 网关",
+      "name": "GoldenglowMeow/GGGateway",
+      "stars": 195,
+      "url": "https://github.com/GoldenglowMeow/GGGateway"
+    },
+    {
+      "created": "2026-12-03",
+      "description": "macOS screen saver: a clownfish and its anemone drawn in ASCII, with an ambient loop",
+      "name": "a0s/ascii-reef",
+      "stars": 155,
+      "url": "https://github.com/a0s/ascii-reef"
+    },
+    {
+      "created": "2026-12-08",
+      "description": "Cohere Transcribe 2.0 Nano on hand-written Metal kernels: about 400x real time on an M5 Pro, the same accuracy as Cohere's own code, word timestamps, and an optional 200 MB model.",
+      "name": "BradleyFarquharson/cohere-metal",
+      "stars": 137,
+      "url": "https://github.com/BradleyFarquharson/cohere-metal"
+    },
+    {
+      "created": "2026-12-07",
+      "description": "Dew, a web browser for macOS",
+      "name": "computer-agent-labs/dew",
+      "stars": 129,
+      "url": "https://github.com/computer-agent-labs/dew"
+    },
+    {
+      "created": "2026-12-03",
+      "description": "Native clipboard history, screenshot & scrolling capture, auto-zoom screen recording, pin-to-screen, collage & local Todo/QR workbench for macOS (Swift 6) and Windows (C# / WinUI 3 AOT)",
+      "name": "k7airos/PastePlus",
+      "stars": 128,
+      "url": "https://github.com/k7airos/PastePlus"
+    },
+    {
+      "created": "2026-12-06",
+      "description": "",
+      "name": "tikipro7/TikiDownload",
+      "stars": 100,
+      "url": "https://github.com/tikipro7/TikiDownload"
+    },
+    {
+      "created": "2026-12-05",
+      "description": "CocoaTop-inspired iOS process monitor with live CPU and RAM readings and trace-based process details.",
+      "name": "abooodix0/SysMetricMeasurement",
+      "stars": 92,
+      "url": "https://github.com/abooodix0/SysMetricMeasurement"
+    },
+    {
+      "created": "2026-12-06",
+      "description": "Prisim Browser for iOS — Safari looks, real privacy, 107k+ adblock rules, WebExtensions (iOS 18.4+), Task Manager & Sparkle AI.",
+      "name": "Alzaden/PrisimBrowser",
+      "stars": 85,
+      "url": "https://github.com/Alzaden/PrisimBrowser"
+    }
+  ]
+}
