@@ -1,0 +1,180 @@
+{
+  "2612.13471v1": {
+    "authors": [
+      "Jeremiah Adepoju",
+      "Thanni Adewuyi",
+      "Qahhar Okenla",
+      "Sandra Oko-Oba",
+      "Lily Aimas-Love"
+    ],
+    "category": "cs.CL",
+    "summary": "Maternal and perinatal prediction in low-resource settings often has few labeled records to learn from and limited compute to deploy on. We present nanoMaternalPFN, a family of lightweight tabular foundation models with three configurations of 357K, 830K and 2.75M parameters, pretrained on synthetic tasks and predicting from labeled context records with frozen weights. We evaluate two Tiny checkpo",
+    "title": "nanoMaternalPFN: A Family of Efficient Lightweight Tabular Foundation Models for Maternal and Perinatal Health Prediction",
+    "url": "http://arxiv.org/abs/2612.13471v1"
+  },
+  "2612.13521v1": {
+    "authors": [
+      "Jihao Zhao",
+      "Shuaishuai Zu",
+      "Chunlai Zhou",
+      "Peng Liu",
+      "Biao Qin"
+    ],
+    "category": "cs.CL",
+    "summary": "Generative writing requires models to infer objectives and constraints that are only partially expressed in a prompt and that vary across contexts while recurring across related tasks. Direct generation leaves these requirements implicit, while existing guidance commonly remains fixed in model parameters or confined to individual prompts. We formulate writing as requirement learning at two coupled",
+    "title": "LoopWriter: Closed-Loop Requirement Learning for Generative Writing via Keypoint Mining and Ontology Evolution",
+    "url": "http://arxiv.org/abs/2612.13521v1"
+  },
+  "2612.13531v1": {
+    "authors": [
+      "Zhicheng Zheng",
+      "Cheng Zhang",
+      "Shengping Yu",
+      "Tianxiang Zhao"
+    ],
+    "category": "cs.CL",
+    "summary": "Block diffusion language models enable KV caching and variable-length generation by replacing full-sequence bidirectional attention with fixed-size blocks that are bidirectional internally but autoregressive across them. We show that this cross-block autoregression brings the reversal curse back when a fact spans two blocks, which we call the block boundary curse. After fine-tuning three block dif",
+    "title": "The Block Boundary Curse: How Block Diffusion Language Models Bring Back the Reversal Curse",
+    "url": "http://arxiv.org/abs/2612.13531v1"
+  },
+  "2612.13543v1": {
+    "authors": [
+      "Ziqi Wang",
+      "Boyan Han",
+      "Yiwei Wang",
+      "Junsong Yuan",
+      "Yujun Cai"
+    ],
+    "category": "cs.CL",
+    "summary": "This paper investigates the uneven utilization of speech and nonspeech (sound and music) audio in large audio-language models (LALMs). Existing studies primarily evaluate audio understanding through task accuracy or examine audio-text reliance at an aggregate level, leaving audio-type-specific utilization mechanisms largely unexplored. However, high accuracy on nonspeech tasks may reflect reliance",
+    "title": "Not All Audio Counts: Diagnosing and Mitigating the Speech-Nonspeech Gap in Large Audio-Language Models",
+    "url": "http://arxiv.org/abs/2612.13543v1"
+  },
+  "2612.13552v1": {
+    "authors": [
+      "Ian Wu",
+      "Yuxiao Qu",
+      "Amrith Setlur",
+      "Shilun Li",
+      "Xuandi Ren"
+    ],
+    "category": "cs.CL",
+    "summary": "LLMs have become increasingly capable of solving difficult problems, with much of this progress driven by scaling test-time compute through chain-of-thought (CoT) reasoning. However, we find that as generated CoT grows longer, an increasing fraction of computation is spent developing and refining approaches already pursued earlier in the same CoT, rather than exploring new directions. We call this",
+    "title": "Training Language Models to Orchestrate Their Own Exploration",
+    "url": "http://arxiv.org/abs/2612.13552v1"
+  },
+  "2612.13565v1": {
+    "authors": [
+      "Ravi Kiran Chikkala",
+      "Jemsungba Walling",
+      "Lennart Keller",
+      "Goran Glavaš"
+    ],
+    "category": "cs.CL",
+    "summary": "We present our submission to the COILD-INDIC-MT 2026 shared task, which focuses on direct translation across six pairs of Indian languages, facilitating machine translation for under-resourced Indian languages. Specifically, we participate in the unconstrained track, which permits fine-tuning of pretrained models. Within this setting, we evaluate open-source decoder-only large language models (LLM",
+    "title": "WüNLP at COILD-INDIC-MT 2026: LoRA-Tuned LLMs for Direct Indic-Indic Translation and the Cost of Romanization",
+    "url": "http://arxiv.org/abs/2612.13565v1"
+  },
+  "2612.13575v1": {
+    "authors": [
+      "David Tarjan"
+    ],
+    "category": "cs.CL",
+    "summary": "The number of parameters an LLM can hold is limited by the memory capacity of the accelerators it runs on. Structures that allow parameters to be off-loaded from accelerator memory are thus valuable and have been extensively studied. Among these, the work on adding embeddings to modern LLM architectures has reached production models. Here we introduce N-gram PLE, a per-layer embedding that indexes",
+    "title": "Many Sites, Rich Gates: Scaling LLMs with Per-Layer N-gram Embeddings",
+    "url": "http://arxiv.org/abs/2612.13575v1"
+  },
+  "2612.13587v1": {
+    "authors": [
+      "Ziru Chen",
+      "Ramya Sree Boppana",
+      "Linfeng Song",
+      "Mehran Khodabandeh",
+      "Nanyun Peng"
+    ],
+    "category": "cs.CL",
+    "summary": "Skill-based self-evolution offers a promising way for agents to learn from their experience, but existing methods largely rely on external verifiers to identify successful and failed trajectories. This assumption breaks down for many real-world professional tasks, where success is qualitative, implicit, and difficult to verify. In this paper, we study whether skill evolution can succeed in this no",
+    "title": "Reference-Free Skill-Based Self-Evolution for Professional Work",
+    "url": "http://arxiv.org/abs/2612.13587v1"
+  },
+  "2612.13589v1": {
+    "authors": [
+      "Sike Xiang",
+      "Yuqicheng Zhu",
+      "Bohang Sun",
+      "Amir Atapour-Abarghouei",
+      "Jialin Yu"
+    ],
+    "category": "cs.CL",
+    "summary": "Diffusion large language models (dLLMs) generate answers through iterative denoising, where an incorrect answer along one trajectory does not necessarily preclude a correct answer along another. A phrase-level reachability analysis on Dream shows that the reference answer remains latently reachable for 15.04\\% of default errors on SimpleQA at a candidate depth of 20. However, we observe a temporal",
+    "title": "Not All Errors Are Final: Hallucination Mitigation as Trajectory Search in Diffusion Language Models",
+    "url": "http://arxiv.org/abs/2612.13589v1"
+  },
+  "2612.13614v1": {
+    "authors": [
+      "Umair Mehmood Imam"
+    ],
+    "category": "cs.CL",
+    "summary": "We present Bineric Heimdal, a model that masks personal data (PII) in text before it reaches any LLM, and puts the real values back in the answer, in 25 European languages. On REDACT, a third-party benchmark, in its 13 European languages, Heimdal leaves 7.9% of personal-data characters visible, against 12.9% for GLiNER2 and 16.0% for OpenAI privacy-filter, and it is the lowest of all six models we",
+    "title": "Heimdal: A PII Masking Model That Outperforms OpenAI's Privacy Filter and GLiNER2",
+    "url": "http://arxiv.org/abs/2612.13614v1"
+  },
+  "2612.13623v1": {
+    "authors": [
+      "David Hartmann",
+      "Anna Ricarda Luther",
+      "LK Seiling",
+      "Dimitri Staufer",
+      "Manuel Tonneau"
+    ],
+    "category": "cs.CL",
+    "summary": "Researchers increasingly use automated toxicity scores from Perspective API, moderation endpoints, guard models, open classifiers, and LLM judges to evaluate language models and measure harmful speech. Each score depends on a tool, its version, and its configuration, yet published studies mostly present scores as a property of the text. As Perspective shuts down at the end of 2026 and researchers ",
+    "title": "The Mismeasure of Toxicity: Most Published Scores Cannot Be Identified, Reproduced, or Validated",
+    "url": "http://arxiv.org/abs/2612.13623v1"
+  },
+  "2612.13658v1": {
+    "authors": [
+      "Stephen Kiilu",
+      "Kimberly L. Ray",
+      "Austin J. Leigh",
+      "Franco Pestilli"
+    ],
+    "category": "cs.CL",
+    "summary": "Coordinated communication between cortical regions relies on white matter (WM) structural connectivity, which makes up half of human brain volume and is vital for understanding development, aging, and disease. Advances in diffusion MRI (dMRI) and tractography allow in vivo mapping of major WM tracts across individuals. However, rapid literature growth and a lack of standardized reporting hinder au",
+    "title": "A standardized schema for automated meta-analysis of white-matter tracts literature",
+    "url": "http://arxiv.org/abs/2612.13658v1"
+  },
+  "2612.13667v1": {
+    "authors": [
+      "Mina Mikhael"
+    ],
+    "category": "cs.CL",
+    "summary": "Does a language model contain a representation of the correct answer to a causal question even when it does not give that answer? Studies have shown that the hidden states of a model encode information that the model does not necessarily output. We test this gap on the Corr2Cause benchmark for two instruction-tuned models, by comparing what linear probes can recover from the hidden states against ",
+    "title": "Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?",
+    "url": "http://arxiv.org/abs/2612.13667v1"
+  },
+  "2612.13673v1": {
+    "authors": [
+      "Laurentiu-Georgian Vasilescu",
+      "Ritvik Gupta",
+      "Pavlos Andreadis"
+    ],
+    "category": "cs.CL",
+    "summary": "AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition for studying whether it supports a person's agency or exploits them. Large language model (LLM) judges can score the behavior, but agreement with human raters, their standard validation, shows that the",
+    "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+    "url": "http://arxiv.org/abs/2612.13673v1"
+  },
+  "2612.13684v1": {
+    "authors": [
+      "Jiaqi Li",
+      "Yutong Bian",
+      "Yanglin Zhang",
+      "Zihao Wang",
+      "Wancheng Niu"
+    ],
+    "category": "cs.CL",
+    "summary": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynchronous backend LLM agent, handling direct conversation and tool calls while letting users hear progress, interrupt, or steer ongoing tasks. Our data and models ",
+    "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+    "url": "http://arxiv.org/abs/2612.13684v1"
+  }
+}
