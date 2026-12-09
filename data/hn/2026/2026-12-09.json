@@ -1,0 +1,212 @@
+{
+  "50771154": {
+    "author": "tech234a",
+    "comments": 71,
+    "points": 228,
+    "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
+    "url": "https://twitter.com/paulmillr/status/2129049156719427881"
+  },
+  "50773150": {
+    "author": "Brajeshwar",
+    "comments": 243,
+    "points": 232,
+    "title": "Why did big pharmaceutical companies abandon antibiotics?",
+    "url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies"
+  },
+  "50774622": {
+    "author": "lowdanie",
+    "comments": 19,
+    "points": 60,
+    "title": "Understanding the VP ≠ VNP Proof",
+    "url": "https://www.daniellowengrub.com/blog/2026/11/29/vnp"
+  },
+  "50780575": {
+    "author": "azhenley",
+    "comments": 64,
+    "points": 292,
+    "title": "The 10 Levels of Shader Math",
+    "url": "https://fragcoord.xyz/t/tf1bv2g5"
+  },
+  "50783705": {
+    "author": "Bluestein",
+    "comments": 24,
+    "points": 70,
+    "title": "Moon Bounce Elint: The monitoring of Soviet radars by way of the moon [pdf]",
+    "url": "https://www.cia.gov/resources/csi/static/Moon-Bounce-Elint.pdf"
+  },
+  "50788503": {
+    "author": "zdw",
+    "comments": 62,
+    "points": 128,
+    "title": "Ed448 – Goldilocks and Elliptic Curve Cryptography",
+    "url": "https://www.johndcook.com/blog/2026/12/06/ed448/"
+  },
+  "50806994": {
+    "author": "mpweiher",
+    "comments": 413,
+    "points": 465,
+    "title": "Local LLM development is here?",
+    "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/"
+  },
+  "50809071": {
+    "author": "encyclopedism",
+    "comments": 660,
+    "points": 1037,
+    "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+    "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
+  },
+  "50810026": {
+    "author": "g0xA52A2A",
+    "comments": 8,
+    "points": 36,
+    "title": "Solving the K8s-1M Problem",
+    "url": "https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/"
+  },
+  "50810899": {
+    "author": "vinhnx",
+    "comments": 192,
+    "points": 578,
+    "title": "State of AI, 2026",
+    "url": "https://openrouter.ai/state-of-ai/2026"
+  },
+  "50810966": {
+    "author": "ollin",
+    "comments": 574,
+    "points": 1253,
+    "title": "Nano Banana 3",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+  },
+  "50812260": {
+    "author": "tosh",
+    "comments": 1051,
+    "points": 425,
+    "title": "I am curious about the anti-AI motivations",
+    "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907"
+  },
+  "50813095": {
+    "author": "lnivlac",
+    "comments": 123,
+    "points": 480,
+    "title": "Vega",
+    "url": "https://www.nianticspatial.com/blog/vega"
+  },
+  "50813672": {
+    "author": "tptacek",
+    "comments": 189,
+    "points": 466,
+    "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+    "url": "https://web.eecs.umich.edu/~paulgrub/essay.html"
+  },
+  "50814216": {
+    "author": "marjancek",
+    "comments": 12,
+    "points": 33,
+    "title": "The Unruh effect, without the acceleration",
+    "url": "https://physics.aps.org/articles/pdf/10.1103/Physics.19.160"
+  },
+  "50814242": {
+    "author": "the-needful",
+    "comments": 167,
+    "points": 95,
+    "title": "What are OnlyFans creators really selling?",
+    "url": "https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling"
+  },
+  "50818064": {
+    "author": "droidjj",
+    "comments": 196,
+    "points": 669,
+    "title": "Anneal – Formal verification for Rust programs in Lean 4",
+    "url": "https://github.com/google/anneal"
+  },
+  "50818230": {
+    "author": "TanZeng",
+    "comments": 22,
+    "points": 190,
+    "title": "Building a networking switch ASIC chip",
+    "url": "https://essenceia.github.io/projects/expresso/"
+  },
+  "50818663": {
+    "author": "datruck",
+    "comments": 194,
+    "points": 414,
+    "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+    "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/"
+  },
+  "50819142": {
+    "author": "signa11",
+    "comments": 33,
+    "points": 150,
+    "title": "The Intel 8087 chip: logarithm algorithms",
+    "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html"
+  },
+  "50820041": {
+    "author": "theanonymousone",
+    "comments": 54,
+    "points": 67,
+    "title": "We Are All Playable Characters",
+    "url": "https://asteriskmag.com/issues/16/we-are-all-playable-characters"
+  },
+  "50820868": {
+    "author": "mobiuscog",
+    "comments": 80,
+    "points": 82,
+    "title": "Ask HN: What are the best resources/examples for writing well?",
+    "url": "https://news.ycombinator.com/item?id=50820868"
+  },
+  "50821821": {
+    "author": "fbrusch",
+    "comments": 68,
+    "points": 62,
+    "title": "Quantum attacks on ECC within the block times of most cryptocurrencies",
+    "url": "https://arxiv.org/abs/2612.13694"
+  },
+  "50822639": {
+    "author": "frizlab",
+    "comments": 15,
+    "points": 65,
+    "title": "SwiftCrossUI",
+    "url": "https://swiftcrossui.dev"
+  },
+  "50822944": {
+    "author": "blackcatsec",
+    "comments": 561,
+    "points": 632,
+    "title": "Why are we taking AI executives seriously?",
+    "url": "https://news.ycombinator.com/item?id=50822944"
+  },
+  "50823377": {
+    "author": "goatley",
+    "comments": 117,
+    "points": 302,
+    "title": "Theta. The first foundation model of neural networks",
+    "url": "https://weightspacelabs.ai/theta/"
+  },
+  "50825254": {
+    "author": "jbrunclik",
+    "comments": 9,
+    "points": 29,
+    "title": "HashiCorp has identified unauthorized access to HCP Terraform",
+    "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844"
+  },
+  "50825328": {
+    "author": "geox",
+    "comments": 57,
+    "points": 86,
+    "title": "Anthropic tries to block Claude from being used to crack security systems",
+    "url": "https://www.bbc.com/news/articles/cmg46px4gee7o"
+  },
+  "50825765": {
+    "author": "pierreneter",
+    "comments": 103,
+    "points": 174,
+    "title": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
+    "url": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/"
+  },
+  "50826329": {
+    "author": "hn_acker",
+    "comments": 3,
+    "points": 10,
+    "title": "Trump is using a children's privacy payout to build a monument to himself",
+    "url": "https://www.publicnotice.co/p/trump-arch-funding-tiktok-settlement"
+  }
+}
