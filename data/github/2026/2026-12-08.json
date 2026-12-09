@@ -1,4 +1,76 @@
 {
+  "C++": [
+    {
+      "created": "2026-12-02",
+      "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "name": "mxhm11cr/WSM",
+      "stars": 5921,
+      "url": "https://github.com/mxhm11cr/WSM"
+    },
+    {
+      "created": "2026-12-05",
+      "description": "",
+      "name": "MiniMax-AI/MFlashKV",
+      "stars": 2456,
+      "url": "https://github.com/MiniMax-AI/MFlashKV"
+    },
+    {
+      "created": "2026-12-02",
+      "description": "0.4 MB native remote desktop (win+mac), ultra-low-latency, butter smooth, built on Tailscale.",
+      "name": "LewisOrton/tailremote",
+      "stars": 425,
+      "url": "https://github.com/LewisOrton/tailremote"
+    },
+    {
+      "created": "2026-12-07",
+      "description": "Windows 10/11 DWM (dwm.exe) & input stability daemon: fixes desktop and mouse stutter under heavy CPU/GPU load via core isolation, WDDM GPU priority, and DWM auto-heal",
+      "name": "LoreanXavier/WinCompositorGuard",
+      "stars": 404,
+      "url": "https://github.com/LoreanXavier/WinCompositorGuard"
+    },
+    {
+      "created": "2026-12-03",
+      "description": "《蓝色星原: 旅谣》开源辅助工具 by Cabbird Team",
+      "name": "CabbirdAP/Kibo",
+      "stars": 363,
+      "url": "https://github.com/CabbirdAP/Kibo"
+    },
+    {
+      "created": "2026-12-02",
+      "description": "Bare-metal C++20/CUDA LLM inference for Qwen4-35B-A3B & Inkling-2-Mini — 718 tok/s live chat (906 tok/s code DFlash2, 787 tok/s Native MTP), 1M context + Vision on one 24 GiB GPU, zero Python",
+      "name": "sfumato-ai/seppia",
+      "stars": 290,
+      "url": "https://github.com/sfumato-ai/seppia"
+    },
+    {
+      "created": "2026-12-07",
+      "description": "Independent PHOTON reconstruction and .photon tools.",
+      "name": "kiyo2010/Fujitsu-Kozuchi-PHOTON-Rebuilt-Ver",
+      "stars": 271,
+      "url": "https://github.com/kiyo2010/Fujitsu-Kozuchi-PHOTON-Rebuilt-Ver"
+    },
+    {
+      "created": "2026-12-02",
+      "description": "An MLIR-based lifter and deobfuscator for obfuscated code. x86-64 · i386 · AArch64 · ARMv7 · eBPF · Android DEX · Java (JVM) · JavaScript · WebAssembly ELF · PE · Mach-O (macOS, iOS) · eBPF ELF · APK ",
+      "name": "pgarba/kraftwerk",
+      "stars": 249,
+      "url": "https://github.com/pgarba/kraftwerk"
+    },
+    {
+      "created": "2026-12-07",
+      "description": "60 FPS WebGPU neural physics optimizer (22.5 KB FP16 SRAM, 2-level V-cycle, VT+EE Planar-DAT, cloth + Neo-Hookean tets + ABD)",
+      "name": "wrong-nebula/tinyNeDO",
+      "stars": 209,
+      "url": "https://github.com/wrong-nebula/tinyNeDO"
+    },
+    {
+      "created": "2026-12-03",
+      "description": "GTA VI Mod Menu / Trainer for VIctory, foxhound & darner",
+      "name": "ACDevkit/Kerosene",
+      "stars": 208,
+      "url": "https://github.com/ACDevkit/Kerosene"
+    }
+  ],
   "Python": [
     {
       "created": "2026-12-02",
@@ -69,6 +141,78 @@
       "name": "viante-ai/free-face-recognition",
       "stars": 455,
       "url": "https://github.com/viante-ai/free-face-recognition"
+    }
+  ],
+  "Zig": [
+    {
+      "created": "2026-12-06",
+      "description": "Local 3D UI cinema stage & deterministic 4K renderer",
+      "name": "0xBreadguy/dolly",
+      "stars": 65,
+      "url": "https://github.com/0xBreadguy/dolly"
+    },
+    {
+      "created": "2026-12-05",
+      "description": "A small Zig + Metal inference engine and terminal coding agent for Qwen4-35B-A3B on Apple Silicon",
+      "name": "ddalcu/mote",
+      "stars": 62,
+      "url": "https://github.com/ddalcu/mote"
+    },
+    {
+      "created": "2026-12-06",
+      "description": "Qwen4-35B-A3B FP8 for DGX Spark with Cyber Ablitirated lane",
+      "name": "MiaAI-Lab/Qwen4-35B-FP8-DGX-Spark",
+      "stars": 61,
+      "url": "https://github.com/MiaAI-Lab/Qwen4-35B-FP8-DGX-Spark"
+    },
+    {
+      "created": "2026-12-03",
+      "description": "Fast, zero-dependency, zero-allocation SLH-DSA (FIPS 205) in Zig",
+      "name": "gakonst/fastslhdsa",
+      "stars": 13,
+      "url": "https://github.com/gakonst/fastslhdsa"
+    },
+    {
+      "created": "2026-12-03",
+      "description": "A cross-platform terminal workspace for remote development and AI agent workflows, powered by libghostty-vt",
+      "name": "muhammad-a-khan/WispTerm",
+      "stars": 8,
+      "url": "https://github.com/muhammad-a-khan/WispTerm"
+    },
+    {
+      "created": "2026-12-04",
+      "description": "A quiet desk clone built with Gooey",
+      "name": "duanebester/quiet-desk",
+      "stars": 7,
+      "url": "https://github.com/duanebester/quiet-desk"
+    },
+    {
+      "created": "2026-12-06",
+      "description": "Run Qwen4-35B as a fast, zero-dependency local coding agent on 16GB Apple Silicon — pure Zig & Metal.",
+      "name": "fxsjy/AirMind",
+      "stars": 7,
+      "url": "https://github.com/fxsjy/AirMind"
+    },
+    {
+      "created": "2026-12-04",
+      "description": "Terminal coding agent written in Zig with sandboxed QuickJS codemode, MCP, and lossless session journals",
+      "name": "mikeyobrien/simplex-agent",
+      "stars": 6,
+      "url": "https://github.com/mikeyobrien/simplex-agent"
+    },
+    {
+      "created": "2026-12-06",
+      "description": "Standalone Zig + Clay + instanced GLES3/OpenGL UI micro-engine with deterministic headless EGL/CGL verification",
+      "name": "0xBreadguy/kiln",
+      "stars": 6,
+      "url": "https://github.com/0xBreadguy/kiln"
+    },
+    {
+      "created": "2026-12-02",
+      "description": "Tinker backend for Inkling 2 Mini (varloop) for RX 7900 XTX",
+      "name": "ojus1/Tinkling",
+      "stars": 5,
+      "url": "https://github.com/ojus1/Tinkling"
     }
   ]
 }
