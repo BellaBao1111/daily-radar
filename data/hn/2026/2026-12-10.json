@@ -6,6 +6,34 @@
     "title": "Ancient islanders ferried wallabies across the open sea",
     "url": "https://www.science.org/content/article/ancient-islanders-ferried-wallabies-across-open-sea"
   },
+  "50793339": {
+    "author": "notinvariant",
+    "comments": 5,
+    "points": 63,
+    "title": "Learning differential equations from noisy time series on CPU in O(1) memory",
+    "url": "https://causisresearch.com/notes/odes-in-constant-memory/"
+  },
+  "50797314": {
+    "author": "northlondoner",
+    "comments": 5,
+    "points": 16,
+    "title": "C# NATS: C# AI and distributed computing",
+    "url": "https://github.com/nats-io/nats.net"
+  },
+  "50798046": {
+    "author": "ishikawa",
+    "comments": 33,
+    "points": 105,
+    "title": "Raspberry Pi 5 sees suspend to RAM support",
+    "url": "https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/"
+  },
+  "50799357": {
+    "author": "aray07",
+    "comments": 3,
+    "points": 73,
+    "title": "A better description of LSM trees",
+    "url": "https://www.scattered-thoughts.net/writing/a-better-description-of-lsm-trees/"
+  },
   "50803988": {
     "author": "gmays",
     "comments": 3,
@@ -15,15 +43,15 @@
   },
   "50804005": {
     "author": "Aryon111",
-    "comments": 11,
-    "points": 64,
-    "title": "Toaster – turns whatever's playing into live Strudel code",
+    "comments": 19,
+    "points": 137,
+    "title": "Toaster – Turns whatever’s playing into live Strudel code",
     "url": "https://toaster.locust.lol"
   },
   "50807851": {
     "author": "LaurensBER",
-    "comments": 24,
-    "points": 101,
+    "comments": 80,
+    "points": 256,
     "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
     "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/"
   },
@@ -34,10 +62,17 @@
     "title": "Early Humans May Have Kept Souvenirs to Help Remember Their Lives",
     "url": "https://www.sci.news/archaeology/paleolithic-souvenirs-15229.html"
   },
+  "50812380": {
+    "author": "NaOH",
+    "comments": 2,
+    "points": 29,
+    "title": "How to Cite a Fried Egg",
+    "url": "https://joinreboot.org/p/how-to-cite-a-fried-egg"
+  },
   "50817238": {
     "author": "toomuchtodo",
-    "comments": 10,
-    "points": 27,
+    "comments": 83,
+    "points": 180,
     "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
     "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/"
   },
@@ -47,6 +82,13 @@
     "points": 349,
     "title": "Ask HN: What are the best resources/examples for writing well?",
     "url": "https://news.ycombinator.com/item?id=50820868"
+  },
+  "50821619": {
+    "author": "mooreds",
+    "comments": 18,
+    "points": 60,
+    "title": "Wonder where generic drug names come from? Two women in Chicago, that's where",
+    "url": "https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html"
   },
   "50822139": {
     "author": "OccamsMirror",
@@ -64,15 +106,15 @@
   },
   "50823377": {
     "author": "goatley",
-    "comments": 176,
-    "points": 536,
+    "comments": 185,
+    "points": 582,
     "title": "Theta – A foundation model trained on neural network weights directly",
     "url": "https://weightspacelabs.ai/theta/"
   },
   "50826306": {
     "author": "charlieok",
-    "comments": 392,
-    "points": 992,
+    "comments": 494,
+    "points": 1223,
     "title": "The internet needs new locks. Don't let NSA pick them",
     "url": "https://soghoian.net/blog/internet-needs-new-locks/"
   },
@@ -113,8 +155,8 @@
   },
   "50828804": {
     "author": "testemailfordg2",
-    "comments": 87,
-    "points": 214,
+    "comments": 117,
+    "points": 304,
     "title": ".NET Framework flaw lets unauthenticated attackers run code",
     "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce"
   },
@@ -127,8 +169,8 @@
   },
   "50829167": {
     "author": "akka47",
-    "comments": 181,
-    "points": 368,
+    "comments": 254,
+    "points": 512,
     "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
     "url": "https://olo-desktop.com/"
   },
@@ -162,15 +204,15 @@
   },
   "50831882": {
     "author": "wondersky",
-    "comments": 32,
-    "points": 152,
+    "comments": 47,
+    "points": 208,
     "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
     "url": "https://www.fortiguard.com/psirt/FG-IR-26-290"
   },
   "50832741": {
     "author": "wondersky",
-    "comments": 109,
-    "points": 191,
+    "comments": 179,
+    "points": 291,
     "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
     "url": "https://github.com/facebookresearch/universal-brain"
   },
@@ -183,8 +225,8 @@
   },
   "50833569": {
     "author": "jeswin",
-    "comments": 52,
-    "points": 162,
+    "comments": 140,
+    "points": 408,
     "title": "Run iOS 27 as an App on Android",
     "url": "https://github.com/tiann/iDroid"
   },
@@ -198,7 +240,7 @@
   "50834275": {
     "author": "ai2l",
     "comments": 0,
-    "points": 5,
+    "points": 60,
     "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
     "url": "https://github.com/apple-aiml-research/ml-simplefold"
   },
@@ -208,5 +250,96 @@
     "points": 24,
     "title": "macOS Golden Gate appears to send analytics despite Share Mac Analytics disabled",
     "url": "https://lapcatsoftware.com/articles/2026/12/3.html"
+  },
+  "50835309": {
+    "author": "romania1",
+    "comments": 41,
+    "points": 118,
+    "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+    "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/"
+  },
+  "50835779": {
+    "author": "mark_undoio",
+    "comments": 100,
+    "points": 132,
+    "title": "Stolen ebike recovery, the FLIT way",
+    "url": "https://flit.bike/stolen-ebike-recovery-the-flit-way/"
+  },
+  "50835942": {
+    "author": "walterbell",
+    "comments": 118,
+    "points": 158,
+    "title": "Apple tests locking iPhone apps over missed device payments",
+    "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/"
+  },
+  "50835970": {
+    "author": "tee-es-gee",
+    "comments": 12,
+    "points": 62,
+    "title": "Why Postgres synchronous replication doesn't have to cost 3x",
+    "url": "https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x"
+  },
+  "50836021": {
+    "author": "janee",
+    "comments": 379,
+    "points": 639,
+    "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+    "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/"
+  },
+  "50836606": {
+    "author": "qznc",
+    "comments": 207,
+    "points": 465,
+    "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+    "url": "https://maccus.fr/en/theta-danish-social-network/"
+  },
+  "50837118": {
+    "author": "hyperknot",
+    "comments": 327,
+    "points": 1521,
+    "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+    "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/"
+  },
+  "50837317": {
+    "author": "ingve",
+    "comments": 9,
+    "points": 71,
+    "title": "Unpatched Critical Vulnerabilities in Orjson",
+    "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/"
+  },
+  "50837498": {
+    "author": "sph",
+    "comments": 18,
+    "points": 80,
+    "title": "Programming Vehicles in Games",
+    "url": "https://wassimulator.com/blog/programming-vehicles-in-games"
+  },
+  "50837516": {
+    "author": "theanonymousone",
+    "comments": 42,
+    "points": 231,
+    "title": "Qwen-SVG",
+    "url": "https://github.com/QwenLM/Qwen-SVG"
+  },
+  "50838361": {
+    "author": "acossta",
+    "comments": 10,
+    "points": 70,
+    "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+    "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+  },
+  "50838714": {
+    "author": "geox",
+    "comments": 5,
+    "points": 35,
+    "title": "FBI hack hit more than 100k people, including judges, White House staff",
+    "url": "https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/"
+  },
+  "50839045": {
+    "author": "jklingner",
+    "comments": 37,
+    "points": 43,
+    "title": "Google Translate Engineer Resigns in Protest of AI Recursive Self Improvement",
+    "url": "https://whyileftgoogle.ai/"
   }
 }
