@@ -1,0 +1,342 @@
+{
+  "2612.14610v1": {
+    "authors": [
+      "Sihan Sun",
+      "Yankun Ma",
+      "Zhihao Cui",
+      "Ying Zhang",
+      "Shurui Bai"
+    ],
+    "category": "cs.HC",
+    "summary": "Many students' blind trust in generative AI has raised concerns about over-reliance and cognitive offloading in AI-assisted learning. This study distinguishes between destructive trust and critical trust. Destructive trust refers to trusting AI primarily for its convenience, efficiency, or apparent effectiveness, which may lead to over-reliance and adverse learning outcomes. Critical trust, in con",
+    "title": "How Does AI-Empowered Socratic Questioning Influence Students' Trust and Reliance?",
+    "url": "http://arxiv.org/abs/2612.14610v1"
+  },
+  "2612.14695v1": {
+    "authors": [
+      "Mark Bugeja",
+      "Matthew Kenely",
+      "Matthew Mangion",
+      "Dylan Seychell"
+    ],
+    "category": "cs.HC",
+    "summary": "Measuring where visitors direct their attention on a work of art usually means eye-tracking or camera-based analytics, approaches that are costly, require recruited participants or biometric capture, and sit uneasily with data-protection expectations in cultural spaces. We ask how much of that insight can instead be recovered from anonymous touch-interaction logs, with no cameras, gaze hardware, o",
+    "title": "Measuring Visitor Attention through Kiosk Interaction Logs",
+    "url": "http://arxiv.org/abs/2612.14695v1"
+  },
+  "2612.14702v1": {
+    "authors": [
+      "Kevin Allain",
+      "Chansy Dieudonné Shampa",
+      "Erick Mwamba Miaka",
+      "Kat S. Rock",
+      "Cagatay Turkay"
+    ],
+    "category": "cs.HC",
+    "summary": "Integrating large language models (LLMs) into visual analytics (VA) for high-stakes decision support raises a question of how much freedom to grant, and where. Our framework places each functionality of an LLM-aided VA system on two axes, the impact of a mistake and the epistemic novelty it can add, characterises candidate implementations on a four-level scale from deterministic response to free g",
+    "title": "Constrained Integration of LLMs into Interactive Decision-Support Systems: A Case Study on African Sleeping Sickness",
+    "url": "http://arxiv.org/abs/2612.14702v1"
+  },
+  "2612.14714v1": {
+    "authors": [
+      "Mark Bugeja",
+      "Matthew Kenely",
+      "Matthew Mangion",
+      "Dylan Seychell"
+    ],
+    "category": "cs.HC",
+    "summary": "Conversational technologies are reshaping heritage interpretation, yet field evidence from live guided tours remains scarce. This paper presents an exploratory pilot study of a hybrid human-AI walking tour in Valletta, Malta, in which visitors conversed with large language model (LLM) personas of historical figures alongside a licensed human guide. Post-tour questionnaires (n = 34) measured omnich",
+    "title": "Visitor Acceptance of a Hybrid Human-AI Walking Tour",
+    "url": "http://arxiv.org/abs/2612.14714v1"
+  },
+  "2612.14754v1": {
+    "authors": [
+      "Samin Ahsan",
+      "Mehzabin Sadat Aothoi",
+      "Jannatun Noor"
+    ],
+    "category": "cs.HC",
+    "summary": "Drivers on ride-share applications need to evaluate each trip from an offer screen, usually within seconds and often while driving. We conducted a qualitative study to examine how these offer presentations shape decisions of drivers across ride-hailing apps: Uber, Pathao, and inDrive, on motorbikes, cars, and CNG auto-rickshaws in Dhaka, Bangladesh. We interviewed 20 drivers, collected adapted Raw",
+    "title": "Pressured to Accept: Decision Friction & Deceptive Patterns in Ride-Sharing Interfaces",
+    "url": "http://arxiv.org/abs/2612.14754v1"
+  },
+  "2612.14808v1": {
+    "authors": [
+      "Yichen Yu",
+      "Qiao Jin"
+    ],
+    "category": "cs.HC",
+    "summary": "People already have a compact way to say what should happen to things. On a floor plan they circle items, draw arrows to where things belong, cross out what should go, and put a question mark beside what needs checking. We propose that these familiar symbols can serve as a language for tasking robots that does not depend on the robot's body: a symbol states what should happen and where, and the ro",
+    "title": "Leviosa: Familiar Symbols as an Embodiment-Agnostic Language for Robot Tasking in XR",
+    "url": "http://arxiv.org/abs/2612.14808v1"
+  },
+  "2612.14917v1": {
+    "authors": [
+      "Bahar İlgen"
+    ],
+    "category": "cs.HC",
+    "summary": "Large language models (LLMs) increasingly support decision-making in domains where transparency and reliability are critical. Existing approaches primarily characterise uncertainty at the output level or within individual traces, offering limited insight into how uncertainty evolves within and across multiple reasoning chains. This paper presents UNTRACE, a visual analytics framework for investiga",
+    "title": "UNTRACE: Visual Analytics of Uncertainty Dynamics in LLM Reasoning Traces",
+    "url": "http://arxiv.org/abs/2612.14917v1"
+  },
+  "2612.14923v1": {
+    "authors": [
+      "Patrick Rebling",
+      "Lino Merz",
+      "Philipp Nenninger",
+      "Reiner Kriesten"
+    ],
+    "category": "cs.HC",
+    "summary": "Driving simulators model visual rendering and dynamics in detail, yet vehicle and traffic acoustics remain largely absent. Because Car Learning to Act (CARLA) lacks native audio, researchers must run silent simulations or maintain custom engine forks. We present CARLAcoustics, a modular client-side framework that adds dynamic vehicle and environmental audio to CARLA via its Python application prog",
+    "title": "CARLAcoustics: An Open-Source, Modular Approach to Dynamic Acoustic Generation for the CARLA Simulator",
+    "url": "http://arxiv.org/abs/2612.14923v1"
+  },
+  "2612.14957v1": {
+    "authors": [
+      "Rana Muhammad Ahmed",
+      "Yusra Sheikh",
+      "Farman Ali"
+    ],
+    "category": "cs.HC",
+    "summary": "How efficient is an agent compared with people? The answer depends on which people, and on when the clock is read. We re-analysed fixed default-condition runs of Claude and Qwen on 47 tasks from a public accessibility benchmark, using successful-session durations from eight sighted and eight blind or low-vision participants as alternative references. Switching from the sighted to the blind and low",
+    "title": "Whose Efficiency Counts? Human References and Time Criteria in Comparing Computer-Use Agents",
+    "url": "http://arxiv.org/abs/2612.14957v1"
+  },
+  "2612.15002v1": {
+    "authors": [
+      "Luiz José Lucas Barbosa",
+      "Ricardo Gonçalves Molinari",
+      "Leonardo Abdala Elias"
+    ],
+    "category": "cs.HC",
+    "summary": "Continuous finger-kinematics decoding from high-density surface electromyography (HD sEMG) requires short temporal windows for responsive control and few electrodes for practical wearable systems. We present the Global View Transformer (GVT), which combines causal temporal attention with attention over learned latent features, and evaluate it on 128-channel HD-sEMG from 21 healthy participants per",
+    "title": "Global View Transformer for Finger Kinematics Decoding from Short Temporal Windows with Sparse Electrode Sets of HD sEMG",
+    "url": "http://arxiv.org/abs/2612.15002v1"
+  },
+  "2612.15065v1": {
+    "authors": [
+      "Rhys Jacka",
+      "Paola R. Pena",
+      "Megan Nyhan",
+      "Kate Walsh",
+      "Sophie Leonard"
+    ],
+    "category": "cs.HC",
+    "summary": "Common ground building and audience design are critical for successful collaborative communication, yet little is known about how these operate during multiparty conversations involving speech agents. Through observing the creation and use of conceptual pacts within a tangram-based referential communication task, we compare how people take varying levels of interlocutor knowledge into account when",
+    "title": "Passing the Pact: Comparing Common Ground Building and Audience Design In Multiparty Human and Human-Agent Collaborative Communication",
+    "url": "http://arxiv.org/abs/2612.15065v1"
+  },
+  "2612.15137v1": {
+    "authors": [
+      "Inhyuk Cho",
+      "Ji Yong Cho",
+      "Sungik Choi",
+      "Jaeyeon Kihm",
+      "Geon-Hyeong Kim"
+    ],
+    "category": "cs.HC",
+    "summary": "We introduce Atlas-Patent, a high-fidelity agentic search system that we developed and deployed to support complex, constraint-driven searches in patent practice. Here, fidelity goes beyond conventional retrieval precision: it refers to faithful adherence to user-specified constraints, judgments grounded in the original source text, and verifiable supporting evidence. In this report, we trace the ",
+    "title": "Atlas-Patent: Developing a High-Fidelity Search Agent for Patent Practice",
+    "url": "http://arxiv.org/abs/2612.15137v1"
+  },
+  "2612.15190v1": {
+    "authors": [
+      "Edoardo Signoroni",
+      "Pavel Rychlý"
+    ],
+    "category": "cs.CL",
+    "summary": "Eastern Lombard has almost no parallel data and no translation system of its own, and current LLMs do not write it reliably. We build Pac{ì}MT, the first Italian-to-Eastern Lombard machine translation models, from few, readily available data from dictionaries, sayings, a Gospel translation, and 27k untranslated sentences. We compare eight LLMs with seven prompting strategies, and four model types ",
+    "title": "Pac{ì}MT: Advancing Machine Translation for Underserved Eastern Lombard",
+    "url": "http://arxiv.org/abs/2612.15190v1"
+  },
+  "2612.15217v1": {
+    "authors": [
+      "Gary Hahn",
+      "Samuel Hildebrand",
+      "Patience Yockey",
+      "Ethan Holland",
+      "Aaron Werth"
+    ],
+    "category": "cs.CL",
+    "summary": "Before LLM-based agents can safely operate and configure operational technology (OT) devices, we need to measure their baseline knowledge about those devices from their training data alone. Existing benchmarks use closely related methodology or apply to a similar domain, but none of those reviewed combine closed-book recall of actionable OT device facts (settings, commands, point maps) with an ora",
+    "title": "OTKnow: Measuring Closed-Book Factual Knowledge of Operational Technology Devices in LLMs",
+    "url": "http://arxiv.org/abs/2612.15217v1"
+  },
+  "2612.15248v1": {
+    "authors": [
+      "Summer Chao",
+      "Dina El-Zanfaly"
+    ],
+    "category": "cs.HC",
+    "summary": "Recent advances in real-time generative AI enable evolving outputs, yet how embodied and spatial interactions support creative engagement beyond screen-based input remains underexplored. We present a research-through-design investigation of three embodied interaction probes: a tangible probe using colored clay, a sound-based probe using musical instruments, and a probe using hand poses and movemen",
+    "title": "Spatial++: Investigations in Embodied Interaction Configurations for Co-Creating with Real-Time Generative AI",
+    "url": "http://arxiv.org/abs/2612.15248v1"
+  },
+  "2612.15249v1": {
+    "authors": [
+      "Jiakang Yu",
+      "Yun Chen",
+      "Jian Yang",
+      "Pinyan Lu",
+      "Guanhua Chen"
+    ],
+    "category": "cs.CL",
+    "summary": "Recursive self-improvement allows agents to automate part of harness design by revising the software that governs how they act. Testing candidate edits across tasks requires repeated model calls and environment interactions. A world model could reduce this cost by predicting edit effects before execution. Yet one-step scores can undervalue edits that enable later gains, and a fixed model may lose ",
+    "title": "HarnessWorld: Learning to Look Ahead for Efficient Recursive Self-Improvement of Agent Harnesses",
+    "url": "http://arxiv.org/abs/2612.15249v1"
+  },
+  "2612.15271v1": {
+    "authors": [
+      "Razvan-Gabriel Dumitru",
+      "Tu Trinh",
+      "Edgar Arakelyan",
+      "Kelvin Luu",
+      "Rohit Agarwal"
+    ],
+    "category": "cs.CL",
+    "summary": "An agent can get every tool call right and still fail the job. Large language model (LLM) agents are starting to take on office work for enterprises, such as reading mail, updating records, and drafting documents, yet existing benchmarks mostly grade whether an agent can handle its tools. This work is done with other people, and that is the hard part: asking the colleague who knows, waiting for th",
+    "title": "Cooperation Bench: Tools Are Easy, People Are Hard",
+    "url": "http://arxiv.org/abs/2612.15271v1"
+  },
+  "2612.15280v1": {
+    "authors": [
+      "Alexandre Symeonidis-Herzig",
+      "Ozge Mercanoglu Sincan",
+      "Richard Bowden"
+    ],
+    "category": "cs.CL",
+    "summary": "Token-based Sign Language Generation (SLG) translates text into discrete codes of 3D sign motion with a language model, so the tokens bound what it can sign. Detailed tokens keep the handshapes and facial expressions that carry meaning but are hard to predict from text, whereas coarse tokens are easy to predict but lose this detail. We argue that a good sign token is not the one that reconstructs ",
+    "title": "What's in a Sign Token? Designing Motion Tokens for Multilingual Sign Language Generation",
+    "url": "http://arxiv.org/abs/2612.15280v1"
+  },
+  "2612.15282v1": {
+    "authors": [
+      "Anna Gerchanovsky",
+      "Michael K. Reiter"
+    ],
+    "category": "cs.CL",
+    "summary": "In this work, we perform authorship attribution on a dataset of paper reviews to reveal reviewer identities. We use a combination of analyzing citations in the review, review embeddings, and LLM queries in order to identify the true reviewer from a list of over 9,000 candidate reviewers in the NLP space. We are able to correctly identify the reviewer for up to 19.76% of reviews. Most steps of our ",
+    "title": "How blind is blind review? Evaluating techniques for deanonymizing reviews",
+    "url": "http://arxiv.org/abs/2612.15282v1"
+  },
+  "2612.15303v1": {
+    "authors": [
+      "Xin Zhang",
+      "Na Wang",
+      "Victor S. Sheng"
+    ],
+    "category": "cs.CL",
+    "summary": "Recent research revealed signs of a global workspace within Claude. Global workspace theory says this is where information enters consciousness. In humans, it judges consciousness from brain activity, and experiments test these judgments using reports. Imagine part of the brain changes, but the reports do not. Once the judgment flips, it treats two people indistinguishable under any test different",
+    "title": "Can a Language Model Lose Its Global Workspace Without Changing Its Behavior?",
+    "url": "http://arxiv.org/abs/2612.15303v1"
+  },
+  "2612.15326v1": {
+    "authors": [
+      "Artin Tonekaboni",
+      "Xin Wang"
+    ],
+    "category": "cs.HC",
+    "summary": "Understanding how trust evolves in human-AI interaction remains challenging, particularly in reasoning-intensive contexts. We propose a discourse observation dashboard that analyzes cognitive distortion patterns as observable signals related to user trust. Drawing from cognitive behavioral therapy (CBT), the system operationalizes 12 distortion categories (e.g., overgeneralization, mind reading, e",
+    "title": "Observing Trust Through Cognitive Distortion Patterns in Human-AI Debate: A Discourse Analytics Dashboard",
+    "url": "http://arxiv.org/abs/2612.15326v1"
+  },
+  "2612.15331v1": {
+    "authors": [
+      "Michael Beigl"
+    ],
+    "category": "cs.HC",
+    "summary": "Wearable computers increasingly not only recognize what happens on and around the body, but act on it: they call for help, give health advice and intervene. In this paper I argue that sensing accuracy alone is not a sufficient criterion for such systems, because accuracy is a property of the sensor, while trust is a property of the decision. I propose an evidence ladder of five steps - signal fide",
+    "title": "From Sensing to Action: 99 Percent Accurate, and Still the Wrong Decision?",
+    "url": "http://arxiv.org/abs/2612.15331v1"
+  },
+  "2612.15336v1": {
+    "authors": [
+      "Hanyun Cui",
+      "Fansen Meng",
+      "Yuan Meng",
+      "Yufeng Yao",
+      "Kangye Ji"
+    ],
+    "category": "cs.CL",
+    "summary": "Weight pruning provides an effective means of deploying vision-language models (VLMs) under resource constraints. However, existing methods typically rely on a fixed calibration dataset and a shared multimodal forward stream across heterogeneous modules, leaving the optimization potential of calibration data largely unexplored. In this work, we present the first systematic study of this overlooked",
+    "title": "Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity",
+    "url": "http://arxiv.org/abs/2612.15336v1"
+  },
+  "2612.15368v1": {
+    "authors": [
+      "Lin Yao"
+    ],
+    "category": "cs.CL",
+    "summary": "Newly open-sourced research-level Lean 4 formalizations from Google DeepMind, OpenAI, Anthropic, and Teorth move neural theorem proving beyond self-contained competition problems, yet raw repositories remain unstratified, partially tainted by unfinished proofs, and flattened into isolated files. We introduce HyperLean, a unified multi-corpus Lean 4 AND-OR proof hypergraph, stratified dataset index",
+    "title": "HyperLean: Learning to Extract and Compose from Multi-Corpus Lean 4 Proof Hypergraphs",
+    "url": "http://arxiv.org/abs/2612.15368v1"
+  },
+  "2612.15369v1": {
+    "authors": [
+      "Di Zhu",
+      "Zihan Chen",
+      "Lei Nico Zheng"
+    ],
+    "category": "cs.CL",
+    "summary": "Recursive collective intelligence (RCI) is the collective counterpart of recursive self-improvement: a group of large language model (LLM) agents is trained on its own verified discussions, generation after generation, and its accuracy on tasks with distributed information rises without answer labels. We ask what such a multi-agent system learns. We rebuild the RCI chain of He et al. (2026) with a",
+    "title": "Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups",
+    "url": "http://arxiv.org/abs/2612.15369v1"
+  },
+  "2612.15402v1": {
+    "authors": [
+      "Ruoxi Liu",
+      "Philipp Koehn"
+    ],
+    "category": "cs.CL",
+    "summary": "Cross-lingual representation alignment aims to improve large language model (LLM) performance in low-resource languages by encoding semantically equivalent inputs similarly across languages. This approach is motivated by the observed correlation between performance gaps relative to English and differences in middle-layer representations. Common alignment objectives, such as distance-based and cont",
+    "title": "MAPP: Cross-Lingual Transfer through Representation Alignment with Performance-Gap Probing",
+    "url": "http://arxiv.org/abs/2612.15402v1"
+  },
+  "2612.15419v1": {
+    "authors": [
+      "Madhu Sudhan Rao Beesetty",
+      "Surbhi Sharma",
+      "Deepa Batlahalli Shivanna"
+    ],
+    "category": "cs.CL",
+    "summary": "Does requesting Latin-script romanization change the address register an LLM chooses when translating English \"you\"? We test eight models from five vendors on seven languages, with 242 message frames in three social contexts. Under the tested prompts, judges label romanized output as more familiar in every language; the instruction's friend cue may contribute. Judge-derived sensitivity does not de",
+    "title": "When English Says Only \"You\": Script and Social Register in LLM Generation",
+    "url": "http://arxiv.org/abs/2612.15419v1"
+  },
+  "2612.15433v1": {
+    "authors": [
+      "Songtao Wang",
+      "Quang Hieu Pham",
+      "Xi Ye"
+    ],
+    "category": "cs.CL",
+    "summary": "Test-time training (TTT), where language models (LMs) undergo parameter updates during inference, has emerged as a promising approach for adapting LMs to individual problems. Prior work on problem-specific TTT often operates in hill-climbing settings, where candidate solutions can be evaluated with a fine-grained scalar reward. This paper asks: how far can test-time training go when learning only ",
+    "title": "Can Language Models Learn from Failures Alone at Test Time?",
+    "url": "http://arxiv.org/abs/2612.15433v1"
+  },
+  "2612.15445v1": {
+    "authors": [
+      "Yuxiao Qu",
+      "David Acuna",
+      "Jan Kautz",
+      "Ruslan Salakhutdinov",
+      "Aviral Kumar"
+    ],
+    "category": "cs.CL",
+    "summary": "Training language models to make progress on open-ended research problems is difficult because useful feedback is hard to predictably attribute to individual research decisions, such as proposing an idea, developing a method, or designing an experiment. Directly specifying rewards for such intermediate decisions can also become overly prescriptive, narrowing what counts as a promising strategy to ",
+    "title": "Training LLMs to Guide Research by Studying AI Research Papers",
+    "url": "http://arxiv.org/abs/2612.15445v1"
+  },
+  "2612.15491v1": {
+    "authors": [
+      "Yunjae Won",
+      "Hyeonbin Hwang",
+      "Minjoon Seo",
+      "Seong Joon Oh"
+    ],
+    "category": "cs.CL",
+    "summary": "Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Distillation. However, prior approaches typically contrast a task-specific, RL-trained teacher with a base policy, limiting scalability to larger teacher models and broader task domains. We instead propo",
+    "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
+    "url": "http://arxiv.org/abs/2612.15491v1"
+  }
+}
