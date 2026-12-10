@@ -25,7 +25,7 @@ picks a random subset of sources, so coverage varies from day to day.
 
 ## Trending on Hacker News this week
 
-`model` ×7 · `claude` ×6 · `open` ×5 · `linux` ×5 · `p-256` ×5 · `post-quantum` ×5 · `llm` ×5 · `first` ×4 · `security` ×4 · `code` ×3 · `but` ×3 · `neural` ×3 · `internet` ×3 · `tech` ×3 · `run` ×3
+`model` ×7 · `claude` ×7 · `open` ×5 · `linux` ×5 · `p-256` ×5 · `post-quantum` ×5 · `llm` ×5 · `time` ×4 · `google` ×4 · `first` ×4 · `security` ×4 · `code` ×3 · `but` ×3 · `neural` ×3 · `internet` ×3
 
 ## How it works
 
