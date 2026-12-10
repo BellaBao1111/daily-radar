@@ -71,6 +71,78 @@
       "url": "https://github.com/larpcity/larpcity-neo"
     }
   ],
+  "Kotlin": [
+    {
+      "created": "2026-12-06",
+      "description": "好好吃饭｜AI 生活伙伴 Luli。拍照记录饮食，制定健身计划，在你确认后记住长期偏好和有期限的生活安排。",
+      "name": "wangpengfusu/haohaochifan",
+      "stars": 91,
+      "url": "https://github.com/wangpengfusu/haohaochifan"
+    },
+    {
+      "created": "2026-12-03",
+      "description": "An open-source, iOS-inspired Android App Store built with Kotlin, Jetpack Compose, and real-time Liquid Glass GPU refraction. Features multi-mirror downloads, Shizuku/Root silent installs & auto-updat",
+      "name": "IQ200Y/Appndroid-Store",
+      "stars": 72,
+      "url": "https://github.com/IQ200Y/Appndroid-Store"
+    },
+    {
+      "created": "2026-12-04",
+      "description": "Android Workspace brings Antigravity to your Android device. Run the Antigravity engine natively on your phone with a touch-friendly Material 3 interface—complete with AI agent chat, voice mode, code ",
+      "name": "theandroidlord/Android-Workspace",
+      "stars": 47,
+      "url": "https://github.com/theandroidlord/Android-Workspace"
+    },
+    {
+      "created": "2026-12-08",
+      "description": "松果 SONG — 原生 Android 实时液态玻璃多音源音乐播放器 (Kotlin / Jetpack Compose / Backdrop / Media3)",
+      "name": "SongTuT666/Songguo-SONG",
+      "stars": 45,
+      "url": "https://github.com/SongTuT666/Songguo-SONG"
+    },
+    {
+      "created": "2026-12-07",
+      "description": "COUI-style Android Xposed framework manager",
+      "name": "LyraVoid/Cofflon",
+      "stars": 43,
+      "url": "https://github.com/LyraVoid/Cofflon"
+    },
+    {
+      "created": "2026-12-06",
+      "description": "A calm, console-style home launcher for Android devices, made for the controller. Selene on Android.",
+      "name": "mattxslv/Lumen",
+      "stars": 40,
+      "url": "https://github.com/mattxslv/Lumen"
+    },
+    {
+      "created": "2026-12-04",
+      "description": "",
+      "name": "Nevodev/Cirro",
+      "stars": 37,
+      "url": "https://github.com/Nevodev/Cirro"
+    },
+    {
+      "created": "2026-12-04",
+      "description": "Instagram, Signal, WhatsApp, Telegram, Messenger and SMS in one open-source messaging app for Android and iOS. Shared Rust core, no server, no tracking.",
+      "name": "jean-voila/Messenfeur",
+      "stars": 36,
+      "url": "https://github.com/jean-voila/Messenfeur"
+    },
+    {
+      "created": "2026-12-05",
+      "description": "MyDouyin 安卓平板版 · 七源播放与搜索 · 液态玻璃界面 · B 站横屏分栏 · ARM64 APK",
+      "name": "catmint163/MyDouyin-Android-Tablet",
+      "stars": 35,
+      "url": "https://github.com/catmint163/MyDouyin-Android-Tablet"
+    },
+    {
+      "created": "2026-12-04",
+      "description": "Eta Flat - flat UI, rich markdown renderers, live task progress, and coexist build based on Eta v4.0.0",
+      "name": "ZhengNan-dev/eta-flat",
+      "stars": 33,
+      "url": "https://github.com/ZhengNan-dev/eta-flat"
+    }
+  ],
   "Swift": [
     {
       "created": "2026-12-06",
