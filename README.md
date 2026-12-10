@@ -4,10 +4,11 @@ A small bot that keeps a daily log of what is happening in tech: the Hacker News
 front page, fast-rising new GitHub repositories, and fresh arXiv papers. Each run
 picks a random subset of sources, so coverage varies from day to day.
 
-**30** daily digests so far · snapshots: hn 21, github 23, arxiv 24
+**31** daily digests so far · snapshots: hn 22, github 23, arxiv 25
 
 ## Recent digests
 
+- [2026-12-10](digests/2026/2026-12-10.md)
 - [2026-12-09](digests/2026/2026-12-09.md)
 - [2026-12-08](digests/2026/2026-12-08.md)
 - [2026-12-07](digests/2026/2026-12-07.md)
@@ -21,11 +22,10 @@ picks a random subset of sources, so coverage varies from day to day.
 - [2026-11-29](digests/2026/2026-11-29.md)
 - [2026-11-28](digests/2026/2026-11-28.md)
 - [2026-11-27](digests/2026/2026-11-27.md)
-- [2026-11-26](digests/2026/2026-11-26.md)
 
 ## Trending on Hacker News this week
 
-`post-quantum` ×9 · `model` ×7 · `llm` ×6 · `claude` ×6 · `p-256` ×5 · `quantum` ×5 · `first` ×5 · `security` ×5 · `open-weight` ×5 · `did` ×4 · `big` ×4 · `cryptography` ×4 · `custom` ×4 · `now` ×4 · `available` ×4
+`model` ×7 · `claude` ×6 · `open` ×5 · `linux` ×5 · `p-256` ×5 · `post-quantum` ×5 · `llm` ×5 · `first` ×4 · `security` ×4 · `code` ×3 · `but` ×3 · `neural` ×3 · `internet` ×3 · `tech` ×3 · `run` ×3
 
 ## How it works
 
