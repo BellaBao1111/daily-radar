@@ -1,0 +1,212 @@
+{
+  "50795063": {
+    "author": "SamuraiLion",
+    "comments": 1,
+    "points": 7,
+    "title": "The Ups and Downs of Robot Sounds",
+    "url": "https://spectrum.ieee.org/robot-sounds"
+  },
+  "50799027": {
+    "author": "evakhoury",
+    "comments": 59,
+    "points": 114,
+    "title": "I'm back to daily-driving a BlackBerry, kind of",
+    "url": "https://www.scd31.com/posts/daily-driving-a-blackberry-again"
+  },
+  "50819034": {
+    "author": "JumpCrisscross",
+    "comments": 13,
+    "points": 76,
+    "title": "Tensordyne is making AI more efficient using logarithms",
+    "url": "https://www.zach.be/p/tensordyne-is-making-ai-compute-more"
+  },
+  "50823760": {
+    "author": "crescit_eundo",
+    "comments": 4,
+    "points": 33,
+    "title": "The Oscillating Pendulum Is Bamboozling",
+    "url": "https://chillphysicsenjoyer.substack.com/p/the-oscillating-pendulum-is-bamboozling"
+  },
+  "50836838": {
+    "author": "ftchd",
+    "comments": 429,
+    "points": 423,
+    "title": "DeepSeek weighs $250B IPO, filing by February",
+    "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/"
+  },
+  "50848787": {
+    "author": "lxe",
+    "comments": 182,
+    "points": 1051,
+    "title": "Is your son an open source AI hacker?",
+    "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html"
+  },
+  "50850084": {
+    "author": "matteason",
+    "comments": 155,
+    "points": 420,
+    "title": "Compromising Global Passport, Visa and Immigration Systems",
+    "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/"
+  },
+  "50850418": {
+    "author": "RachelF",
+    "comments": 156,
+    "points": 769,
+    "title": "OpenFace – A permanent archive for open-source AI models",
+    "url": "https://openface.co/"
+  },
+  "50852005": {
+    "author": "theorchid",
+    "comments": 786,
+    "points": 1605,
+    "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+    "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants"
+  },
+  "50852409": {
+    "author": "BjoernGoetz",
+    "comments": 3,
+    "points": 13,
+    "title": "Decoding FAT12's 1.5-byte table entries by hand",
+    "url": "https://bjoern-goetz.com/articles/decoding-fat12-fat-entries"
+  },
+  "50852427": {
+    "author": "johnwards",
+    "comments": 66,
+    "points": 255,
+    "title": "A Statement from Cryptography Researchers",
+    "url": "https://cryptography-letter.ai"
+  },
+  "50852616": {
+    "author": "acossta",
+    "comments": 3,
+    "points": 55,
+    "title": "Earliest evidence of human ancestors butchering an elephant, 2.6M years ago",
+    "url": "https://www.smithsonianmag.com/smart-news/researchers-in-ethiopia-unearthed-the-earliest-evidence-of-human-ancestors-butchering-an-elephant-2-millions-years-ago-180990020/"
+  },
+  "50852885": {
+    "author": "frostbyte64",
+    "comments": 123,
+    "points": 326,
+    "title": "HashiCorp hasn't updated about the breach since 44 hours",
+    "url": "https://twitter.com/GergelyOrosz/status/2131369752366821563"
+  },
+  "50853105": {
+    "author": "plaur782",
+    "comments": 15,
+    "points": 40,
+    "title": "Postgres 19: JIT Defaults Are Flip-Flopping",
+    "url": "https://www.snowflake.com/en/blog/engineering/postgres-19-jit-default-change/"
+  },
+  "50853931": {
+    "author": "soheilpro",
+    "comments": 166,
+    "points": 216,
+    "title": "Radius",
+    "url": "https://earendil.com/posts/radius/"
+  },
+  "50854266": {
+    "author": "nikhils4",
+    "comments": 22,
+    "points": 42,
+    "title": "Show HN: GitHub Unwrapped – any GitHub profile as an animated story, no login",
+    "url": "https://github-unwrapped.netlify.app"
+  },
+  "50854365": {
+    "author": "bookofjoe",
+    "comments": 18,
+    "points": 40,
+    "title": "Drones that land on live power lines and recharge from the magnetic field",
+    "url": "https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field/"
+  },
+  "50854703": {
+    "author": "matthewdgreen",
+    "comments": 225,
+    "points": 682,
+    "title": "Stop the STOP CSAM Act",
+    "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/"
+  },
+  "50854826": {
+    "author": "rbanffy",
+    "comments": 2,
+    "points": 44,
+    "title": "UChicago and Northwestern Build Molecular Qubits on the Surface of a 2D Material",
+    "url": "https://www.hpcwire.com/off-the-wire/uchicago-and-northwestern-build-molecular-qubits-on-the-surface-of-a-2d-material/"
+  },
+  "50855968": {
+    "author": "mrkn1",
+    "comments": 29,
+    "points": 127,
+    "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+    "url": "https://arxiv.org/abs/2509.24372"
+  },
+  "50856305": {
+    "author": "ibobev",
+    "comments": 37,
+    "points": 50,
+    "title": "Secret Squares: Why Do Quadratic Forms Rule Physics?",
+    "url": "https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/"
+  },
+  "50856392": {
+    "author": "gavinray",
+    "comments": 23,
+    "points": 76,
+    "title": "Lean is cool, but have you heard of Dafny?",
+    "url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny"
+  },
+  "50856699": {
+    "author": "andreynering",
+    "comments": 74,
+    "points": 106,
+    "title": "Crush v1.0.0",
+    "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0"
+  },
+  "50856761": {
+    "author": "g-b-r",
+    "comments": 88,
+    "points": 259,
+    "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+    "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/"
+  },
+  "50856949": {
+    "author": "thebeardisred",
+    "comments": 7,
+    "points": 40,
+    "title": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
+    "url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/"
+  },
+  "50857341": {
+    "author": "Animats",
+    "comments": 99,
+    "points": 128,
+    "title": "What insurance claims say about Waymo safety",
+    "url": "https://www.swissre.com/reinsurance/insights/waymo-safety.html"
+  },
+  "50857365": {
+    "author": "sourdecor",
+    "comments": 26,
+    "points": 159,
+    "title": "Jank is being renamed to ClojureNative",
+    "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/"
+  },
+  "50857431": {
+    "author": "sfkgtbor",
+    "comments": 373,
+    "points": 672,
+    "title": "GPT-6.3 Astra",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+  },
+  "50858350": {
+    "author": "ishikawa",
+    "comments": 1,
+    "points": 16,
+    "title": "Designing fault-tolerant industrial networks: Lessons learned the hard way",
+    "url": "https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn"
+  },
+  "50858627": {
+    "author": "rdl",
+    "comments": 20,
+    "points": 71,
+    "title": "IBM banning communications about HashiCorp incident",
+    "url": "https://twitter.com/GergelyOrosz/status/2131474363119800642"
+  }
+}
