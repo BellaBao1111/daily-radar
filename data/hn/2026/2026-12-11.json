@@ -1,4 +1,11 @@
 {
+  "50788801": {
+    "author": "duggan",
+    "comments": 198,
+    "points": 188,
+    "title": "My bike was stolen. I tracked it down and got it back",
+    "url": "https://duggan.ie/posts/my-bike-was-stolen-i-tracked-it-down-and-got-it-back"
+  },
   "50795063": {
     "author": "SamuraiLion",
     "comments": 1,
@@ -12,6 +19,13 @@
     "points": 114,
     "title": "I'm back to daily-driving a BlackBerry, kind of",
     "url": "https://www.scd31.com/posts/daily-driving-a-blackberry-again"
+  },
+  "50806671": {
+    "author": "alberto-m",
+    "comments": 7,
+    "points": 54,
+    "title": "France's first electronic instrument library to open in Saint-Denis",
+    "url": "https://djmag.com/news/frances-first-electronic-instrument-library-open-saint-denis"
   },
   "50819034": {
     "author": "JumpCrisscross",
@@ -27,12 +41,33 @@
     "title": "The Oscillating Pendulum Is Bamboozling",
     "url": "https://chillphysicsenjoyer.substack.com/p/the-oscillating-pendulum-is-bamboozling"
   },
+  "50825488": {
+    "author": "louwrentius",
+    "comments": 74,
+    "points": 73,
+    "title": "I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet",
+    "url": "https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html"
+  },
+  "50829379": {
+    "author": "psxuaw",
+    "comments": 4,
+    "points": 10,
+    "title": "Managing Ubuntu Desktops \"As Code\"",
+    "url": "https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html"
+  },
   "50836838": {
     "author": "ftchd",
     "comments": 429,
     "points": 423,
     "title": "DeepSeek weighs $250B IPO, filing by February",
     "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/"
+  },
+  "50838363": {
+    "author": "simedw",
+    "comments": 54,
+    "points": 218,
+    "title": "Show HN: I built a retro game console for my kids",
+    "url": "https://simedw.com/2026/12/10/skiva-retro-console/"
   },
   "50848787": {
     "author": "lxe",
@@ -55,10 +90,17 @@
     "title": "OpenFace – A permanent archive for open-source AI models",
     "url": "https://openface.co/"
   },
+  "50850750": {
+    "author": "Bluestein",
+    "comments": 168,
+    "points": 264,
+    "title": "Don McLean has died",
+    "url": "https://apnews.com/article/don-mclean-dead-american-pie-095dd9178ebf867f1994e44b65100dfa"
+  },
   "50852005": {
     "author": "theorchid",
-    "comments": 786,
-    "points": 1605,
+    "comments": 943,
+    "points": 1955,
     "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
     "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants"
   },
@@ -71,8 +113,8 @@
   },
   "50852427": {
     "author": "johnwards",
-    "comments": 66,
-    "points": 255,
+    "comments": 122,
+    "points": 416,
     "title": "A Statement from Cryptography Researchers",
     "url": "https://cryptography-letter.ai"
   },
@@ -99,8 +141,8 @@
   },
   "50853931": {
     "author": "soheilpro",
-    "comments": 166,
-    "points": 216,
+    "comments": 194,
+    "points": 276,
     "title": "Radius",
     "url": "https://earendil.com/posts/radius/"
   },
@@ -113,8 +155,8 @@
   },
   "50854365": {
     "author": "bookofjoe",
-    "comments": 18,
-    "points": 40,
+    "comments": 77,
+    "points": 150,
     "title": "Drones that land on live power lines and recharge from the magnetic field",
     "url": "https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field/"
   },
@@ -132,10 +174,17 @@
     "title": "UChicago and Northwestern Build Molecular Qubits on the Surface of a 2D Material",
     "url": "https://www.hpcwire.com/off-the-wire/uchicago-and-northwestern-build-molecular-qubits-on-the-surface-of-a-2d-material/"
   },
+  "50854831": {
+    "author": "Hack3r1729",
+    "comments": 93,
+    "points": 199,
+    "title": "Ask HN: Technical books for learning AI?",
+    "url": "https://news.ycombinator.com/item?id=50854831"
+  },
   "50855968": {
     "author": "mrkn1",
-    "comments": 29,
-    "points": 127,
+    "comments": 39,
+    "points": 201,
     "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
     "url": "https://arxiv.org/abs/2509.24372"
   },
@@ -148,22 +197,22 @@
   },
   "50856392": {
     "author": "gavinray",
-    "comments": 23,
-    "points": 76,
+    "comments": 60,
+    "points": 203,
     "title": "Lean is cool, but have you heard of Dafny?",
     "url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny"
   },
   "50856699": {
     "author": "andreynering",
-    "comments": 74,
-    "points": 106,
-    "title": "Crush v1.0.0",
+    "comments": 131,
+    "points": 219,
+    "title": "Crush v1.0",
     "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0"
   },
   "50856761": {
     "author": "g-b-r",
-    "comments": 88,
-    "points": 259,
+    "comments": 318,
+    "points": 557,
     "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
     "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/"
   },
@@ -183,15 +232,15 @@
   },
   "50857365": {
     "author": "sourdecor",
-    "comments": 26,
-    "points": 159,
+    "comments": 68,
+    "points": 362,
     "title": "Jank is being renamed to ClojureNative",
     "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/"
   },
   "50857431": {
     "author": "sfkgtbor",
-    "comments": 373,
-    "points": 672,
+    "comments": 758,
+    "points": 1368,
     "title": "GPT-6.3 Astra",
     "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
   },
@@ -208,5 +257,96 @@
     "points": 71,
     "title": "IBM banning communications about HashiCorp incident",
     "url": "https://twitter.com/GergelyOrosz/status/2131474363119800642"
+  },
+  "50859326": {
+    "author": "waximabbax",
+    "comments": 168,
+    "points": 383,
+    "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+    "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
+  },
+  "50859459": {
+    "author": "lioeters",
+    "comments": 47,
+    "points": 177,
+    "title": "A kind thing more people should do",
+    "url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/"
+  },
+  "50859578": {
+    "author": "tilt",
+    "comments": 151,
+    "points": 357,
+    "title": "Portable Markdown – A PDF Alternative",
+    "url": "https://portablemarkdown.com"
+  },
+  "50859662": {
+    "author": "RachelF",
+    "comments": 52,
+    "points": 277,
+    "title": "Detecting unreported random number generation in scientific papers",
+    "url": "https://moreisdifferent.blog/p/detecting-random-number-generator"
+  },
+  "50860362": {
+    "author": "amacneil",
+    "comments": 90,
+    "points": 149,
+    "title": "PostHog got attacked and what we're doing about it",
+    "url": "https://posthog.com/blog/posthog-attack-dec-2026"
+  },
+  "50860580": {
+    "author": "rowbin",
+    "comments": 54,
+    "points": 253,
+    "title": "Cosmopolitan v5.0",
+    "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0"
+  },
+  "50860741": {
+    "author": "bear_with_me",
+    "comments": 21,
+    "points": 92,
+    "title": "TensorFlow Enters Maintenance Mode",
+    "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/"
+  },
+  "50861500": {
+    "author": "jdjxicndkso",
+    "comments": 47,
+    "points": 178,
+    "title": "How Diplomats See the World",
+    "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world"
+  },
+  "50861666": {
+    "author": "baursha",
+    "comments": 20,
+    "points": 54,
+    "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+    "url": "https://eraofai.org/"
+  },
+  "50862399": {
+    "author": "danwills",
+    "comments": 0,
+    "points": 4,
+    "title": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+    "url": "https://rdui.app"
+  },
+  "50862783": {
+    "author": "Garbage",
+    "comments": 2,
+    "points": 12,
+    "title": "Interoperable Context",
+    "url": "https://interoperable-context.org/en/letter"
+  },
+  "50862859": {
+    "author": "neil_macintyre",
+    "comments": 19,
+    "points": 60,
+    "title": "Notes on the TRACE Act",
+    "url": "https://neilmacintyre.com/posts/trace-act/"
+  },
+  "50863065": {
+    "author": "LatentFox",
+    "comments": 1,
+    "points": 25,
+    "title": "Search smuggling: AI rigs its research to prove its point",
+    "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/"
   }
 }
