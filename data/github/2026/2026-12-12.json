@@ -1,0 +1,146 @@
+{
+  "Python": [
+    {
+      "created": "2026-12-10",
+      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "name": "51bodila/all-uncensored-ai",
+      "stars": 5398,
+      "url": "https://github.com/51bodila/all-uncensored-ai"
+    },
+    {
+      "created": "2026-12-08",
+      "description": "Curated list of awesome Claude trading resources.",
+      "name": "RitOnchain/awesome-claude-trading",
+      "stars": 4387,
+      "url": "https://github.com/RitOnchain/awesome-claude-trading"
+    },
+    {
+      "created": "2026-12-09",
+      "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+      "name": "51bodila/quant-trading-math",
+      "stars": 3569,
+      "url": "https://github.com/51bodila/quant-trading-math"
+    },
+    {
+      "created": "2026-12-08",
+      "description": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
+      "name": "anshpay/simbox",
+      "stars": 2468,
+      "url": "https://github.com/anshpay/simbox"
+    },
+    {
+      "created": "2026-12-10",
+      "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+      "name": "RitOnchain/awesome-free-ai-apis",
+      "stars": 2281,
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis"
+    },
+    {
+      "created": "2026-12-07",
+      "description": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
+      "name": "shengshu-ai/Vidu-S3",
+      "stars": 1482,
+      "url": "https://github.com/shengshu-ai/Vidu-S3"
+    },
+    {
+      "created": "2026-12-09",
+      "description": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)",
+      "name": "maobao-ai/banana3-25d-parallax",
+      "stars": 966,
+      "url": "https://github.com/maobao-ai/banana3-25d-parallax"
+    },
+    {
+      "created": "2026-12-08",
+      "description": "🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Transparent PNG, layers, SVG, 8K.",
+      "name": "bunnymarcus/nano-banana-3-api",
+      "stars": 803,
+      "url": "https://github.com/bunnymarcus/nano-banana-3-api"
+    },
+    {
+      "created": "2026-12-08",
+      "description": "Theta - a foundation model of neural networks",
+      "name": "weightspacelabs/theta",
+      "stars": 688,
+      "url": "https://github.com/weightspacelabs/theta"
+    },
+    {
+      "created": "2026-12-11",
+      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "name": "ACE-Music/ACE-Music-V1-Flash",
+      "stars": 683,
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+    }
+  ],
+  "TypeScript": [
+    {
+      "created": "2026-12-09",
+      "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+      "name": "Misakago/langcore-live2d-studio",
+      "stars": 2779,
+      "url": "https://github.com/Misakago/langcore-live2d-studio"
+    },
+    {
+      "created": "2026-12-10",
+      "description": "Deterministic simulation and model-based testing. Verify your code.",
+      "name": "anomalyco/tear",
+      "stars": 1579,
+      "url": "https://github.com/anomalyco/tear"
+    },
+    {
+      "created": "2026-12-07",
+      "description": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
+      "name": "DominikScholz/walzer",
+      "stars": 732,
+      "url": "https://github.com/DominikScholz/walzer"
+    },
+    {
+      "created": "2026-12-06",
+      "description": "",
+      "name": "bruceblay/materia-ui",
+      "stars": 697,
+      "url": "https://github.com/bruceblay/materia-ui"
+    },
+    {
+      "created": "2026-12-09",
+      "description": "",
+      "name": "haskaomni/koma-rig",
+      "stars": 378,
+      "url": "https://github.com/haskaomni/koma-rig"
+    },
+    {
+      "created": "2026-12-09",
+      "description": "Freehand sketch and visual similarity matching engine for SVG icons",
+      "name": "antfu/sketch-svg-match",
+      "stars": 344,
+      "url": "https://github.com/antfu/sketch-svg-match"
+    },
+    {
+      "created": "2026-12-06",
+      "description": "Self-hosted multi-platform auto-post hub routing X and RSS feeds to WhatsApp Channels, Telegram, and Discord",
+      "name": "mocasus/relay-hub",
+      "stars": 343,
+      "url": "https://github.com/mocasus/relay-hub"
+    },
+    {
+      "created": "2026-12-06",
+      "description": "Winkfold avatar studio and SVG avatar library",
+      "name": "AdityaKodez/winkfold",
+      "stars": 299,
+      "url": "https://github.com/AdityaKodez/winkfold"
+    },
+    {
+      "created": "2026-12-07",
+      "description": "Machina's UGC Studio — open-source local AI UGC production studio + 4 agent skills (teardown, ref-to-prompt, scriptwriter, montage)",
+      "name": "machina-exm/machinas-ugc-studio",
+      "stars": 245,
+      "url": "https://github.com/machina-exm/machinas-ugc-studio"
+    },
+    {
+      "created": "2026-12-09",
+      "description": "FaceOnLive Face Recognition SDK for React Native: on-device face recognition, 1:N identification and passive liveness detection for Android and iOS. Offline, no cloud. eKYC and face login.",
+      "name": "FaceOnLive/Face-Recognition-SDK-ReactNative",
+      "stars": 241,
+      "url": "https://github.com/FaceOnLive/Face-Recognition-SDK-ReactNative"
+    }
+  ]
+}
