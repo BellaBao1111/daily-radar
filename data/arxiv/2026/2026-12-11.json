@@ -1,0 +1,370 @@
+{
+  "2612.16414v1": {
+    "authors": [
+      "Mingjun Zhang",
+      "Shuyong Zhu",
+      "Ruohai You",
+      "Yanmin Jia",
+      "Xiaohe Hu"
+    ],
+    "category": "cs.DC",
+    "summary": "Tensor parallelism (TP) is widely adopted in large language model (LLM) distributed inference to satisfy the strict latency requirement. However, TP introduces communication overhead up to 20%, even with NVLink, a high-speed GPU interconnect. Existing decomposition- and fusion-based approaches typically overlap individual communication operations with adjacent general matrix multiplication (GEMM).",
+    "title": "FuseFlow: Mega Kernel system for General and Efficient Computation and Communication Overlapping",
+    "url": "http://arxiv.org/abs/2612.16414v1"
+  },
+  "2612.16421v1": {
+    "authors": [
+      "Yakup Koray Budanaz",
+      "Shriram Chandran",
+      "Alexandru Calotoiu",
+      "Torsten Hoefler"
+    ],
+    "category": "cs.DC",
+    "summary": "Coding agents write working kernels for mainstream GPUs but fail on emerging accelerators, where public native code is scarce and vendor manuals omit runtime contracts. Because retraining per architecture does not scale and models differ sharply in what their weights already know about a target, agents need a way to diagnose missing hardware knowledge and supply it at inference time. We present th",
+    "title": "Beyond the Headers: Execution-Tested Hardware Documentation for Coding Agents",
+    "url": "http://arxiv.org/abs/2612.16421v1"
+  },
+  "2612.16457v1": {
+    "authors": [
+      "Junjie Chen",
+      "Yang Li",
+      "Huijun Shen",
+      "Hongyu Wang",
+      "Xiaoqian Liu"
+    ],
+    "category": "cs.DC",
+    "summary": "Model-as-a-Service (MaaS) platforms serve large language models (LLMs) on shared GPU clusters under two service-level objectives (SLOs): time to first token (TTFT) and time per output token (TPOT). Production clusters link GPUs with a fast compute network but reach storage over a much slower one. Since inference leaves much of the compute network idle, recent systems also use it to transfer model ",
+    "title": "Unison: SLO-Driven Bandwidth Scheduling for Elastic LLM Serving",
+    "url": "http://arxiv.org/abs/2612.16457v1"
+  },
+  "2612.16465v1": {
+    "authors": [
+      "Peng Chen",
+      "Yong Li",
+      "Jiarui Liu",
+      "Ling Tang",
+      "Hailiang Zhao"
+    ],
+    "category": "cs.DC",
+    "summary": "Expert-parallel Mixture-of-Experts (MoE) decoding is limited by high-bandwidth memory (HBM) weight reads and pipeline stalls on the slowest GPU. Existing optimizations improve one factor at the expense of another: sharing GPU streaming multiprocessors (SMs) between communication and matrix multiplications (MegaMoE~\\cite{deepgemm,dsv4}) throttles HBM bandwidth, whereas splitting tokens evenly acros",
+    "title": "GC-ECO: Breaking the Latency Wall in Large-Scale MoE Decoding",
+    "url": "http://arxiv.org/abs/2612.16465v1"
+  },
+  "2612.16603v1": {
+    "authors": [
+      "Shawn Wanxiang Zhong",
+      "Junxuan Liao",
+      "Xiangpeng Hao",
+      "Andrea C. Arpaci-Dusseau",
+      "Remzi H. Arpaci-Dusseau"
+    ],
+    "category": "cs.DC",
+    "summary": "AI agents increasingly run untrusted commands in isolated, ephemeral Linux environments. These environments need to be lightweight, branchable, and reproducible. In existing stacks, heavy, scattered state makes branching costly, and nondeterminism makes past states hard to reproduce. We introduce picoVMs, virtual machines that run these environments as deterministic state machines. PicoVMs co-desi",
+    "title": "PicoVMs: Agent Environments as Deterministic State Machines",
+    "url": "http://arxiv.org/abs/2612.16603v1"
+  },
+  "2612.16637v1": {
+    "authors": [
+      "Lorenzo Biagi",
+      "Sabina Drăgoi"
+    ],
+    "category": "cs.DC",
+    "summary": "Many coordination problems in distributed communication or computation require agents to reach a reliable collective outcome even when some participants deviate from their prescribed behavior. The Byzantine Generals' Problem (BGP) is a canonical example. However, its standard oral messages protocol requires extensive message exchange, raising the question of whether more efficient alternatives exi",
+    "title": "Discovering Efficient Byzantine Agreement Protocols through Nash-Pareto Equilibria",
+    "url": "http://arxiv.org/abs/2612.16637v1"
+  },
+  "2612.16739v1": {
+    "authors": [
+      "Kabeh Mohsenzadegan",
+      "Vahid Tavakkoli",
+      "Kyandoghere Kyamakya"
+    ],
+    "category": "cs.DC",
+    "summary": "Long-lived Internet of Things (IoT) telemetry requires verifiable retention and recovery despite intermittent connectivity. Post-quantum signatures increase ledger overhead, while synchronous quorum finalization can delay recovery. QEdgeChainDB extends a continuity-aware edge ledger with standardized ML-DSA-65 signatures, SHA-384 commitments, single-device signed record envelopes, authenticated en",
+    "title": "QEdgeChainDB: Efficient Post-Quantum Edge Ledgers for Resilient IoT Telemetry Through Signed Batching and Asynchronous Finalization",
+    "url": "http://arxiv.org/abs/2612.16739v1"
+  },
+  "2612.16803v1": {
+    "authors": [
+      "Antreas Ioannou",
+      "Aditya Shankar",
+      "Roberto Gheda",
+      "Lydia Chen"
+    ],
+    "category": "cs.DC",
+    "summary": "Hosting time series diffusion models on third-party servers offers ubiquitous client access. But sharing raw time series with servers raises privacy concerns. Prior art enables clients to work around by sharing latent embeddings instead. But such methods are inapplicable to conditional tasks such as imputation and forecasting, since the constraints are specified in the client's data space, which i",
+    "title": "VIGIL: Variance-Informed Latent Guidance for Private Time Series Generation",
+    "url": "http://arxiv.org/abs/2612.16803v1"
+  },
+  "2612.16813v1": {
+    "authors": [
+      "Yuhao Lin",
+      "Xianyang Zhao",
+      "Jiawei Shen",
+      "Zhi Li",
+      "Mingyan Shao"
+    ],
+    "category": "cs.DC",
+    "summary": "Serverless computing has become a major cloud service due to its good usability and high flexibility. However, our long-term operational experience with Alibaba Cloud MaxCompute shows that managing resources for serverless clusters is challenging due to dynamic user workloads, high scaling overheads, and unexpected failures that violate SLAs. To tackle these challenges, we design and implement Fux",
+    "title": "FuxiElastic: Elastic Resource Management for Large-Scale Multi-Tenant Serverless Computing in Alibaba Cloud",
+    "url": "http://arxiv.org/abs/2612.16813v1"
+  },
+  "2612.16925v1": {
+    "authors": [
+      "Imane Ettifouri",
+      "Mostapha Zbakh",
+      "Claude Tadonki"
+    ],
+    "category": "cs.DC",
+    "summary": "Restricting attention history reduces attended work, but training-energy savings depend on execution and operating conditions. We compare full-history recurrent attention with a 64-state window on V100 and A100 nodes using physical node measurements, correctness-checked implementations, and fixed-budget language-model training. Dedicated-wattmeter sweeps show 3.11 to 3.57-fold growth in full-histo",
+    "title": "Accessible History, Execution Strategy, and Training Energy of Recurrent Attention",
+    "url": "http://arxiv.org/abs/2612.16925v1"
+  },
+  "2612.16928v1": {
+    "authors": [
+      "Guancheng Du",
+      "Qize Yang",
+      "Yuqing Yang",
+      "Fangcheng Tang",
+      "Jie Hu"
+    ],
+    "category": "cs.DC",
+    "summary": "Mixture-of-experts (MoE) layers account for a substantial fraction of large language model (LLM) inference latency and are distributed across multiple GPUs. Existing deployments typically partition MoE weights using either tensor parallelism (TP) for small batches or expert parallelism (EP) for larger batches, each trading off GEMM efficiency, load balance, or communication overlap. We present Dua",
+    "title": "Dual-Column Tensor Parallelism for MoE Inference",
+    "url": "http://arxiv.org/abs/2612.16928v1"
+  },
+  "2612.16987v1": {
+    "authors": [
+      "Gongqingjian Jiang",
+      "Zhiquan Lai",
+      "Menghan Jia",
+      "Lizhi Zhang",
+      "Liyang Wu"
+    ],
+    "category": "cs.DC",
+    "summary": "Offloading node feature tables to solid-state drives (SSDs) enables billion-scale out-of-core (OOC) graph neural network (GNN) training on a single server, but sparse per-row SSD reads remain a primary bottleneck. Existing OOC systems use multiple SSDs to increase aggregate read bandwidth. Coalescing adjacent reads via greedy merging can raise utilization without adding SSDs, yet faces two barrier",
+    "title": "DAM: Accelerating Out-of-Core GNN Training by Co-Optimizing Feature Access Shaping and NVMe Command Formation",
+    "url": "http://arxiv.org/abs/2612.16987v1"
+  },
+  "2612.17020v1": {
+    "authors": [
+      "Imane Ettifouri",
+      "Mostapha Zbakh",
+      "Claude Tadonki"
+    ],
+    "category": "cs.DC",
+    "summary": "Distributed Data Parallel (DDP) communicates at every optimization step, which can make communication the main training cost when workers are placed at geographically separated sites. Periodic synchronization reduces the number of collectives, but it can also change when the model reaches a target accuracy. We compare DDP, LocalSGD, and Controlled Periodic Data Parallelism (CPDP) through 87 traini",
+    "title": "When Does Periodic Synchronization Improve Time to Accuracy? A Characterization of Data-Parallel Deep Learning over Physical and Emulated Wide-Area Networks",
+    "url": "http://arxiv.org/abs/2612.17020v1"
+  },
+  "2612.17046v1": {
+    "authors": [
+      "Henry Austin",
+      "Lukas Hintze",
+      "Yuichi Sudo",
+      "Sébastien Tixeuil"
+    ],
+    "category": "cs.DC",
+    "summary": "In a population of $n$ anonymous agents, self-stabilizing ranking requires the agents to reach distinct ranks in $[n]$ from arbitrary states and to keep their ranks forever. For each known population size $n$ and each integer $ρ$ with $2\\leρ\\le n$, we give a protocol that uses $O(ρ+\\log n)$ bits per agent and stabilizes in $O(\\frac{n}ρ\\logρ)$ expected parallel time and $O(\\frac{n}ρ\\log n)$ paralle",
+    "title": "Self-Stabilizing Ranking and Leader Election with Distributed Dual Bases",
+    "url": "http://arxiv.org/abs/2612.17046v1"
+  },
+  "2612.17260v1": {
+    "authors": [
+      "Artavazd Maranjyan",
+      "Philip Zmushko",
+      "Dan Alistarh",
+      "Volkan Cevher"
+    ],
+    "category": "cs.DC",
+    "summary": "In GPU-rich language-model pretraining, large concurrent batches can improve hardware utilization, but synchronous training combines them into large batches per optimizer update, leaving fewer optimizer updates within a fixed token budget. We show that asynchronous training can improve model quality with smaller update batches at the same concurrent batch size and token budget, despite stale gradi",
+    "title": "PipeTempo: Stagewise Accumulation for Asynchronous Pipeline-Parallel Training",
+    "url": "http://arxiv.org/abs/2612.17260v1"
+  },
+  "2612.17284v1": {
+    "authors": [
+      "Jessica Bader",
+      "Mateusz Pach",
+      "Serge Belongie",
+      "Bartosz Zieliński",
+      "Dawid Rymarczyk"
+    ],
+    "category": "cs.CV",
+    "summary": "Telling whether a video plays forward or backward, the Arrow of Time (AoT), is a natural test of temporal understanding in video and world models. We revisit evaluations of AoT and reveal that asymmetric video codec artifacts persist in videos and their embeddings, providing shortcuts to solving the AoT. To investigate reliance on these cues, we introduce two complementary approaches: COCOCHAOS me",
+    "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
+    "url": "http://arxiv.org/abs/2612.17284v1"
+  },
+  "2612.17285v1": {
+    "authors": [
+      "Qianqi Yan",
+      "Jinru Han",
+      "Kaizhi Zheng",
+      "Yuhang Gan",
+      "Xin Eric Wang"
+    ],
+    "category": "cs.CV",
+    "summary": "Image and video generators are increasingly tested as visual reasoners: given a problem as an image, they must generate the answer. When they succeed, it is unclear whether the reasoning happened in pixels or in words, and when they fail, whether they lacked the answer or the ability to draw it. We separate these cases with PixelProbe, a diagnostic suite curated from existing benchmarks: 1,800 pro",
+    "title": "Do Generators Think in Pixels? Locating Reasoning in Image and Video Generators",
+    "url": "http://arxiv.org/abs/2612.17285v1"
+  },
+  "2612.17289v1": {
+    "authors": [
+      "Navve Wasserman",
+      "Colin Conwell"
+    ],
+    "category": "cs.CV",
+    "summary": "Visual neuroscience often faces a tradeoff between experimental control and stimulus richness: tightly controlled studies typically probe a small number of properties, whereas natural-image datasets provide scale and realism, but contain many entangled sources of variation. We introduce an in silico framework that combines generative image editing with image-to-fMRI models to study controlled vari",
+    "title": "In Silico Analysis of Visual Property Representations Across Cortical Regions and Representational Metrics",
+    "url": "http://arxiv.org/abs/2612.17289v1"
+  },
+  "2612.17307v1": {
+    "authors": [
+      "Dinura Dissanayake",
+      "Vishal M. Patel"
+    ],
+    "category": "cs.CV",
+    "summary": "Worldwide image geolocators learn from geotagged images, yet these images cover the world unevenly. In MP-16, the standard training set, 28% of inhabited 71 km cells contain no photos and 59% have at most five photographers. A gazetteer like GeoNames does not have this gap. We call a cell inhabited when GeoNames lists a populated place in it, so every inhabited cell, photographed or not, comes wit",
+    "title": "Know Where Photos Don't: A Place-Knowledge Prior for Image Geolocation",
+    "url": "http://arxiv.org/abs/2612.17307v1"
+  },
+  "2612.17312v1": {
+    "authors": [
+      "Soham Lahiri",
+      "Bikash Santra"
+    ],
+    "category": "cs.CV",
+    "summary": "Domain-incremental learning (DIL) requires adapting to sequential domains without catastrophic forgetting or access to domain identities at inference. We propose ScePA, a rehearsal-free framework that integrates spherical prototype-based domain routing with parameter-efficient continual adaptation. First, our k-nearest-neighbor Domain Spherical Codebooks (kNN-DSC) identify domains by aggregating t",
+    "title": "Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning",
+    "url": "http://arxiv.org/abs/2612.17312v1"
+  },
+  "2612.17316v1": {
+    "authors": [
+      "Gayatri Deshmukh",
+      "Onkar Susladkar",
+      "Kiet A. Nguyen",
+      "Muntasir Wahed",
+      "Halil Ertugrul Aktas"
+    ],
+    "category": "cs.CV",
+    "summary": "Medical foundation model (FM) development faces a critical trade-off between semantically aligned multimodal models constrained by paired data and scalable scan-only models with weaker clinical grounding, compounded by volumetric anisotropy and the scarcity of paired scan-text data. To bridge this gap, we introduce VOLT, a 3D medical FM for high-fidelity volumetric tokenization trained through a t",
+    "title": "VOLT: 3D Medical Foundation Model for Volumetric Latent Tokenization",
+    "url": "http://arxiv.org/abs/2612.17316v1"
+  },
+  "2612.17323v1": {
+    "authors": [
+      "Deheng Zhang",
+      "Letian Shi",
+      "Sayan Deb Sarkar",
+      "Runyi Yang",
+      "Yuqian Fu"
+    ],
+    "category": "cs.CV",
+    "summary": "Video spatial reasoning requires models to integrate visual information across frames to understand spatial relationships. Models trained with final-answer-only supervision can exploit biases in the training distribution without learning to identify the visual evidence that supports their predictions. This motivates explicit supervision of both what spatial evidence a model should extract and how ",
+    "title": "Thinking with Spatial Evidence: 3D-Grounded Evidence Learning for Video Spatial Understanding",
+    "url": "http://arxiv.org/abs/2612.17323v1"
+  },
+  "2612.17335v1": {
+    "authors": [
+      "Honggyu An",
+      "Mungyeom Kim",
+      "Minkyeong Jeon",
+      "Jisang Han",
+      "Jaewoo Jung"
+    ],
+    "category": "cs.CV",
+    "summary": "Streaming feed-forward 3D Gaussian Splatting (3DGS) processes a stream of input images, enabling scalable reconstruction of long sequences and scene updates as new observations arrive. However, existing methods predict pixel-aligned Gaussians and therefore generate redundant Gaussians in overlapping regions, which make the representation heavy and expensive, accumulate misalignment across chunks, ",
+    "title": "Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval",
+    "url": "http://arxiv.org/abs/2612.17335v1"
+  },
+  "2612.17336v1": {
+    "authors": [
+      "Cheng-De Fan",
+      "Mian-Heng Shan",
+      "Ming-Lun Lee",
+      "Kun-Ru Wu",
+      "Yu-Chee Tseng"
+    ],
+    "category": "cs.CV",
+    "summary": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact. Yet existing instruction-based editors and video generation models struggle with these tasks. We present an agentic framework for text-driven vi",
+    "title": "Agentic Video Motion Editing with Point Tracks",
+    "url": "http://arxiv.org/abs/2612.17336v1"
+  },
+  "2612.17342v1": {
+    "authors": [
+      "Guangzhao He",
+      "Linyi Jin",
+      "Pratul P. Srinivasan",
+      "Hadar Averbuch-Elor",
+      "Wei-Chiu Ma"
+    ],
+    "category": "cs.CV",
+    "summary": "Modern geometry estimation models can reliably recover relative scene geometry from an image or video, but often struggle to accurately estimate its metric scale. Learning to estimate scale accurately requires large amounts of real-world data, which are difficult to collect outside of controlled indoor environments or driving vehicles. As a result, current metric depth estimators rely heavily on s",
+    "title": "MAGE: Metric Agentic Geometry Estimation using Accidental Rulers",
+    "url": "http://arxiv.org/abs/2612.17342v1"
+  },
+  "2612.17343v1": {
+    "authors": [
+      "Mengyu Yang",
+      "Oriol Nieto",
+      "Johannes Imort",
+      "Anqi Yang",
+      "Zhiwen Cao"
+    ],
+    "category": "cs.CV",
+    "summary": "Understanding the sounds in a video requires knowing what each sound is, when it occurs, and where it is coming from. Existing works address these questions through separate tasks, such as sound source localization, diarization, sound event detection, and captioning, leading to specialized models and disconnected outputs. We instead unify these into one task called dense audio-visual grounding and",
+    "title": "SoundingBoxes: What, When, and Where Sounds Occur in Videos",
+    "url": "http://arxiv.org/abs/2612.17343v1"
+  },
+  "2612.17344v1": {
+    "authors": [
+      "Md Haider Zama",
+      "David Romero",
+      "Salman Khan",
+      "Ivan Laptev",
+      "Fabio Pizzati"
+    ],
+    "category": "cs.CV",
+    "summary": "Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring knowledge from separately pretrained video understanding models. We investigate whether useful physical guidance can instead be obtained from the generative model itself. Our approach builds on a simpl",
+    "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
+    "url": "http://arxiv.org/abs/2612.17344v1"
+  },
+  "2612.17345v1": {
+    "authors": [
+      "Li-Zhong Szu-Tu",
+      "Ting-Lin Wu",
+      "Chia-Jui Chang",
+      "He Syu",
+      "Yi-Ruei Liu"
+    ],
+    "category": "cs.CV",
+    "summary": "Museum specimens sealed in jars of preserving fluid or embedded in resin can only be photographed through their containers, where straight-ray methods bake the refraction into the object. Implicit methods trace refracted rays through a closed container but render at less than one frame per second, while fast Gaussian methods handle only one open water surface or thin glass that does not bend light",
+    "title": "VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing",
+    "url": "http://arxiv.org/abs/2612.17345v1"
+  },
+  "2612.17346v1": {
+    "authors": [
+      "Hongyang Du",
+      "Yunfei Xie",
+      "Cheng Wan",
+      "Xiaoyan Cong",
+      "Shihang Gui"
+    ],
+    "category": "cs.CV",
+    "summary": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text, layout, and structure. Natural language prompts cannot specify exact glyphs, counts, or spatial coordinates. Prior work steers generation in latent space via inversion, velocity e",
+    "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+    "url": "http://arxiv.org/abs/2612.17346v1"
+  },
+  "2612.17347v1": {
+    "authors": [
+      "Kartik Narayan",
+      "Tian Cao",
+      "Zhen Yang",
+      "Peng Zhou",
+      "Vishal M. Patel"
+    ],
+    "category": "cs.CV",
+    "summary": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and reasoning proceed largely in the textual domain. Likewise, most data generation pipelines remain text-",
+    "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+    "url": "http://arxiv.org/abs/2612.17347v1"
+  }
+}
