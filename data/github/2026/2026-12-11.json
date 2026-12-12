@@ -1,0 +1,146 @@
+{
+  "Python": [
+    {
+      "created": "2026-12-10",
+      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "name": "51bodila/all-uncensored-ai",
+      "stars": 5308,
+      "url": "https://github.com/51bodila/all-uncensored-ai"
+    },
+    {
+      "created": "2026-12-08",
+      "description": "Curated list of awesome Claude trading resources.",
+      "name": "RitOnchain/awesome-claude-trading",
+      "stars": 4380,
+      "url": "https://github.com/RitOnchain/awesome-claude-trading"
+    },
+    {
+      "created": "2026-12-09",
+      "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+      "name": "51bodila/quant-trading-math",
+      "stars": 3538,
+      "url": "https://github.com/51bodila/quant-trading-math"
+    },
+    {
+      "created": "2026-12-05",
+      "description": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
+      "name": "Covex-Code/covex-neuron",
+      "stars": 3454,
+      "url": "https://github.com/Covex-Code/covex-neuron"
+    },
+    {
+      "created": "2026-12-08",
+      "description": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
+      "name": "anshpay/simbox",
+      "stars": 2294,
+      "url": "https://github.com/anshpay/simbox"
+    },
+    {
+      "created": "2026-12-10",
+      "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+      "name": "RitOnchain/awesome-free-ai-apis",
+      "stars": 2221,
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis"
+    },
+    {
+      "created": "2026-12-07",
+      "description": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
+      "name": "shengshu-ai/Vidu-S3",
+      "stars": 1477,
+      "url": "https://github.com/shengshu-ai/Vidu-S3"
+    },
+    {
+      "created": "2026-12-09",
+      "description": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)",
+      "name": "maobao-ai/banana3-25d-parallax",
+      "stars": 954,
+      "url": "https://github.com/maobao-ai/banana3-25d-parallax"
+    },
+    {
+      "created": "2026-12-08",
+      "description": "🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Transparent PNG, layers, SVG, 8K.",
+      "name": "bunnymarcus/nano-banana-3-api",
+      "stars": 803,
+      "url": "https://github.com/bunnymarcus/nano-banana-3-api"
+    },
+    {
+      "created": "2026-12-05",
+      "description": "Cut CPU usage by up to 82%-84% (5.6x-6.4x faster) and model size by 67% for Ceva-IP/DPDFNet real-time speech enhancement",
+      "name": "suyash-singh101/fast-dpdfnet",
+      "stars": 699,
+      "url": "https://github.com/suyash-singh101/fast-dpdfnet"
+    }
+  ],
+  "Swift": [
+    {
+      "created": "2026-12-06",
+      "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
+      "name": "atomsprout/vphone-windows",
+      "stars": 2011,
+      "url": "https://github.com/atomsprout/vphone-windows"
+    },
+    {
+      "created": "2026-12-06",
+      "description": "微信实验室：在 iPhone 上开关微信灰度实验，不注入、不重签、不越狱",
+      "name": "huami1314/WCLab",
+      "stars": 537,
+      "url": "https://github.com/huami1314/WCLab"
+    },
+    {
+      "created": "2026-12-08",
+      "description": "TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apache 2.0.",
+      "name": "ThinkOffApp/tensorfold-iphone",
+      "stars": 306,
+      "url": "https://github.com/ThinkOffApp/tensorfold-iphone"
+    },
+    {
+      "created": "2026-12-08",
+      "description": "Cohere Transcribe 2.0 Nano on hand-written Metal kernels: about 400x real time on an M5 Pro, the same accuracy as Cohere's own code, word timestamps, and an optional 200 MB model.",
+      "name": "BradleyFarquharson/cohere-metal",
+      "stars": 189,
+      "url": "https://github.com/BradleyFarquharson/cohere-metal"
+    },
+    {
+      "created": "2026-12-07",
+      "description": "Dew, a web browser for macOS",
+      "name": "computer-agent-labs/dew",
+      "stars": 147,
+      "url": "https://github.com/computer-agent-labs/dew"
+    },
+    {
+      "created": "2026-12-06",
+      "description": "",
+      "name": "tikipro7/TikiDownload",
+      "stars": 112,
+      "url": "https://github.com/tikipro7/TikiDownload"
+    },
+    {
+      "created": "2026-12-10",
+      "description": "Free, open source macOS & Windows app that burns real 3D rainbow holograms onto blank Blu-ray and DVD discs with an ordinary USB burner.",
+      "name": "blosmo/holodisc",
+      "stars": 110,
+      "url": "https://github.com/blosmo/holodisc"
+    },
+    {
+      "created": "2026-12-05",
+      "description": "CocoaTop-inspired iOS process monitor with live CPU and RAM readings and trace-based process details.",
+      "name": "abooodix0/SysMetricMeasurement",
+      "stars": 109,
+      "url": "https://github.com/abooodix0/SysMetricMeasurement"
+    },
+    {
+      "created": "2026-12-08",
+      "description": "iPhone Mirroring for Android. Use your Android phone right from your Mac — no picking it up, no setup, no terminal.",
+      "name": "wangzan101/Porthole",
+      "stars": 101,
+      "url": "https://github.com/wangzan101/Porthole"
+    },
+    {
+      "created": "2026-12-06",
+      "description": "Prisim Browser for iOS — Safari looks, real privacy, 107k+ adblock rules, WebExtensions (iOS 18.4+), Task Manager & Sparkle AI.",
+      "name": "Alzaden/PrisimBrowser",
+      "stars": 91,
+      "url": "https://github.com/Alzaden/PrisimBrowser"
+    }
+  ]
+}
