@@ -1,0 +1,181 @@
+{
+  "2612.17253v1": {
+    "authors": [
+      "Md. Ajwad Hossain"
+    ],
+    "category": "cs.AI",
+    "summary": "This paper describes the Axiom team's system submission for Task 3 - mReDDIT at the HASOC 2026 shared task. We model the problem as two decoupled sequence classification tasks utilizing language-specific foundational encoders: XLM-RoBERTa for English and MuRIL for Tulu. To address the severe class imbalance inherent in the dataset, where instances of ``No Regret'' heavily outnumber ``Action'' and ",
+    "title": "Axiom@mReDDIT2026: A Cost-Sensitive Learning Approach to Multilingual Regret Detection and Domain Identification",
+    "url": "http://arxiv.org/abs/2612.17253v1"
+  },
+  "2612.17263v1": {
+    "authors": [
+      "Yiduo Hao",
+      "Zitong Lan",
+      "Mingmin Zhao"
+    ],
+    "category": "cs.AI",
+    "summary": "We study the problem of decomposing a single audio recording into the latent factors that produced it: the dry audio of each source and the room impulse response (RIR) through which it reaches the listener. Existing methods tackle pieces of this problem in isolation, focusing on RIR estimation, audio source separation, or dereverberation, typically under single-source assumptions. We instead pose ",
+    "title": "Learning Acoustic Scene Decomposition",
+    "url": "http://arxiv.org/abs/2612.17263v1"
+  },
+  "2612.17271v1": {
+    "authors": [
+      "Hanav Modasiya",
+      "R. Patrick Xian",
+      "Ahmed Alaa",
+      "Reza Abbasi-Asl"
+    ],
+    "category": "cs.AI",
+    "summary": "The growing presence of AI agents in real-world applications is contrasted by their very limited reliability in task execution, resulting in agent failures that are intrinsically context-dependent and laborious to fix on a case-by-case basis. Failures in multi-turn interactions often occur at long horizons that are hard to foresee at task initiation. To understand and mitigate these failures, we c",
+    "title": "Intervened partial replay for multi-turn agent trajectory repair",
+    "url": "http://arxiv.org/abs/2612.17271v1"
+  },
+  "2612.17277v1": {
+    "authors": [
+      "Qianqi Yan",
+      "Richard Y. Chen",
+      "Chi Zhang",
+      "Daniel Cociorva",
+      "Xin Eric Wang"
+    ],
+    "category": "cs.AI",
+    "summary": "Generative AI has turned document forgery from a craft into a commodity: an amount, a date or a name can be rewritten in the page's own font while every other pixel stays untouched. We argue that measuring forensics in the generative era requires twins: a forged page that differs from a genuine page only by the edits. We present DocTwin, a paired and factorized dataset and evaluation framework bui",
+    "title": "DocTwin: A Paired, Factorized Dataset for Generative Document Forgery Detection",
+    "url": "http://arxiv.org/abs/2612.17277v1"
+  },
+  "2612.17284v1": {
+    "authors": [
+      "Jessica Bader",
+      "Mateusz Pach",
+      "Serge Belongie",
+      "Bartosz Zieliński",
+      "Dawid Rymarczyk"
+    ],
+    "category": "cs.AI",
+    "summary": "Telling whether a video plays forward or backward, the Arrow of Time (AoT), is a natural test of temporal understanding in video and world models. We revisit evaluations of AoT and reveal that asymmetric video codec artifacts persist in videos and their embeddings, providing shortcuts to solving the AoT. To investigate reliance on these cues, we introduce two complementary approaches: COCOCHAOS me",
+    "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
+    "url": "http://arxiv.org/abs/2612.17284v1"
+  },
+  "2612.17285v1": {
+    "authors": [
+      "Qianqi Yan",
+      "Jinru Han",
+      "Kaizhi Zheng",
+      "Yuhang Gan",
+      "Xin Eric Wang"
+    ],
+    "category": "cs.AI",
+    "summary": "Image and video generators are increasingly tested as visual reasoners: given a problem as an image, they must generate the answer. When they succeed, it is unclear whether the reasoning happened in pixels or in words, and when they fail, whether they lacked the answer or the ability to draw it. We separate these cases with PixelProbe, a diagnostic suite curated from existing benchmarks: 1,800 pro",
+    "title": "Do Generators Think in Pixels? Locating Reasoning in Image and Video Generators",
+    "url": "http://arxiv.org/abs/2612.17285v1"
+  },
+  "2612.17306v1": {
+    "authors": [
+      "Augusto Camargo"
+    ],
+    "category": "cs.AI",
+    "summary": "AI alignment involves both making systems follow intended objectives and deciding whose intentions and values should guide them. Technical control and independent safety evaluation do not, by themselves, establish the legitimacy of those choices or the accountability of the institutions making them. This perspective examines alignment through seven representational shifts drawing on sociology, ind",
+    "title": "Smoke on the AI Waters: Benevolent Intentions, Unintended Consequences. A Perspective on AI Alignment through Representational Shifts",
+    "url": "http://arxiv.org/abs/2612.17306v1"
+  },
+  "2612.17312v1": {
+    "authors": [
+      "Soham Lahiri",
+      "Bikash Santra"
+    ],
+    "category": "cs.AI",
+    "summary": "Domain-incremental learning (DIL) requires adapting to sequential domains without catastrophic forgetting or access to domain identities at inference. We propose ScePA, a rehearsal-free framework that integrates spherical prototype-based domain routing with parameter-efficient continual adaptation. First, our k-nearest-neighbor Domain Spherical Codebooks (kNN-DSC) identify domains by aggregating t",
+    "title": "Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning",
+    "url": "http://arxiv.org/abs/2612.17312v1"
+  },
+  "2612.17319v1": {
+    "authors": [
+      "Tommaso Green",
+      "Ava Batchkala",
+      "Henry Conklin",
+      "Seraphina Goldfarb-Tarrant"
+    ],
+    "category": "cs.AI",
+    "summary": "On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy which is granted privileged context, such as the ground-truth answer to the task. It has been reported to match or outperform reinforcement learning with verifiable rewards, such as GRPO, while producing much shorter reasoning. However, on some tasks OPSD cuts reasoning so aggr",
+    "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
+    "url": "http://arxiv.org/abs/2612.17319v1"
+  },
+  "2612.17322v1": {
+    "authors": [
+      "Yulun Zhang",
+      "Ren-jian Wang",
+      "Zixiang Jiang",
+      "Haopu Shang",
+      "Shishen Lin"
+    ],
+    "category": "cs.AI",
+    "summary": "We study the problem of multi-objective layout optimization for automated warehouses, where hundreds to thousands of robots are coordinated to transport packages from one location to another. Previous works have attempted to optimize the system throughput of warehouses by optimizing their layout (e.g., the physical locations of the storage shelves) while assuming a fixed storage capacity (i.e., th",
+    "title": "Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse",
+    "url": "http://arxiv.org/abs/2612.17322v1"
+  },
+  "2612.17324v1": {
+    "authors": [
+      "Jieneng Chen",
+      "Ruihong Shen",
+      "Chengxin Qian",
+      "Evans Han",
+      "Haowen Zhou"
+    ],
+    "category": "cs.AI",
+    "summary": "Coding agents improve quickly because every software task can be checked by running its tests. Physical procedures, however, have no such check. Over 200,000 online guides tell a person to \"rinse the test tube,\" but not that water enters only beneath the running spout or that a filled tube spills when tilted, details a robot can learn only by trying. We present PhysHow, which grounds written proce",
+    "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+    "url": "http://arxiv.org/abs/2612.17324v1"
+  },
+  "2612.17326v1": {
+    "authors": [
+      "Nataliya Kosmyna",
+      "Eugene Hauptmann",
+      "Diane Balallo",
+      "Pattie Maes"
+    ],
+    "category": "cs.AI",
+    "summary": "Humans are fragile species, we evolved to survive in societies, working together, relying closely on how we model other humans' performance and behaviors, ultimately making information our survival currency. Cognitively, there is a tax on all information we input, output, process, keep, remember, and even when we forget. We built tools to help ourselves with all types of cognitive tasks, from stud",
+    "title": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
+    "url": "http://arxiv.org/abs/2612.17326v1"
+  },
+  "2612.17333v1": {
+    "authors": [
+      "Jiacheng Zhu",
+      "Yuxiang Wei",
+      "Fred Zhang",
+      "Kilian Lieret",
+      "John Yang"
+    ],
+    "category": "cs.AI",
+    "summary": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI cover only limited settings with a focus on small models and limited GPU access. We introduce Mini-Frontier-Lab (MFL), a benchmark that emulates the development loop of frontier models. Our benchmark ",
+    "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+    "url": "http://arxiv.org/abs/2612.17333v1"
+  },
+  "2612.17336v1": {
+    "authors": [
+      "Cheng-De Fan",
+      "Mian-Heng Shan",
+      "Ming-Lun Lee",
+      "Kun-Ru Wu",
+      "Yu-Chee Tseng"
+    ],
+    "category": "cs.AI",
+    "summary": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact. Yet existing instruction-based editors and video generation models struggle with these tasks. We present an agentic framework for text-driven vi",
+    "title": "Agentic Video Motion Editing with Point Tracks",
+    "url": "http://arxiv.org/abs/2612.17336v1"
+  },
+  "2612.17347v1": {
+    "authors": [
+      "Kartik Narayan",
+      "Tian Cao",
+      "Zhen Yang",
+      "Peng Zhou",
+      "Vishal M. Patel"
+    ],
+    "category": "cs.AI",
+    "summary": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and reasoning proceed largely in the textual domain. Likewise, most data generation pipelines remain text-",
+    "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+    "url": "http://arxiv.org/abs/2612.17347v1"
+  }
+}
