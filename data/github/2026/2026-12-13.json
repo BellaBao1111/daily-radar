@@ -1,0 +1,74 @@
+{
+  "TypeScript": [
+    {
+      "created": "2026-12-09",
+      "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+      "name": "Misakago/langcore-live2d-studio",
+      "stars": 2987,
+      "url": "https://github.com/Misakago/langcore-live2d-studio"
+    },
+    {
+      "created": "2026-12-10",
+      "description": "Deterministic simulation and model-based testing. Verify your code.",
+      "name": "anomalyco/tear",
+      "stars": 1686,
+      "url": "https://github.com/anomalyco/tear"
+    },
+    {
+      "created": "2026-12-07",
+      "description": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
+      "name": "DominikScholz/walzer",
+      "stars": 759,
+      "url": "https://github.com/DominikScholz/walzer"
+    },
+    {
+      "created": "2026-12-09",
+      "description": "",
+      "name": "haskaomni/koma-rig",
+      "stars": 379,
+      "url": "https://github.com/haskaomni/koma-rig"
+    },
+    {
+      "created": "2026-12-09",
+      "description": "Freehand sketch and visual similarity matching engine for SVG icons",
+      "name": "antfu/sketch-svg-match",
+      "stars": 363,
+      "url": "https://github.com/antfu/sketch-svg-match"
+    },
+    {
+      "created": "2026-12-07",
+      "description": "Machina's UGC Studio — open-source local AI UGC production studio + 4 agent skills (teardown, ref-to-prompt, scriptwriter, montage)",
+      "name": "machina-exm/machinas-ugc-studio",
+      "stars": 252,
+      "url": "https://github.com/machina-exm/machinas-ugc-studio"
+    },
+    {
+      "created": "2026-12-09",
+      "description": "FaceOnLive Face Recognition SDK for React Native: on-device face recognition, 1:N identification and passive liveness detection for Android and iOS. Offline, no cloud. eKYC and face login.",
+      "name": "FaceOnLive/Face-Recognition-SDK-ReactNative",
+      "stars": 240,
+      "url": "https://github.com/FaceOnLive/Face-Recognition-SDK-ReactNative"
+    },
+    {
+      "created": "2026-12-07",
+      "description": "A 3D deformation simulation library compatible with any Three.js project built on NeDO, a drop-in neural simulation engine.",
+      "name": "scottstts/NeDO-Web-Sim",
+      "stars": 189,
+      "url": "https://github.com/scottstts/NeDO-Web-Sim"
+    },
+    {
+      "created": "2026-12-08",
+      "description": "Folio 是一款本地 Windows 论文工作台，支持文献阅读、撰写、审阅和订阅。",
+      "name": "hozumiovo/folio",
+      "stars": 164,
+      "url": "https://github.com/hozumiovo/folio"
+    },
+    {
+      "created": "2026-12-07",
+      "description": "Agentic Dropbox. Files in, memory out: people and AI agents share files, knowledge and memory in one place, and each agent gets precise context.",
+      "name": "mirabase/mirabase",
+      "stars": 155,
+      "url": "https://github.com/mirabase/mirabase"
+    }
+  ]
+}
