@@ -4,35 +4,35 @@
       "created": "2026-12-09",
       "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
       "name": "Misakago/langcore-live2d-studio",
-      "stars": 2987,
+      "stars": 3009,
       "url": "https://github.com/Misakago/langcore-live2d-studio"
     },
     {
       "created": "2026-12-10",
       "description": "Deterministic simulation and model-based testing. Verify your code.",
       "name": "anomalyco/tear",
-      "stars": 1686,
+      "stars": 1691,
       "url": "https://github.com/anomalyco/tear"
     },
     {
       "created": "2026-12-07",
       "description": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
       "name": "DominikScholz/walzer",
-      "stars": 759,
+      "stars": 764,
       "url": "https://github.com/DominikScholz/walzer"
     },
     {
       "created": "2026-12-09",
       "description": "",
       "name": "haskaomni/koma-rig",
-      "stars": 379,
+      "stars": 378,
       "url": "https://github.com/haskaomni/koma-rig"
     },
     {
       "created": "2026-12-09",
       "description": "Freehand sketch and visual similarity matching engine for SVG icons",
       "name": "antfu/sketch-svg-match",
-      "stars": 363,
+      "stars": 364,
       "url": "https://github.com/antfu/sketch-svg-match"
     },
     {
@@ -50,25 +50,97 @@
       "url": "https://github.com/FaceOnLive/Face-Recognition-SDK-ReactNative"
     },
     {
+      "created": "2026-12-08",
+      "description": "Lumo · 本地优先的 AI 工作台，支持 Agent 协作、插件扩展与私有部署",
+      "name": "bubugx/lumo",
+      "stars": 236,
+      "url": "https://github.com/bubugx/lumo"
+    },
+    {
       "created": "2026-12-07",
       "description": "A 3D deformation simulation library compatible with any Three.js project built on NeDO, a drop-in neural simulation engine.",
       "name": "scottstts/NeDO-Web-Sim",
-      "stars": 189,
+      "stars": 190,
       "url": "https://github.com/scottstts/NeDO-Web-Sim"
     },
     {
       "created": "2026-12-08",
       "description": "Folio 是一款本地 Windows 论文工作台，支持文献阅读、撰写、审阅和订阅。",
       "name": "hozumiovo/folio",
-      "stars": 164,
+      "stars": 168,
       "url": "https://github.com/hozumiovo/folio"
+    }
+  ],
+  "Zig": [
+    {
+      "created": "2026-12-07",
+      "description": "A web UI for running the Cohere Transcribe 2 models on a Mac",
+      "name": "simonw/cohere-transcribe-ui",
+      "stars": 91,
+      "url": "https://github.com/simonw/cohere-transcribe-ui"
     },
     {
       "created": "2026-12-07",
-      "description": "Agentic Dropbox. Files in, memory out: people and AI agents share files, knowledge and memory in one place, and each agent gets precise context.",
-      "name": "mirabase/mirabase",
-      "stars": 155,
-      "url": "https://github.com/mirabase/mirabase"
+      "description": "An embedded database for faceted search",
+      "name": "karlseguin/facetdb",
+      "stars": 5,
+      "url": "https://github.com/karlseguin/facetdb"
+    },
+    {
+      "created": "2026-12-07",
+      "description": "A native macOS terminal for robotics research.",
+      "name": "ctbfl/embodied-terminal",
+      "stars": 5,
+      "url": "https://github.com/ctbfl/embodied-terminal"
+    },
+    {
+      "created": "2026-12-09",
+      "description": "",
+      "name": "aviralsharmaa/kuberdev",
+      "stars": 5,
+      "url": "https://github.com/aviralsharmaa/kuberdev"
+    },
+    {
+      "created": "2026-12-07",
+      "description": "A fast, low-memory UI framework written in Zig.",
+      "name": "bintis/zui",
+      "stars": 4,
+      "url": "https://github.com/bintis/zui"
+    },
+    {
+      "created": "2026-12-12",
+      "description": "Resumable JavaScript engine for Code Mode.",
+      "name": "wevm/zembed",
+      "stars": 3,
+      "url": "https://github.com/wevm/zembed"
+    },
+    {
+      "created": "2026-12-12",
+      "description": "ZigTor Text Editor for Windows in Zig and Rust",
+      "name": "MasterSharp3210/zigtor",
+      "stars": 3,
+      "url": "https://github.com/MasterSharp3210/zigtor"
+    },
+    {
+      "created": "2026-12-09",
+      "description": "Metal 4 INT8 NAX inference engine for open FITQ 1.0 models on Apple Silicon (Amazon Ergo 1.1T on a single M5 Ultra 512 GB)",
+      "name": "botdevhq/tensorfold-fitq-m5",
+      "stars": 3,
+      "url": "https://github.com/botdevhq/tensorfold-fitq-m5"
+    },
+    {
+      "created": "2026-12-11",
+      "description": "Query and operate social accounts from the terminal",
+      "name": "gakonst/social",
+      "stars": 3,
+      "url": "https://github.com/gakonst/social"
+    },
+    {
+      "created": "2026-12-08",
+      "description": "A fast, low-memory, cross-platform reusable Zig UI component toolkit built on top of zui.",
+      "name": "bintis/zui-kit",
+      "stars": 3,
+      "url": "https://github.com/bintis/zui-kit"
     }
   ]
 }
