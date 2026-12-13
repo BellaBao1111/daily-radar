@@ -1,4 +1,47 @@
 {
+  "2612.14832v1": {
+    "authors": [
+      "Silvia Alonzo"
+    ],
+    "category": "cs.SE",
+    "summary": "Large Language Models (LLMs) can now automate part of the formulation of Operations Research problems, but a structural limitation remains: a plausible, executable output does not guarantee that the mathematical model represents the original problem. We design and evaluate a hybrid LLM-expert pipeline that treats human time as a quantity to be minimized at a given level of accuracy, rather than as",
+    "title": "A Human in the Loop LLM Expert Pipeline for Formulating Operations Research Problems",
+    "url": "http://arxiv.org/abs/2612.14832v1"
+  },
+  "2612.15219v1": {
+    "authors": [
+      "Yifeng He",
+      "Yinzhe Zhao",
+      "Hao Chen"
+    ],
+    "category": "cs.SE",
+    "summary": "Developers and coding agents increasingly label existing software \"verified in Lean\" after writing a formal verification model in a proof assistant and proving theorems about the model. Yet \"verified in Lean\" does not mean the program is correct: Lean checks only the model, and without evidence that theorems transfer, valid proofs routinely coexist with bugs in both the model and the original prog",
+    "title": "Diffo: Differential Auditing of Formalizations of Code",
+    "url": "http://arxiv.org/abs/2612.15219v1"
+  },
+  "2612.15434v1": {
+    "authors": [
+      "Max Reischl",
+      "Alexander Feurer"
+    ],
+    "category": "cs.SE",
+    "summary": "Agent benchmarks now report dollars beside accuracy, but cost is usually estimated from token counts and one provider's price list, on one task suite, in one run and one execution order. We compared code mode (programmatic tool calling) against native tool calling across six models from five providers, plus four other open-source harnesses, on two task suites (8,520 planned cells), under a pre-reg",
+    "title": "Six Pitfalls in Measuring the Cost of Coding Agents: Evidence from a Cross-provider Study of Code Mode",
+    "url": "http://arxiv.org/abs/2612.15434v1"
+  },
+  "2612.15912v1": {
+    "authors": [
+      "Priya Govindasamy",
+      "Dylan Zueck",
+      "Yuan Tan",
+      "Joseph Bursey",
+      "Brian Kyle Le"
+    ],
+    "category": "cs.SE",
+    "summary": "The Rust language's type system and ownership model guarantee memory safety, eliminating many classes of bugs at compile time. As a result, Rust is being adopted in critical system software, including the Linux kernel, which now supports writing kernel modules and drivers in Rust, under the name Rust-for-Linux (R4L). Unfortunately, the aforementioned guarantees only apply to safe Rust code. Howeve",
+    "title": "FerroLens: Detecting Flawed Safety Comments and Resulting Soundness Bugs in Rust-for-Linux",
+    "url": "http://arxiv.org/abs/2612.15912v1"
+  },
   "2612.16012v1": {
     "authors": [
       "Yuxiang Li",
@@ -10,6 +53,28 @@
     "summary": "Large language models (LLMs) are increasingly shaping voice-based assistance, yet how they should support older adults in consequential mobile-banking transactions remains unclear. While conversational AI may reduce interaction barriers, fluent and proactive assistance can also obscure transaction states and blur the boundary between support and authorization. We conducted a design-probe study wit",
     "title": "When Should Voice Assistant Step Back? Exploring Risk-Adaptive AI Voice Assistance with Older Adults in Mobile Banking",
     "url": "http://arxiv.org/abs/2612.16012v1"
+  },
+  "2612.16034v1": {
+    "authors": [
+      "Guanqun Yang",
+      "Jiangrui Zheng",
+      "Yingming Zhou",
+      "Xueqing Liu"
+    ],
+    "category": "cs.SE",
+    "summary": "Patch tracing ranks the commits of a software repository to find the commit that fixes a disclosed vulnerability, identified by its Common Vulnerabilities and Exposures (CVE) number. Security tools need this commit to decide whether a software version contains the fix, yet most GitHub security advisories do not link it. Released collections keep only fixing commits or a sample of candidates. None ",
+    "title": "GitHubAD: A Full-History Test Collection for Tracing Vulnerabilities to Their Fixing Commits",
+    "url": "http://arxiv.org/abs/2612.16034v1"
+  },
+  "2612.16085v1": {
+    "authors": [
+      "Jinhan Kim",
+      "Paolo Tonella"
+    ],
+    "category": "cs.SE",
+    "summary": "In AI-assisted software development, developers increasingly write, review, and revise natural language (NL) specifications while implementations are regenerated from them. This shift raises a specification-adequacy question: do the tests exercise what the specification says? We propose SpecMut, which injects small faults into an NL specification, regenerates code from each mutated specification, ",
+    "title": "Rethinking Mutation Testing When the Natural Language Specification Is the Program",
+    "url": "http://arxiv.org/abs/2612.16085v1"
   },
   "2612.16094v1": {
     "authors": [
@@ -70,6 +135,30 @@
     "title": "Descript: Creating and Composing Reusable Image-Based Palettes from Hand-Crafted Material",
     "url": "http://arxiv.org/abs/2612.16453v1"
   },
+  "2612.16696v1": {
+    "authors": [
+      "Bowen Jiang",
+      "Weixing Zhang",
+      "Jialong Li",
+      "Anne Koziolek"
+    ],
+    "category": "cs.SE",
+    "summary": "Software systems are often described by several models, kept in different tools, that must stay consistent, for example, the total mass in a satellite system's design model must not exceed the bound in its requirements model. A broken constraint needs a repair: a short sequence of model operations that restores it. After each operation, however, the tools run their own consistency rules, which can",
+    "title": "NiCoRec: Numeric Inter-Model Consistency Recovery via Semantics-Preserving Planning",
+    "url": "http://arxiv.org/abs/2612.16696v1"
+  },
+  "2612.16775v1": {
+    "authors": [
+      "Deborah Amanor",
+      "Kuo-Yun Liang",
+      "Mahshid Helali Moghadam",
+      "Jan Tobias Mühlberg"
+    ],
+    "category": "cs.SE",
+    "summary": "The growth of connected vehicles creates a pressing need for in-vehicle cybersecurity solutions, particularly intrusion detection (IDS) and response systems, to address the evolving threat landscape. As attack techniques become more sophisticated, adaptive machine learning (ML)-based mechanisms are essential for detecting current and emerging threats. However, safety, cost, and ethical constraints",
+    "title": "An Industry Experience on Exploring Attack Scenario Generation for Automotive Ethernet: Focus on DoIP",
+    "url": "http://arxiv.org/abs/2612.16775v1"
+  },
   "2612.16809v1": {
     "authors": [
       "Rabea Rogge",
@@ -82,6 +171,19 @@
     "summary": "To understand the ocean on a global scale, its vastness and complexity call for coordinated robotic fleets capable of gathering and interpreting diverse data streams in real time. Such heterogeneous fleets combine not only different types of vehicles but also multimodal sources of data. However, human operators are still in the loop to meaningfully combine the information for situational awareness",
     "title": "FleetClaw: An LLM-integrated coordination layer to increase operator situational awareness for heterogeneous robotic fleets with multimodal data sources",
     "url": "http://arxiv.org/abs/2612.16809v1"
+  },
+  "2612.16819v1": {
+    "authors": [
+      "Christoph Knieke",
+      "Mohammad Abbousch",
+      "Oliver Greulich",
+      "Andreas Rausch",
+      "Adina Aniculesei"
+    ],
+    "category": "cs.SE",
+    "summary": "Software process meta models are means to model, organize, and document software and system development processes. However, in the light of recent developments, the evolution of such meta models and if these reflect the changes in the ways software is developed is unclear. This paper presents a combined systematic mapping study and systematic literature review to capture the state-of-the-art in so",
+    "title": "Software Process Meta Models: An Extended Analysis on Relevance and Tool Support",
+    "url": "http://arxiv.org/abs/2612.16819v1"
   },
   "2612.16877v1": {
     "authors": [
@@ -105,6 +207,29 @@
     "summary": "Metric multidimensional scaling (MDS) is among the most widely used dimensionality reduction techniques, yet standard implementations still minimize stress using SMACOF, a full-batch majorization algorithm whose per-iteration time and memory costs are quadratic in the number of points. Stochastic gradient descent (SGD) offers a natural alternative that can reduce runtime and help avoid poor local ",
     "title": "Multidimensional Scaling by Stochastic Gradient Descent",
     "url": "http://arxiv.org/abs/2612.16898v1"
+  },
+  "2612.16953v1": {
+    "authors": [
+      "Vishesh Narayan",
+      "Faizan Wajid",
+      "Ashok Agrawala"
+    ],
+    "category": "cs.SE",
+    "summary": "Reliability is a core but currently unsatisfied requirement of the Agentic Web, the emerging ecosystem of LLM-powered agents coordinating via standardized APIs such as MCP and A2A. Prevailing agent communication protocols adopt stateless, request-response interaction models that cannot prevent false commitments: cases where an agent confidently commits an incorrect answer after receiving a semanti",
+    "title": "Reliability Must Be A Protocol-Level Requirement of the Agentic Web",
+    "url": "http://arxiv.org/abs/2612.16953v1"
+  },
+  "2612.16993v1": {
+    "authors": [
+      "Jun Yang",
+      "Wei Zhang",
+      "Kexin Pei",
+      "Shyam Ramji"
+    ],
+    "category": "cs.SE",
+    "summary": "AI4Code models have made \"vibe-coding\" routine, yet the correctness of AI-generated code still rests on testing, not verification. As agents grow able to draft proofs cheaply, a division of labor emerges: a domain expert architects the system and states each subcomponent's properties, an AI agent drafts the proofs, a human expert audits them against a composition theorem, and an agent assembles th",
+    "title": "From Vibe-Coding to Verified-Coding: A Case Study in Human-Architected, AI-Assisted, Human-Audited Verification of MoE-Inference Support in nano-vLLM",
+    "url": "http://arxiv.org/abs/2612.16993v1"
   },
   "2612.17008v1": {
     "authors": [
@@ -145,6 +270,17 @@
     "summary": "Speech deepfake source verification aims to determine whether two synthetic utterances share the same source generator. Existing systems assume that learned source embeddings are independent of speaker and language, but this assumption remains unverified. Our pilot cross-task probing experiments indicate that source embeddings retain substantial speaker and language information, suggesting entangl",
     "title": "Disentangled Deepfake Source Verification: Unified Formulation and Hyperbolic Embedding Framework",
     "url": "http://arxiv.org/abs/2612.17114v1"
+  },
+  "2612.17115v1": {
+    "authors": [
+      "Md Zahidul Haque",
+      "Saima Afrin",
+      "Antonio Mastropaolo"
+    ],
+    "category": "cs.SE",
+    "summary": "A natural-language prompt can leave the behavior of a program open to interpretation. If a code model can ask the user one question to clarify that behavior, what should it ask? In the Clarification Challenge at the 2027 International Conference on Software Engineering (ICSE), our initial system, InfoGain, asked a simulated user to choose between plausible behaviors. Failed tests and clarification",
+    "title": "Does One Question Suffice? Single-Turn Clarification for Underspecified Code Generation",
+    "url": "http://arxiv.org/abs/2612.17115v1"
   },
   "2612.17119v1": {
     "authors": [
@@ -253,6 +389,19 @@
     "title": "Finding and Reading the Right Evidence: Choquet Fusion and Question-Gated Evidence Spotlighting for Domain-Specific Question Answering",
     "url": "http://arxiv.org/abs/2612.17191v1"
   },
+  "2612.17228v1": {
+    "authors": [
+      "Yueli He",
+      "Haotai Weng",
+      "Aavyan Kapoor",
+      "Eugene Wu",
+      "Nairen Cao"
+    ],
+    "category": "cs.SE",
+    "summary": "Choosing a model for each role in an LLM workflow requires comparing complete assignments on task quality and deployment cost. Evaluating every assignment becomes expensive as the number of roles and candidate models grows. AgentOpt is a framework-agnostic software package for evaluating and selecting LLM agent configurations. It tracks model usage, cost, and latency while evaluating candidate mod",
+    "title": "AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems",
+    "url": "http://arxiv.org/abs/2612.17228v1"
+  },
   "2612.17253v1": {
     "authors": [
       "Md. Ajwad Hossain"
@@ -291,6 +440,19 @@
     "summary": "The growing presence of AI agents in real-world applications is contrasted by their very limited reliability in task execution, resulting in agent failures that are intrinsically context-dependent and laborious to fix on a case-by-case basis. Failures in multi-turn interactions often occur at long horizons that are hard to foresee at task initiation. To understand and mitigate these failures, we c",
     "title": "Intervened partial replay for multi-turn agent trajectory repair",
     "url": "http://arxiv.org/abs/2612.17271v1"
+  },
+  "2612.17282v1": {
+    "authors": [
+      "Eman Abdullah AlOmar",
+      "Vaansh Virral Sanghrajka",
+      "Xing Qian",
+      "Anthony Peruma",
+      "Mohamed Wiem Mkaouer"
+    ],
+    "category": "cs.SE",
+    "summary": "Artificial intelligence (AI) coding agents are rapidly gaining traction and are increasingly employed across a wide range of software engineering tasks. As AI-assisted refactoring tools become more integrated into development workflows, there remains a limited understanding of how devel- opers articulate their refactoring needs when interacting with these agents in GitHub pull requests (PRs), as w",
+    "title": "How AI Agents Refactor, and How We Perceive It",
+    "url": "http://arxiv.org/abs/2612.17282v1"
   },
   "2612.17287v1": {
     "authors": [
