@@ -1,4 +1,174 @@
 {
+  "2612.16414v1": {
+    "authors": [
+      "Mingjun Zhang",
+      "Shuyong Zhu",
+      "Ruohai You",
+      "Yanmin Jia",
+      "Xiaohe Hu"
+    ],
+    "category": "cs.DC",
+    "summary": "Tensor parallelism (TP) is widely adopted in large language model (LLM) distributed inference to satisfy the strict latency requirement. However, TP introduces communication overhead up to 20%, even with NVLink, a high-speed GPU interconnect. Existing decomposition- and fusion-based approaches typically overlap individual communication operations with adjacent general matrix multiplication (GEMM).",
+    "title": "FuseFlow: Mega Kernel system for General and Efficient Computation and Communication Overlapping",
+    "url": "http://arxiv.org/abs/2612.16414v1"
+  },
+  "2612.16421v1": {
+    "authors": [
+      "Yakup Koray Budanaz",
+      "Shriram Chandran",
+      "Alexandru Calotoiu",
+      "Torsten Hoefler"
+    ],
+    "category": "cs.DC",
+    "summary": "Coding agents write working kernels for mainstream GPUs but fail on emerging accelerators, where public native code is scarce and vendor manuals omit runtime contracts. Because retraining per architecture does not scale and models differ sharply in what their weights already know about a target, agents need a way to diagnose missing hardware knowledge and supply it at inference time. We present th",
+    "title": "Beyond the Headers: Execution-Tested Hardware Documentation for Coding Agents",
+    "url": "http://arxiv.org/abs/2612.16421v1"
+  },
+  "2612.16457v1": {
+    "authors": [
+      "Junjie Chen",
+      "Yang Li",
+      "Huijun Shen",
+      "Hongyu Wang",
+      "Xiaoqian Liu"
+    ],
+    "category": "cs.DC",
+    "summary": "Model-as-a-Service (MaaS) platforms serve large language models (LLMs) on shared GPU clusters under two service-level objectives (SLOs): time to first token (TTFT) and time per output token (TPOT). Production clusters link GPUs with a fast compute network but reach storage over a much slower one. Since inference leaves much of the compute network idle, recent systems also use it to transfer model ",
+    "title": "Unison: SLO-Driven Bandwidth Scheduling for Elastic LLM Serving",
+    "url": "http://arxiv.org/abs/2612.16457v1"
+  },
+  "2612.16465v1": {
+    "authors": [
+      "Peng Chen",
+      "Yong Li",
+      "Jiarui Liu",
+      "Ling Tang",
+      "Hailiang Zhao"
+    ],
+    "category": "cs.DC",
+    "summary": "Expert-parallel Mixture-of-Experts (MoE) decoding is limited by high-bandwidth memory (HBM) weight reads and pipeline stalls on the slowest GPU. Existing optimizations improve one factor at the expense of another: sharing GPU streaming multiprocessors (SMs) between communication and matrix multiplications (MegaMoE~\\cite{deepgemm,dsv4}) throttles HBM bandwidth, whereas splitting tokens evenly acros",
+    "title": "GC-ECO: Breaking the Latency Wall in Large-Scale MoE Decoding",
+    "url": "http://arxiv.org/abs/2612.16465v1"
+  },
+  "2612.16603v1": {
+    "authors": [
+      "Shawn Wanxiang Zhong",
+      "Junxuan Liao",
+      "Xiangpeng Hao",
+      "Andrea C. Arpaci-Dusseau",
+      "Remzi H. Arpaci-Dusseau"
+    ],
+    "category": "cs.DC",
+    "summary": "AI agents increasingly run untrusted commands in isolated, ephemeral Linux environments. These environments need to be lightweight, branchable, and reproducible. In existing stacks, heavy, scattered state makes branching costly, and nondeterminism makes past states hard to reproduce. We introduce picoVMs, virtual machines that run these environments as deterministic state machines. PicoVMs co-desi",
+    "title": "PicoVMs: Agent Environments as Deterministic State Machines",
+    "url": "http://arxiv.org/abs/2612.16603v1"
+  },
+  "2612.16637v1": {
+    "authors": [
+      "Lorenzo Biagi",
+      "Sabina Drăgoi"
+    ],
+    "category": "cs.DC",
+    "summary": "Many coordination problems in distributed communication or computation require agents to reach a reliable collective outcome even when some participants deviate from their prescribed behavior. The Byzantine Generals' Problem (BGP) is a canonical example. However, its standard oral messages protocol requires extensive message exchange, raising the question of whether more efficient alternatives exi",
+    "title": "Discovering Efficient Byzantine Agreement Protocols through Nash-Pareto Equilibria",
+    "url": "http://arxiv.org/abs/2612.16637v1"
+  },
+  "2612.16739v1": {
+    "authors": [
+      "Kabeh Mohsenzadegan",
+      "Vahid Tavakkoli",
+      "Kyandoghere Kyamakya"
+    ],
+    "category": "cs.DC",
+    "summary": "Long-lived Internet of Things (IoT) telemetry requires verifiable retention and recovery despite intermittent connectivity. Post-quantum signatures increase ledger overhead, while synchronous quorum finalization can delay recovery. QEdgeChainDB extends a continuity-aware edge ledger with standardized ML-DSA-65 signatures, SHA-384 commitments, single-device signed record envelopes, authenticated en",
+    "title": "QEdgeChainDB: Efficient Post-Quantum Edge Ledgers for Resilient IoT Telemetry Through Signed Batching and Asynchronous Finalization",
+    "url": "http://arxiv.org/abs/2612.16739v1"
+  },
+  "2612.16803v1": {
+    "authors": [
+      "Antreas Ioannou",
+      "Aditya Shankar",
+      "Roberto Gheda",
+      "Lydia Chen"
+    ],
+    "category": "cs.DC",
+    "summary": "Hosting time series diffusion models on third-party servers offers ubiquitous client access. But sharing raw time series with servers raises privacy concerns. Prior art enables clients to work around by sharing latent embeddings instead. But such methods are inapplicable to conditional tasks such as imputation and forecasting, since the constraints are specified in the client's data space, which i",
+    "title": "VIGIL: Variance-Informed Latent Guidance for Private Time Series Generation",
+    "url": "http://arxiv.org/abs/2612.16803v1"
+  },
+  "2612.16813v1": {
+    "authors": [
+      "Yuhao Lin",
+      "Xianyang Zhao",
+      "Jiawei Shen",
+      "Zhi Li",
+      "Mingyan Shao"
+    ],
+    "category": "cs.DC",
+    "summary": "Serverless computing has become a major cloud service due to its good usability and high flexibility. However, our long-term operational experience with Alibaba Cloud MaxCompute shows that managing resources for serverless clusters is challenging due to dynamic user workloads, high scaling overheads, and unexpected failures that violate SLAs. To tackle these challenges, we design and implement Fux",
+    "title": "FuxiElastic: Elastic Resource Management for Large-Scale Multi-Tenant Serverless Computing in Alibaba Cloud",
+    "url": "http://arxiv.org/abs/2612.16813v1"
+  },
+  "2612.16925v1": {
+    "authors": [
+      "Imane Ettifouri",
+      "Mostapha Zbakh",
+      "Claude Tadonki"
+    ],
+    "category": "cs.DC",
+    "summary": "Restricting attention history reduces attended work, but training-energy savings depend on execution and operating conditions. We compare full-history recurrent attention with a 64-state window on V100 and A100 nodes using physical node measurements, correctness-checked implementations, and fixed-budget language-model training. Dedicated-wattmeter sweeps show 3.11 to 3.57-fold growth in full-histo",
+    "title": "Accessible History, Execution Strategy, and Training Energy of Recurrent Attention",
+    "url": "http://arxiv.org/abs/2612.16925v1"
+  },
+  "2612.16928v1": {
+    "authors": [
+      "Guancheng Du",
+      "Qize Yang",
+      "Yuqing Yang",
+      "Fangcheng Tang",
+      "Jie Hu"
+    ],
+    "category": "cs.DC",
+    "summary": "Mixture-of-experts (MoE) layers account for a substantial fraction of large language model (LLM) inference latency and are distributed across multiple GPUs. Existing deployments typically partition MoE weights using either tensor parallelism (TP) for small batches or expert parallelism (EP) for larger batches, each trading off GEMM efficiency, load balance, or communication overlap. We present Dua",
+    "title": "Dual-Column Tensor Parallelism for MoE Inference",
+    "url": "http://arxiv.org/abs/2612.16928v1"
+  },
+  "2612.16987v1": {
+    "authors": [
+      "Gongqingjian Jiang",
+      "Zhiquan Lai",
+      "Menghan Jia",
+      "Lizhi Zhang",
+      "Liyang Wu"
+    ],
+    "category": "cs.DC",
+    "summary": "Offloading node feature tables to solid-state drives (SSDs) enables billion-scale out-of-core (OOC) graph neural network (GNN) training on a single server, but sparse per-row SSD reads remain a primary bottleneck. Existing OOC systems use multiple SSDs to increase aggregate read bandwidth. Coalescing adjacent reads via greedy merging can raise utilization without adding SSDs, yet faces two barrier",
+    "title": "DAM: Accelerating Out-of-Core GNN Training by Co-Optimizing Feature Access Shaping and NVMe Command Formation",
+    "url": "http://arxiv.org/abs/2612.16987v1"
+  },
+  "2612.17020v1": {
+    "authors": [
+      "Imane Ettifouri",
+      "Mostapha Zbakh",
+      "Claude Tadonki"
+    ],
+    "category": "cs.DC",
+    "summary": "Distributed Data Parallel (DDP) communicates at every optimization step, which can make communication the main training cost when workers are placed at geographically separated sites. Periodic synchronization reduces the number of collectives, but it can also change when the model reaches a target accuracy. We compare DDP, LocalSGD, and Controlled Periodic Data Parallelism (CPDP) through 87 traini",
+    "title": "When Does Periodic Synchronization Improve Time to Accuracy? A Characterization of Data-Parallel Deep Learning over Physical and Emulated Wide-Area Networks",
+    "url": "http://arxiv.org/abs/2612.17020v1"
+  },
+  "2612.17046v1": {
+    "authors": [
+      "Henry Austin",
+      "Lukas Hintze",
+      "Yuichi Sudo",
+      "Sébastien Tixeuil"
+    ],
+    "category": "cs.DC",
+    "summary": "In a population of $n$ anonymous agents, self-stabilizing ranking requires the agents to reach distinct ranks in $[n]$ from arbitrary states and to keep their ranks forever. For each known population size $n$ and each integer $ρ$ with $2\\leρ\\le n$, we give a protocol that uses $O(ρ+\\log n)$ bits per agent and stabilizes in $O(\\frac{n}ρ\\logρ)$ expected parallel time and $O(\\frac{n}ρ\\log n)$ paralle",
+    "title": "Self-Stabilizing Ranking and Leader Election with Distributed Dual Bases",
+    "url": "http://arxiv.org/abs/2612.17046v1"
+  },
   "2612.17253v1": {
     "authors": [
       "Md. Ajwad Hossain"
@@ -7,6 +177,18 @@
     "summary": "This paper describes the Axiom team's system submission for Task 3 - mReDDIT at the HASOC 2026 shared task. We model the problem as two decoupled sequence classification tasks utilizing language-specific foundational encoders: XLM-RoBERTa for English and MuRIL for Tulu. To address the severe class imbalance inherent in the dataset, where instances of ``No Regret'' heavily outnumber ``Action'' and ",
     "title": "Axiom@mReDDIT2026: A Cost-Sensitive Learning Approach to Multilingual Regret Detection and Domain Identification",
     "url": "http://arxiv.org/abs/2612.17253v1"
+  },
+  "2612.17260v1": {
+    "authors": [
+      "Artavazd Maranjyan",
+      "Philip Zmushko",
+      "Dan Alistarh",
+      "Volkan Cevher"
+    ],
+    "category": "cs.DC",
+    "summary": "In GPU-rich language-model pretraining, large concurrent batches can improve hardware utilization, but synchronous training combines them into large batches per optimizer update, leaving fewer optimizer updates within a fixed token budget. We show that asynchronous training can improve model quality with smaller update batches at the same concurrent batch size and token budget, despite stale gradi",
+    "title": "PipeTempo: Stagewise Accumulation for Asynchronous Pipeline-Parallel Training",
+    "url": "http://arxiv.org/abs/2612.17260v1"
   },
   "2612.17263v1": {
     "authors": [
