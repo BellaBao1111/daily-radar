@@ -71,6 +71,78 @@
       "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
     }
   ],
+  "Swift": [
+    {
+      "created": "2026-12-06",
+      "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
+      "name": "atomsprout/vphone-windows",
+      "stars": 2089,
+      "url": "https://github.com/atomsprout/vphone-windows"
+    },
+    {
+      "created": "2026-12-06",
+      "description": "微信实验室：在 iPhone 上开关微信灰度实验，不注入、不重签、不越狱",
+      "name": "huami1314/WCLab",
+      "stars": 775,
+      "url": "https://github.com/huami1314/WCLab"
+    },
+    {
+      "created": "2026-12-12",
+      "description": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
+      "name": "huami1314/Facet",
+      "stars": 426,
+      "url": "https://github.com/huami1314/Facet"
+    },
+    {
+      "created": "2026-12-08",
+      "description": "TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apache 2.0.",
+      "name": "ThinkOffApp/tensorfold-iphone",
+      "stars": 357,
+      "url": "https://github.com/ThinkOffApp/tensorfold-iphone"
+    },
+    {
+      "created": "2026-12-08",
+      "description": "Cohere Transcribe 2.0 Nano on hand-written Metal kernels: about 400x real time on an M5 Pro, the same accuracy as Cohere's own code, word timestamps, and an optional 200 MB model.",
+      "name": "BradleyFarquharson/cohere-metal",
+      "stars": 193,
+      "url": "https://github.com/BradleyFarquharson/cohere-metal"
+    },
+    {
+      "created": "2026-12-07",
+      "description": "Dew, a web browser for macOS",
+      "name": "computer-agent-labs/dew",
+      "stars": 148,
+      "url": "https://github.com/computer-agent-labs/dew"
+    },
+    {
+      "created": "2026-12-10",
+      "description": "Free, open source macOS & Windows app that burns real 3D rainbow holograms onto blank Blu-ray and DVD discs with an ordinary USB burner.",
+      "name": "blosmo/holodisc",
+      "stars": 129,
+      "url": "https://github.com/blosmo/holodisc"
+    },
+    {
+      "created": "2026-12-06",
+      "description": "",
+      "name": "tikipro7/TikiDownload",
+      "stars": 111,
+      "url": "https://github.com/tikipro7/TikiDownload"
+    },
+    {
+      "created": "2026-12-08",
+      "description": "iPhone Mirroring for Android. Use your Android phone right from your Mac — no picking it up, no setup, no terminal.",
+      "name": "wangzan101/Porthole",
+      "stars": 101,
+      "url": "https://github.com/wangzan101/Porthole"
+    },
+    {
+      "created": "2026-12-06",
+      "description": "诺达画板 (Noda) — 纯 Swift 原生 macOS 无限白板与架构画图工具，手绘/架构双风格、思维导图、表格与 AI Skills | Pure Swift native macOS whiteboard & diagramming app (Excalidraw × Draw.io, local-first & AI-native).",
+      "name": "woodti/noda",
+      "stars": 94,
+      "url": "https://github.com/woodti/noda"
+    }
+  ],
   "TypeScript": [
     {
       "created": "2026-12-09",
@@ -141,6 +213,78 @@
       "name": "FaceOnLive/Face-Recognition-SDK-ReactNative",
       "stars": 241,
       "url": "https://github.com/FaceOnLive/Face-Recognition-SDK-ReactNative"
+    }
+  ],
+  "Zig": [
+    {
+      "created": "2026-12-07",
+      "description": "A web UI for running the Cohere Transcribe 2 models on a Mac",
+      "name": "simonw/cohere-transcribe-ui",
+      "stars": 91,
+      "url": "https://github.com/simonw/cohere-transcribe-ui"
+    },
+    {
+      "created": "2026-12-06",
+      "description": "Qwen4-35B-A3B FP8 for DGX Spark with Cyber Ablitirated lane",
+      "name": "MiaAI-Lab/Qwen4-35B-FP8-DGX-Spark",
+      "stars": 71,
+      "url": "https://github.com/MiaAI-Lab/Qwen4-35B-FP8-DGX-Spark"
+    },
+    {
+      "created": "2026-12-06",
+      "description": "Local 3D UI cinema stage & deterministic 4K renderer",
+      "name": "0xBreadguy/dolly",
+      "stars": 68,
+      "url": "https://github.com/0xBreadguy/dolly"
+    },
+    {
+      "created": "2026-12-06",
+      "description": "Run Qwen4-35B as a fast, zero-dependency local coding agent on 16GB Apple Silicon — pure Zig & Metal.",
+      "name": "fxsjy/AirMind",
+      "stars": 11,
+      "url": "https://github.com/fxsjy/AirMind"
+    },
+    {
+      "created": "2026-12-06",
+      "description": "Tx terminal client for T3 Code, forked from Vercel Labs FX",
+      "name": "DeepanshuMishraa/tx",
+      "stars": 9,
+      "url": "https://github.com/DeepanshuMishraa/tx"
+    },
+    {
+      "created": "2026-12-06",
+      "description": "Standalone Zig + Clay + instanced GLES3/OpenGL UI micro-engine with deterministic headless EGL/CGL verification",
+      "name": "0xBreadguy/kiln",
+      "stars": 7,
+      "url": "https://github.com/0xBreadguy/kiln"
+    },
+    {
+      "created": "2026-12-07",
+      "description": "An embedded database for faceted search",
+      "name": "karlseguin/facetdb",
+      "stars": 5,
+      "url": "https://github.com/karlseguin/facetdb"
+    },
+    {
+      "created": "2026-12-07",
+      "description": "A native macOS terminal for robotics research.",
+      "name": "ctbfl/embodied-terminal",
+      "stars": 5,
+      "url": "https://github.com/ctbfl/embodied-terminal"
+    },
+    {
+      "created": "2026-12-09",
+      "description": "",
+      "name": "aviralsharmaa/kuberdev",
+      "stars": 5,
+      "url": "https://github.com/aviralsharmaa/kuberdev"
+    },
+    {
+      "created": "2026-12-07",
+      "description": "A fast, low-memory UI framework written in Zig.",
+      "name": "bintis/zui",
+      "stars": 4,
+      "url": "https://github.com/bintis/zui"
     }
   ]
 }
