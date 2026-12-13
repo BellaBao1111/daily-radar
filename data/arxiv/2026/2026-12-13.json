@@ -1,0 +1,331 @@
+{
+  "2612.16012v1": {
+    "authors": [
+      "Yuxiang Li",
+      "Liang Luo",
+      "Yu Gu",
+      "Fuji Ren"
+    ],
+    "category": "cs.HC",
+    "summary": "Large language models (LLMs) are increasingly shaping voice-based assistance, yet how they should support older adults in consequential mobile-banking transactions remains unclear. While conversational AI may reduce interaction barriers, fluent and proactive assistance can also obscure transaction states and blur the boundary between support and authorization. We conducted a design-probe study wit",
+    "title": "When Should Voice Assistant Step Back? Exploring Risk-Adaptive AI Voice Assistance with Older Adults in Mobile Banking",
+    "url": "http://arxiv.org/abs/2612.16012v1"
+  },
+  "2612.16094v1": {
+    "authors": [
+      "Alexandra Savelieva",
+      "Dimitra Emmanouilidou",
+      "Billy Dickson",
+      "Ivan Tashev"
+    ],
+    "category": "cs.HC",
+    "summary": "Evaluating agentic software engineering requires measuring how engineers specify goals, coordinate agents, and verify results, not just the code an agent generates. Functional progress, perceived effort, and tracking concurrent work describe different aspects of performance. We present UNAGI, an operational framework for studying developer performance in agentic coding across explicitly specified ",
+    "title": "UNAGI: An Operational Framework for Measuring Developer Performance in Agentic Coding",
+    "url": "http://arxiv.org/abs/2612.16094v1"
+  },
+  "2612.16150v1": {
+    "authors": [
+      "Shengdong Zhao",
+      "Hai-Ning Liang",
+      "Haiming Liu",
+      "Nuwan Janaka",
+      "Ian Oakley"
+    ],
+    "category": "cs.HC",
+    "summary": "Large language models are moving from question-answering systems toward agents that plan, call tools, and execute tasks over extended periods. Building on recent work that decomposes human-AI collaboration into specification, process, and evaluation alignment, we describe three recurring human actions in delegated work: specifying a goal, monitoring progress, and evaluating output. We refer to thi",
+    "title": "Heads-Up Agentic Interactions: Opportunities and Challenges",
+    "url": "http://arxiv.org/abs/2612.16150v1"
+  },
+  "2612.16152v1": {
+    "authors": [
+      "Nastaran Jadidi",
+      "Megan Genetti",
+      "Vineet Pandey"
+    ],
+    "category": "cs.HC",
+    "summary": "Pregnancy involves ongoing, stage-specific information needs that existing models of health information seeking do not fully represent, and the information ecosystem pregnant people navigate continues to evolve as new sources such as generative AI emerge. To understand how pregnant people in the United States navigate this landscape, we interviewed 14 participants who were pregnant or had been pre",
+    "title": "Designing participatory AI for pregnancy information seeking across personal networks and social media",
+    "url": "http://arxiv.org/abs/2612.16152v1"
+  },
+  "2612.16227v1": {
+    "authors": [
+      "Hui Shi",
+      "Yun Lu",
+      "Peiyu Wang",
+      "Xinyue Zhao",
+      "Ran Bi"
+    ],
+    "category": "cs.HC",
+    "summary": "As AI agents become increasingly involved in problem solving, it is important to understand how students coordinate cognitive and social processes when working with them. This study examined how students' empathic responses and problem-solving behaviors co-occurred over time while they collaborated with a role-playing agent that represented a human stakeholder, i.e., a virtual teacher whose lesson",
+    "title": "Modeling the Dynamic Interplay of Students' Empathic Responses and Problem Solving During Interaction with a Role-Playing AI Agent",
+    "url": "http://arxiv.org/abs/2612.16227v1"
+  },
+  "2612.16453v1": {
+    "authors": [
+      "Theo Jaunet",
+      "Romain Vuillemot"
+    ],
+    "category": "cs.HC",
+    "summary": "Descript is an authoring environment for building reusable palettes of image-based marks and composing them into anchored glyphs that represent multidimensional data. Authors extract and refine these marks from hand-crafted material, such as sketches, paintings, and illustrations, and reuse them as editable, data-bound components, entering and revisiting this workflow through four authoring paths:",
+    "title": "Descript: Creating and Composing Reusable Image-Based Palettes from Hand-Crafted Material",
+    "url": "http://arxiv.org/abs/2612.16453v1"
+  },
+  "2612.16809v1": {
+    "authors": [
+      "Rabea Rogge",
+      "Ahmed Abdelgayed",
+      "Erik Liu",
+      "Markus Fossdal",
+      "Awa Tendeng"
+    ],
+    "category": "cs.HC",
+    "summary": "To understand the ocean on a global scale, its vastness and complexity call for coordinated robotic fleets capable of gathering and interpreting diverse data streams in real time. Such heterogeneous fleets combine not only different types of vehicles but also multimodal sources of data. However, human operators are still in the loop to meaningfully combine the information for situational awareness",
+    "title": "FleetClaw: An LLM-integrated coordination layer to increase operator situational awareness for heterogeneous robotic fleets with multimodal data sources",
+    "url": "http://arxiv.org/abs/2612.16809v1"
+  },
+  "2612.16877v1": {
+    "authors": [
+      "Jacob Miller",
+      "Timo Brand",
+      "Sebastian Damrich",
+      "Stephen Kobourov"
+    ],
+    "category": "cs.HC",
+    "summary": "Graph and network embedding algorithms generally assume 2D as the drawing space, but other surfaces such as the torus are less well explored. Prior work has indicated that tasks such as cluster identification may benefit from being drawn on the surface of a flat torus, depicted as a wrapped visualization. In this work, we present a framework for multidimensional scaling of graph data to the flat t",
+    "title": "Toroidal Graph Drawing by Stochastic Gradient Descent",
+    "url": "http://arxiv.org/abs/2612.16877v1"
+  },
+  "2612.16898v1": {
+    "authors": [
+      "Daniel Hangan",
+      "Stephen Kobourov",
+      "Jacob Miller"
+    ],
+    "category": "cs.HC",
+    "summary": "Metric multidimensional scaling (MDS) is among the most widely used dimensionality reduction techniques, yet standard implementations still minimize stress using SMACOF, a full-batch majorization algorithm whose per-iteration time and memory costs are quadratic in the number of points. Stochastic gradient descent (SGD) offers a natural alternative that can reduce runtime and help avoid poor local ",
+    "title": "Multidimensional Scaling by Stochastic Gradient Descent",
+    "url": "http://arxiv.org/abs/2612.16898v1"
+  },
+  "2612.17008v1": {
+    "authors": [
+      "Madhav Sunil"
+    ],
+    "category": "cs.HC",
+    "summary": "A request to a phone assistant often states how far the assistant may go: only look, prepare and stop, act only if a condition holds, or do it all. Seventeen people wrote 255 such requests and labelled the limit they meant. Frozen code rules matched 181 labels and a prompted 1.7B on-device model 54, but the rules matched only 17 of the 55 requests that reserved a final step or imposed a condition,",
+    "title": "How Far May the Assistant Go? Reading Delegation Limits and Testing Conditional Instructions with Their Authors",
+    "url": "http://arxiv.org/abs/2612.17008v1"
+  },
+  "2612.17106v1": {
+    "authors": [
+      "Fehmican Aydemir",
+      "Jasmin Kareem",
+      "Martijn C. Willemsen"
+    ],
+    "category": "cs.HC",
+    "summary": "Personalized news recommender systems shape what information users encounter online, yet they often operate according to criteria that users cannot easily understand or control. Prior work has studied transparency and control mechanisms in recommender systems, but it remains unclear which of the two drives better user outcomes, and whether counterfactual explanations in particular support user age",
+    "title": "Is it Explanation or Control? An Experimental Study of Counterfactual Explanations and User Control in News Recommender Systems",
+    "url": "http://arxiv.org/abs/2612.17106v1"
+  },
+  "2612.17109v1": {
+    "authors": [
+      "Georg Hofmann",
+      "Annemarie Friedrich"
+    ],
+    "category": "cs.CL",
+    "summary": "We present our system for the GermEval 2025 Shared Task on Candy Speech Detection, which focuses on identifying and categorizing positive expressions in German YouTube comments. To address the task, we apply a Retrieval-Augmented Generation approach using large language models, experimenting with two target output formats, an XML-style and a CoNLL-style format. Our few-shot setup, which selects re",
+    "title": "Coling-UniA at GermEval 2025 Shared Task on Candy Speech Detection: Retrieval Augmented Generation for Identifying Expressions of Positive Attitudes in German YouTube Comments",
+    "url": "http://arxiv.org/abs/2612.17109v1"
+  },
+  "2612.17114v1": {
+    "authors": [
+      "Xi Xuan",
+      "Tomi H. Kinnunen"
+    ],
+    "category": "cs.CL",
+    "summary": "Speech deepfake source verification aims to determine whether two synthetic utterances share the same source generator. Existing systems assume that learned source embeddings are independent of speaker and language, but this assumption remains unverified. Our pilot cross-task probing experiments indicate that source embeddings retain substantial speaker and language information, suggesting entangl",
+    "title": "Disentangled Deepfake Source Verification: Unified Formulation and Hyperbolic Embedding Framework",
+    "url": "http://arxiv.org/abs/2612.17114v1"
+  },
+  "2612.17119v1": {
+    "authors": [
+      "Jiaojiao Han",
+      "Zhenjie Wan",
+      "Xiujin Liu",
+      "Jinman Zhao",
+      "Minghao Guo"
+    ],
+    "category": "cs.CL",
+    "summary": "Sparse Autoencoders (SAEs) have improved the interpretability of large language models (LLMs) by decomposing dense representations into sparse features, but explaining these features remains a significant challenge. Recent agentic explainers tackle this problem by iterative hypothesis refinement and activation-based tests. However, refinement can continue even when additional tests yield only marg",
+    "title": "CAFE: Cost-efficient Agentic Explanation of SAE Features via Stagnation-aware Early Stopping",
+    "url": "http://arxiv.org/abs/2612.17119v1"
+  },
+  "2612.17120v1": {
+    "authors": [
+      "Qing Zhang",
+      "Thad Starner",
+      "Yuta Itoh",
+      "Jun Rekimoto",
+      "Yoshio Ishiguro"
+    ],
+    "category": "cs.HC",
+    "summary": "Skilled mystery writers treat no everyday scene as mundane, extracting narrative tension from subtle traces that habitual perception filters out. Applying vision-language models (VLMs) to continuous egocentric video, however, typically yields repetitive descriptions of dominant foreground Regions of Interest (ROIs) or ungrounded plot drift. We present Detective Eyes, a mobile camera-conditioned in",
+    "title": "Detective Eyes: Environment-Responsive Narrative Interfaces that Turn Looking into Storytelling",
+    "url": "http://arxiv.org/abs/2612.17120v1"
+  },
+  "2612.17121v1": {
+    "authors": [
+      "Ruiqi Liu",
+      "Yanlan Kang",
+      "William Cheng-Chung Chu"
+    ],
+    "category": "cs.CL",
+    "summary": "Whether one medical term can stand for another depends on the reading a passage supports. We formalize substitution on a specified reading, distinguish ontological collapse (conflating referents) from qualification erasure (dropping source conditions), and show how one exact link expands reachability in a terminology graph. We audit seven language-model checkpoints on links between the World Healt",
+    "title": "When Can One Medical Term Stand for Another?Sense and Substitution in a Language Model Audit of WHO-MeSH Pairs",
+    "url": "http://arxiv.org/abs/2612.17121v1"
+  },
+  "2612.17122v1": {
+    "authors": [
+      "Sue Hyun Park",
+      "Minkyoung Park",
+      "Byeongju Kim",
+      "Seohyeon Jung",
+      "Youngin Cho"
+    ],
+    "category": "cs.HC",
+    "summary": "Safety evaluation typically asks whether an AI system responds safely to a harmful user input. For agents that interact with users over many turns, a response can also shape the interaction that follows. We study this problem in a language-model-based, voice-enabled AI teammate deployed in a commercial multiplayer game. Auditing Korean and English interactions from the live service, we find that t",
+    "title": "When Agent Responses Shape What Follows: Safety in a Deployed AI Teammate",
+    "url": "http://arxiv.org/abs/2612.17122v1"
+  },
+  "2612.17166v1": {
+    "authors": [
+      "Y. Isabel Liu",
+      "Abraham George",
+      "Dong-Ki Kim",
+      "Rumi Loghmani",
+      "Shayegan Omidshafiei"
+    ],
+    "category": "cs.HC",
+    "summary": "Diffusion policies for shared autonomy enable robot operators to communicate their manipulation intent with motion guidance. However, in this established paradigm, information flows only in one direction: from the operator to the robotic system. The operator's steering signal can be ineffective or accidentally steer the robot out of distribution. In this paper, we aim to invert the flow of informa",
+    "title": "What Can My Robot Do? Revealing Policy Modes through Guided Diffusion for Shared Autonomy",
+    "url": "http://arxiv.org/abs/2612.17166v1"
+  },
+  "2612.17171v1": {
+    "authors": [
+      "Yang Meng",
+      "Jiachun Li",
+      "Qizheng Zhang",
+      "Zhenya Liu",
+      "Zhuokai Zhao"
+    ],
+    "category": "cs.CL",
+    "summary": "Automatic harness evolution improves LLM agents by editing the prompts, tools, memory, and control logic around a frozen model. Each round uses failed trajectories to guide edits and tests whether those edits help, but trajectory outcomes serve neither step well. An outcome does not say where the run went wrong, since it arrives only at the end of the episode; nor does a pass say the edit helped, ",
+    "title": "ASSAY: Testing Harness Edits Where the Agent Fails",
+    "url": "http://arxiv.org/abs/2612.17171v1"
+  },
+  "2612.17185v1": {
+    "authors": [
+      "Amro Eid"
+    ],
+    "category": "cs.CL",
+    "summary": "End-of-turn detectors decide when a caller has finished speaking. We train one architecture, a fine-tuned Whisper-tiny encoder fused with the Smart Turn v3.2 score, on seven sources (eot-bench's own calls in other languages, task-call, casual, meeting and synthetic corpora), which also differ in labels and channel. We test on eot-bench and on 4,303 customer turns from independent, role-played call",
+    "title": "Benchmark Gains in End-of-Turn Detection Only Partly Transfer: Seven Training Sources Tested on Independent Calls",
+    "url": "http://arxiv.org/abs/2612.17185v1"
+  },
+  "2612.17189v1": {
+    "authors": [
+      "Miyeon Kim",
+      "Yoonseo Chung",
+      "Richeng Xuan",
+      "Soo Kyung Kim",
+      "Hyunsoo Cho"
+    ],
+    "category": "cs.CL",
+    "summary": "Layer pruning provides direct wall-clock acceleration for Large Language Models (LLMs), but existing methods typically rely on a single evaluation metric---such as loss sensitivity, cosine similarity, or perplexity---to select pruning layers. Our preliminary analysis reveals that these metrics capture complementary structural properties, and their integration is most effective under a conservative",
+    "title": "Weighted Copula-Veto for Robust and Efficient Layer Pruning of Large Language Models",
+    "url": "http://arxiv.org/abs/2612.17189v1"
+  },
+  "2612.17191v1": {
+    "authors": [
+      "Nasser Alkhulaifi"
+    ],
+    "category": "cs.CL",
+    "summary": "We describe our solution to the IEEE CIS challenge on domain-specific question answering, where every team uses the same 32-billion-parameter language model on one GPU within one hour. Once retrieval placed the deciding passage in the context, the remaining errors were judgement errors: confusing look-alike papers, answering from the gist instead of the sentence that answers, and slipping in arith",
+    "title": "Finding and Reading the Right Evidence: Choquet Fusion and Question-Gated Evidence Spotlighting for Domain-Specific Question Answering",
+    "url": "http://arxiv.org/abs/2612.17191v1"
+  },
+  "2612.17253v1": {
+    "authors": [
+      "Md. Ajwad Hossain"
+    ],
+    "category": "cs.CL",
+    "summary": "This paper describes the Axiom team's system submission for Task 3 - mReDDIT at the HASOC 2026 shared task. We model the problem as two decoupled sequence classification tasks utilizing language-specific foundational encoders: XLM-RoBERTa for English and MuRIL for Tulu. To address the severe class imbalance inherent in the dataset, where instances of ``No Regret'' heavily outnumber ``Action'' and ",
+    "title": "Axiom@mReDDIT2026: A Cost-Sensitive Learning Approach to Multilingual Regret Detection and Domain Identification",
+    "url": "http://arxiv.org/abs/2612.17253v1"
+  },
+  "2612.17256v1": {
+    "authors": [
+      "Tatiana Bielakova"
+    ],
+    "category": "cs.CL",
+    "summary": "Evaluating an LLM often involves sampling multiple responses to the same task. Because generations from the same task tend to be clustered, they should not be treated as independent experimental units. More generations reduce uncertainty within tasks, while more tasks provide information across tasks. We study this breadth--depth trade-off in sequential paired model comparison using a bounded task",
+    "title": "Anytime-Valid LLM Evaluation with Cost-Aware Adaptive Generation Depth",
+    "url": "http://arxiv.org/abs/2612.17256v1"
+  },
+  "2612.17262v1": {
+    "authors": [
+      "Per E. Kummervold"
+    ],
+    "category": "cs.CL",
+    "summary": "The early-fifteenth-century Voynich manuscript (Yale University, Beinecke MS 408) contains roughly 38,000 words written in an undeciphered script across botanical, astronomical, anatomical and recipe folios. Although five scribal hands and two statistical dialects have been distinguished, computational analyses remain divided because word-frequency scaling and character entropies resemble natural ",
+    "title": "Combinatorial grammar without lexical conservation in the Voynich codex",
+    "url": "http://arxiv.org/abs/2612.17262v1"
+  },
+  "2612.17271v1": {
+    "authors": [
+      "Hanav Modasiya",
+      "R. Patrick Xian",
+      "Ahmed Alaa",
+      "Reza Abbasi-Asl"
+    ],
+    "category": "cs.CL",
+    "summary": "The growing presence of AI agents in real-world applications is contrasted by their very limited reliability in task execution, resulting in agent failures that are intrinsically context-dependent and laborious to fix on a case-by-case basis. Failures in multi-turn interactions often occur at long horizons that are hard to foresee at task initiation. To understand and mitigate these failures, we c",
+    "title": "Intervened partial replay for multi-turn agent trajectory repair",
+    "url": "http://arxiv.org/abs/2612.17271v1"
+  },
+  "2612.17287v1": {
+    "authors": [
+      "Masao Someki",
+      "Samuele Cornell",
+      "Kuang-Da Wang",
+      "Shinji Watanabe"
+    ],
+    "category": "cs.CL",
+    "summary": "Multilingual automatic speech recognition (ASR) models now cover a wide range of languages, but adapting them to a specific low-resource language still requires substantial research labor. This labor does not scale easily, because adaptation to each new language remains dependent on human trial-and-error. We tackle this bottleneck by introducing \\textit{A}gentic ASR \\textit{T}uning for Research \\t",
+    "title": "ATLAS: Agentic ASR Tuning for Research Labor Scaling",
+    "url": "http://arxiv.org/abs/2612.17287v1"
+  },
+  "2612.17319v1": {
+    "authors": [
+      "Tommaso Green",
+      "Ava Batchkala",
+      "Henry Conklin",
+      "Seraphina Goldfarb-Tarrant"
+    ],
+    "category": "cs.CL",
+    "summary": "On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy which is granted privileged context, such as the ground-truth answer to the task. It has been reported to match or outperform reinforcement learning with verifiable rewards, such as GRPO, while producing much shorter reasoning. However, on some tasks OPSD cuts reasoning so aggr",
+    "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
+    "url": "http://arxiv.org/abs/2612.17319v1"
+  },
+  "2612.17326v1": {
+    "authors": [
+      "Nataliya Kosmyna",
+      "Eugene Hauptmann",
+      "Diane Balallo",
+      "Pattie Maes"
+    ],
+    "category": "cs.HC",
+    "summary": "Humans are fragile species, we evolved to survive in societies, working together, relying closely on how we model other humans' performance and behaviors, ultimately making information our survival currency. Cognitively, there is a tax on all information we input, output, process, keep, remember, and even when we forget. We built tools to help ourselves with all types of cognitive tasks, from stud",
+    "title": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
+    "url": "http://arxiv.org/abs/2612.17326v1"
+  }
+}
