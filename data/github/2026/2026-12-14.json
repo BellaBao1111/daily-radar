@@ -142,5 +142,221 @@
       "stars": 64,
       "url": "https://github.com/zc-zhangchen/oh-my-antigravity"
     }
+  ],
+  "Rust": [
+    {
+      "created": "2026-12-08",
+      "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+      "name": "erkamyaman/sleepytoken",
+      "stars": 1320,
+      "url": "https://github.com/erkamyaman/sleepytoken"
+    },
+    {
+      "created": "2026-12-08",
+      "description": "Agent-first headless Blender: warm daemon, CLI + MCP, the bpy API in JavaScript (Psychoscript, no Python)",
+      "name": "anomalyco/baku",
+      "stars": 523,
+      "url": "https://github.com/anomalyco/baku"
+    },
+    {
+      "created": "2026-12-09",
+      "description": "A world geocoder in a single Rust binary. Nearly 10x smaller than Photon, 3,250 req/s on 8 GB RAM, 625 req/s on 2 GB RAM, drop-in Photon API.",
+      "name": "marselnenaj/tachyon",
+      "stars": 383,
+      "url": "https://github.com/marselnenaj/tachyon"
+    },
+    {
+      "created": "2026-12-11",
+      "description": "The reference implementation of Portable Markdown (PMD) in Rust",
+      "name": "portable-markdown/pmd-rs",
+      "stars": 291,
+      "url": "https://github.com/portable-markdown/pmd-rs"
+    },
+    {
+      "created": "2026-12-11",
+      "description": "VODKA, the Xbox Series compatibility layer, made to run on AMD Radeon cards. A fork of skuza-oss/vodka; early, tested on an RX 7900 XTX.",
+      "name": "VGLALALA/vodka-rdna",
+      "stars": 269,
+      "url": "https://github.com/VGLALALA/vodka-rdna"
+    },
+    {
+      "created": "2026-12-10",
+      "description": "Lumo Code | Your Private Coding Environment",
+      "name": "ProtonLumo/lumo-code",
+      "stars": 215,
+      "url": "https://github.com/ProtonLumo/lumo-code"
+    },
+    {
+      "created": "2026-12-13",
+      "description": "Self-hosted metasearch and grounding engine for AI agents, based on SearXNG.",
+      "name": "sahenjp/RustXNG",
+      "stars": 199,
+      "url": "https://github.com/sahenjp/RustXNG"
+    },
+    {
+      "created": "2026-12-10",
+      "description": "Zalux — Native GPU-accelerated Rust desktop client (GPUI) for Linux, Windows & macOS",
+      "name": "todo-laterx/zalux-r",
+      "stars": 196,
+      "url": "https://github.com/todo-laterx/zalux-r"
+    },
+    {
+      "created": "2026-12-09",
+      "description": "Phần mềm giải phóng ổ cứng cho dev, vibe coder và người bình thường",
+      "name": "sonbeat/kleaner",
+      "stars": 171,
+      "url": "https://github.com/sonbeat/kleaner"
+    },
+    {
+      "created": "2026-12-11",
+      "description": "Linux on your Mac, as one app. Stock Arch Linux ARM, full screen, on Apple silicon.",
+      "name": "seg6/underlay",
+      "stars": 170,
+      "url": "https://github.com/seg6/underlay"
+    }
+  ],
+  "Swift": [
+    {
+      "created": "2026-12-12",
+      "description": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
+      "name": "huami1314/Facet",
+      "stars": 811,
+      "url": "https://github.com/huami1314/Facet"
+    },
+    {
+      "created": "2026-12-08",
+      "description": "TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apache 2.0.",
+      "name": "ThinkOffApp/tensorfold-iphone",
+      "stars": 396,
+      "url": "https://github.com/ThinkOffApp/tensorfold-iphone"
+    },
+    {
+      "created": "2026-12-13",
+      "description": "A free Mac cleaner and storage monitor",
+      "name": "Lunarion31/Sweep",
+      "stars": 322,
+      "url": "https://github.com/Lunarion31/Sweep"
+    },
+    {
+      "created": "2026-12-08",
+      "description": "Cohere Transcribe 2.0 Nano on hand-written Metal kernels: about 400x real time on an M5 Pro, the same accuracy as Cohere's own code, word timestamps, and an optional 200 MB model.",
+      "name": "BradleyFarquharson/cohere-metal",
+      "stars": 194,
+      "url": "https://github.com/BradleyFarquharson/cohere-metal"
+    },
+    {
+      "created": "2026-12-10",
+      "description": "Free, open source macOS & Windows app that burns real 3D rainbow holograms onto blank Blu-ray and DVD discs with an ordinary USB burner.",
+      "name": "blosmo/holodisc",
+      "stars": 151,
+      "url": "https://github.com/blosmo/holodisc"
+    },
+    {
+      "created": "2026-12-08",
+      "description": "iPhone Mirroring for Android. Use your Android phone right from your Mac — no picking it up, no setup, no terminal.",
+      "name": "wangzan101/Porthole",
+      "stars": 110,
+      "url": "https://github.com/wangzan101/Porthole"
+    },
+    {
+      "created": "2026-12-10",
+      "description": "Exclude folders from Spotlight indexing on macOS",
+      "name": "mattt/mdexclude",
+      "stars": 108,
+      "url": "https://github.com/mattt/mdexclude"
+    },
+    {
+      "created": "2026-12-12",
+      "description": "iOS 17.0-27.3 sandbox escape!",
+      "name": "rooootdev/blobswap",
+      "stars": 100,
+      "url": "https://github.com/rooootdev/blobswap"
+    },
+    {
+      "created": "2026-12-10",
+      "description": "A native macOS menu bar companion for sing-box. Inspect connections and Tailscale paths, switch outbounds, and monitor traffic.",
+      "name": "LuciusChen/hopiris",
+      "stars": 81,
+      "url": "https://github.com/LuciusChen/hopiris"
+    },
+    {
+      "created": "2026-12-13",
+      "description": "Real-time, low-latency screen sharing over a direct Thunderbolt connection. Swipe between Macs in Mission Control with one display, keyboard, and mouse.",
+      "name": "jaytel0/direct-screen-sharing",
+      "stars": 74,
+      "url": "https://github.com/jaytel0/direct-screen-sharing"
+    }
+  ],
+  "TypeScript": [
+    {
+      "created": "2026-12-09",
+      "description": "Banana Live2D Studio · Open-source WebGL2 avatar studio with local face tracking, physics, character packs and creation tools.",
+      "name": "banana-live2d/banana-live2d-studio",
+      "stars": 3180,
+      "url": "https://github.com/banana-live2d/banana-live2d-studio"
+    },
+    {
+      "created": "2026-12-10",
+      "description": "Deterministic simulation and model-based testing. Verify your code.",
+      "name": "anomalyco/tear",
+      "stars": 1756,
+      "url": "https://github.com/anomalyco/tear"
+    },
+    {
+      "created": "2026-12-09",
+      "description": "",
+      "name": "haskaomni/koma-rig",
+      "stars": 381,
+      "url": "https://github.com/haskaomni/koma-rig"
+    },
+    {
+      "created": "2026-12-09",
+      "description": "Freehand sketch and visual similarity matching engine for SVG icons",
+      "name": "antfu/sketch-svg-match",
+      "stars": 376,
+      "url": "https://github.com/antfu/sketch-svg-match"
+    },
+    {
+      "created": "2026-12-08",
+      "description": "Lumo · 本地优先的 AI 工作台，支持 Agent 协作、插件扩展与私有部署",
+      "name": "bubugx/lumo",
+      "stars": 294,
+      "url": "https://github.com/bubugx/lumo"
+    },
+    {
+      "created": "2026-12-09",
+      "description": "FaceOnLive Face Recognition SDK for React Native: on-device face recognition, 1:N identification and passive liveness detection for Android and iOS. Offline, no cloud. eKYC and face login.",
+      "name": "FaceOnLive/Face-Recognition-SDK-ReactNative",
+      "stars": 238,
+      "url": "https://github.com/FaceOnLive/Face-Recognition-SDK-ReactNative"
+    },
+    {
+      "created": "2026-12-08",
+      "description": "Folio is a local-first research workspace for Windows that lets you read, write, and review papers and subscribe to updates by topic or journal.",
+      "name": "hozumiovo/folio",
+      "stars": 201,
+      "url": "https://github.com/hozumiovo/folio"
+    },
+    {
+      "created": "2026-12-10",
+      "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+      "name": "future-agi/omega",
+      "stars": 165,
+      "url": "https://github.com/future-agi/omega"
+    },
+    {
+      "created": "2026-12-08",
+      "description": "Lauren Tan’s engineering skills and single-purpose bots, ready for Orca.",
+      "name": "posaune0423/pstack-orca",
+      "stars": 119,
+      "url": "https://github.com/posaune0423/pstack-orca"
+    },
+    {
+      "created": "2026-12-12",
+      "description": "Walk through Kōenji Station, Tokyo, in 2026 and 2126. A first-person Three.js experience.",
+      "name": "norio/tokyo-platform",
+      "stars": 115,
+      "url": "https://github.com/norio/tokyo-platform"
+    }
   ]
 }
