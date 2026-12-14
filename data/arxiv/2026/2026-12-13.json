@@ -489,5 +489,345 @@
     "summary": "Humans are fragile species, we evolved to survive in societies, working together, relying closely on how we model other humans' performance and behaviors, ultimately making information our survival currency. Cognitively, there is a tax on all information we input, output, process, keep, remember, and even when we forget. We built tools to help ourselves with all types of cognitive tasks, from stud",
     "title": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
     "url": "http://arxiv.org/abs/2612.17326v1"
+  },
+  "2612.18672v1": {
+    "authors": [
+      "Mohan Wang",
+      "Yanran Li",
+      "Fengxiang He",
+      "Fengshuo Liu",
+      "Jing Wang"
+    ],
+    "category": "cs.CL",
+    "summary": "Looped language models enable test-time compute scaling through depth extrapolation, but whether safety alignment generalizes beyond the training depth remains unclear. We find a fundamental dissociation between refusal representations and refusal behavior: information distinguishing harmful from benign requests can remain linearly decodable even when coherent refusal breaks down, with generation ",
+    "title": "Refusal Beyond Training Depth: Representation-Behavior Dissociation in Looped Language Models",
+    "url": "http://arxiv.org/abs/2612.18672v1"
+  },
+  "2612.18692v1": {
+    "authors": [
+      "Denis Sidorenko",
+      "Vladimir Naumov",
+      "Maksim Kuznetsov",
+      "Stefan Pushkov",
+      "Diana Zagirova"
+    ],
+    "category": "cs.CL",
+    "summary": "Most benchmarks for trial outcome prediction label whole trials, which needs a curator to decide whether a program succeeded. This one labels something narrower that the registry already answers: one registered statistical analysis, positive when the p-value the sponsor posted to ClinicalTrials.gov falls below 0.05, or, where no posted p-value settles it, when the reported confidence interval excl",
+    "title": "Benchmarking Language Models on Registered Clinical Trial Analyses",
+    "url": "http://arxiv.org/abs/2612.18692v1"
+  },
+  "2612.18699v1": {
+    "authors": [
+      "Gennaro Gala",
+      "Johannes C. Thiele",
+      "Xin Wang"
+    ],
+    "category": "cs.CL",
+    "summary": "Scaling laws reliably predict pretraining loss of large language models (LLMs). But before deployment, they are often subject to post-training alignment and quantization, which is known to introduce substantial drifts in parameter space, leading to high variability in downstream task performances uncorrelated with the drifted pretraining loss. This makes the outcome of model quantization after pos",
+    "title": "Pretraining Loss Landscape Predicts Downstream Task Performance of Instruction-tuned and Quantized Large Language Models",
+    "url": "http://arxiv.org/abs/2612.18699v1"
+  },
+  "2612.18709v1": {
+    "authors": [
+      "Michael Theologitis",
+      "Brooke Fisher",
+      "Haemin Choi",
+      "Hoda Ayad",
+      "Dean Light"
+    ],
+    "category": "cs.CL",
+    "summary": "AI systems are increasingly able to navigate and reason over vast collections of text to produce grounded answers with supporting evidence. As a result, there is growing interest in using them to support knowledge work in high-stakes domains: physicians can use them to better advise patients, lawyers to build legal arguments for clients, and journalists to report on matters of public interest. Yet",
+    "title": "R3Trace: Inspectable Long-Context Reasoning with Evidence Attribution",
+    "url": "http://arxiv.org/abs/2612.18709v1"
+  },
+  "2612.18742v1": {
+    "authors": [
+      "Faith Sang",
+      "Mina Gabriel",
+      "Pei Wang"
+    ],
+    "category": "cs.CL",
+    "summary": "Neuro-symbolic reasoning systems use large language models (LLMs) to translate natural language into first-order logic (FOL) and automated theorem provers to reason over the generated formulas. The reliability of these systems depends on how accurately the generated formulas preserve the meaning of the original statements. However, it remains unclear whether commonly used evaluation metrics, such ",
+    "title": "Evaluating LLM Translation into First-Order Logic: Surface Similarity and Prover Accuracy",
+    "url": "http://arxiv.org/abs/2612.18742v1"
+  },
+  "2612.18769v1": {
+    "authors": [
+      "Lucian Gu",
+      "Hugo Liu",
+      "Phoenix Yang",
+      "Qianjun Pan",
+      "Harold Liu"
+    ],
+    "category": "cs.CL",
+    "summary": "Whether an artificial intelligence (AI) system can learn from its own research experience to become a stronger researcher, and ultimately accelerate its own improvement, is one of the defining open problems of the field. As frontier agents begin executing long-horizon machine learning and scientific workflows, turning self-improvement (SI) and recursive self-improvement (RSI) from speculation into",
+    "title": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
+    "url": "http://arxiv.org/abs/2612.18769v1"
+  },
+  "2612.18774v1": {
+    "authors": [
+      "Boris Ruf",
+      "Marcin Detyniecki"
+    ],
+    "category": "cs.CL",
+    "summary": "Multilingual LLMs impose structurally unequal computational burdens across languages: speakers of Arabic, Indic, CJK, and other non-Latin-script languages can need more tokens for the same task, receive shorter effective context windows, and experience lower output quality than English speakers using the same models and APIs. We formalize this disparity as a language energy tax - the excess comput",
+    "title": "The Language Energy Tax: Tokenization, Prompt Language, and Inference Cost in Multilingual LLMs",
+    "url": "http://arxiv.org/abs/2612.18774v1"
+  },
+  "2612.18837v1": {
+    "authors": [
+      "Yi-Kai Yang",
+      "Pei-Cing Huang",
+      "Ci-Siang Chen",
+      "Chan-Tung Ku",
+      "Yihuang Kang"
+    ],
+    "category": "cs.CL",
+    "summary": "Leakage-only success rates do not distinguish sharing a less detailed version of the requested information from withholding it. We study LLM redaction, in which a second model reviews an agent's outgoing messages. We compare eight defense configurations on 182 ConVerse cases in which the benchmark predefines such a version as the acceptable level of disclosure for the requested item, which we call",
+    "title": "Distinguishing Abstraction from Withholding in LLM Agent Privacy Evaluation",
+    "url": "http://arxiv.org/abs/2612.18837v1"
+  },
+  "2612.18838v1": {
+    "authors": [
+      "Sohel Aman Khan",
+      "Raghava Mutharaju",
+      "Supratim Shit"
+    ],
+    "category": "cs.CL",
+    "summary": "Knowledge graphs consist of many connected facts related to entities from the real world. It is hard to find the most appropriate facts about entities. Current approaches to the entity summarization task evaluate each possible fact independently, without taking into consideration semantic relationships between selected facts and generate fact-redundant summaries. We present CoreEnt, a novel entity",
+    "title": "CoreEnt: Semantic Coreset Construction for Entity Summarization in Knowledge Graphs",
+    "url": "http://arxiv.org/abs/2612.18838v1"
+  },
+  "2612.18852v1": {
+    "authors": [
+      "Sarwat Zabeen",
+      "Kayden Jordan"
+    ],
+    "category": "cs.CL",
+    "summary": "Language models are increasingly considered for internal healthcare work such as documentation, care coordination, utilization review and medication reconciliation, where a request that begins as routine can be gradually reframed, escalated or expanded beyond what the task requires. Existing multi-turn safety benchmarks are general-purpose, and healthcare benchmarks focus mainly on patient-facing ",
+    "title": "Beyond Single-Turn Safety: Evaluating Privacy and Documentation Boundaries in Multi-Turn Clinical AI Interactions",
+    "url": "http://arxiv.org/abs/2612.18852v1"
+  },
+  "2612.18878v1": {
+    "authors": [
+      "Zijing Wu",
+      "Bingchen Yao",
+      "Jing Li"
+    ],
+    "category": "cs.CL",
+    "summary": "Recent language models widen the residual connection into parallel streams read through learned gates. A small read gate is easily taken as a sign that a stream matters little. We find the opposite in a production Gated Residual model, Qwen3.8-Flash-Next, where the stream with the lowest read gate is the most costly to stop reading. Removing this stream's mean over tokens, which we call its consta",
+    "title": "Multi-Stream Residuals Carry Their Own Bias",
+    "url": "http://arxiv.org/abs/2612.18878v1"
+  },
+  "2612.18892v1": {
+    "authors": [
+      "Maulik Chevli",
+      "Johannes Brandt",
+      "Rickmer Braren",
+      "Daniel Rueckert",
+      "Philip Müller"
+    ],
+    "category": "cs.CL",
+    "summary": "A chest CT report documents the examination and guides patient care, so it must state accurately which abnormalities are present, where they lie, and how large they are. Yet 3D CT report generation benchmarks mostly score findings alone and rarely include reference points showing how strong a model really is. We address both gaps by scoring location and size alongside findings and comparing every ",
+    "title": "No More Half Measures: CT Report Generation Needs Location, Size, and Better Baselines",
+    "url": "http://arxiv.org/abs/2612.18892v1"
+  },
+  "2612.18908v1": {
+    "authors": [
+      "Yiran Wang",
+      "Jihoon Kim"
+    ],
+    "category": "cs.LG",
+    "summary": "Early prediction of sepsis from electronic health records is challenging because clinical time series are sparse, irregularly sampled, and heavily affected by missingness. We propose a continuous-time Transformer framework that explicitly models patient trajectories along clinical time. The model integrates missingness-aware token representations with neural ordinary differential equation (ODE)-ba",
+    "title": "cNODE: A Continuous-Time Neural ODE Transformer for Early Sepsis Prediction",
+    "url": "http://arxiv.org/abs/2612.18908v1"
+  },
+  "2612.18909v1": {
+    "authors": [
+      "Shengbo Wang",
+      "Ke Li"
+    ],
+    "category": "cs.LG",
+    "summary": "Parallel experimental design (PED) is becoming increasingly challenging as modern scientific applications combine expressive feature representations, massive candidate pools, and high-throughput experimentation. Batch Bayesian optimization (BO) methods improve decision quality through increasingly sophisticated acquisition strategies, but their computational and algorithmic complexity limits scala",
+    "title": "Traveling Light: A Bayesian Optimization Layer for Parallel Experimental Design",
+    "url": "http://arxiv.org/abs/2612.18909v1"
+  },
+  "2612.18915v1": {
+    "authors": [
+      "Enrico Santus",
+      "Ioana Baldini"
+    ],
+    "category": "cs.CL",
+    "summary": "This tutorial provides a structured introduction to agentic systems and a critical overview of recent research on agents in finance. We first introduce the foundations and architectural patterns of modern agentic systems and then examine financial agent architectures, automated research pipelines for quantitative finance, and emerging approaches to benchmarking and live evaluation. The tutorial bu",
+    "title": "Financial Agents in the Wild: Architectures, Evaluation, and Open Challenges",
+    "url": "http://arxiv.org/abs/2612.18915v1"
+  },
+  "2612.18944v1": {
+    "authors": [
+      "James Cheshire",
+      "Stephan Clémençon"
+    ],
+    "category": "cs.LG",
+    "summary": "We study active mitigation of selection bias in statistical learning. That is sequential maximization over a set $\\mathcal{A}$ of the expectation of a reward function $R(a,X)$ w.r.t. a r.v. $X$ drawn from a target distribution $P_T$ possibly different from the (supposedly dominating) source distribution $P_S$ under which rewards are observed. The importance function $dP_T/dP_S(x)$ with which the s",
+    "title": "Best Arm Identification with Biased Contexts",
+    "url": "http://arxiv.org/abs/2612.18944v1"
+  },
+  "2612.18951v1": {
+    "authors": [
+      "Seokju Lee",
+      "Jeongtae Lee",
+      "Jeonghyeok Lim",
+      "Dongil Park",
+      "Kyung-Soo Kim"
+    ],
+    "category": "cs.LG",
+    "summary": "Estimating a humanoid robot's orientation, velocity, and position from proprioceptive measurements remains challenging due to accumulated inertial errors and changing contact conditions. Existing learning-based estimators generally require recorded motion data for training, even without ground-truth state supervision. To eliminate this dependency, we propose PINE (Physics-Informed Neural Estimatio",
+    "title": "PINE: Learning Humanoid State Estimation from Collocation Points under Physical Constraints",
+    "url": "http://arxiv.org/abs/2612.18951v1"
+  },
+  "2612.18954v1": {
+    "authors": [
+      "Ilia Mahrooghi",
+      "Emmanuel Abbe",
+      "Antoine Bosselut"
+    ],
+    "category": "cs.LG",
+    "summary": "Reinforcement learning (RL) is a critical post-training stage of frontier reasoning models. However, the prompts used during RL training are rarely disclosed, making it difficult to determine whether benchmark questions used to evaluate post-trained models were included during RL training, which would bias downstream evaluations. Existing membership inference attacks, developed primarily for pretr",
+    "title": "The Scar of RL: Membership Inference Attack for Reasoning Models",
+    "url": "http://arxiv.org/abs/2612.18954v1"
+  },
+  "2612.18959v1": {
+    "authors": [
+      "Rui Wang"
+    ],
+    "category": "cs.LG",
+    "summary": "Diffusion models, inductive moment matching (IMM), and drifting models train generators that take many steps, a few steps, or one step. We formulate a Stein-Bregman transport family with three coordinates: the inductive horizon $γ$, the density-power exponent $α\\in[0,1]$ spanning maximum mean discrepancy ($α=0$) to smoothed Kullback-Leibler divergence ($α=1$), and the field evaluation law. Forward",
+    "title": "Stein-Bregman Transport: A Unified Theory of Diffusion, Inductive Moment Matching and Drifting",
+    "url": "http://arxiv.org/abs/2612.18959v1"
+  },
+  "2612.18963v1": {
+    "authors": [
+      "Sanjay Raghavendra",
+      "Zefang Liu",
+      "Kushal Chawla",
+      "Sangwoo Cho",
+      "Shi-Xiong Zhang"
+    ],
+    "category": "cs.CL",
+    "summary": "Users change their minds. If a user moves a bus trip from March 3 to March 5, an assistant must update the bus, drop or update the hotel check-in and the concert date that copied the old date, keep everything else, and stay correct if the user later brings the original date back. We introduce SGD-RA (Schema-Guided Dialogue, revision-augmented), 1,065 such revisions built from the Schema-Guided Dia",
+    "title": "Keep the Receipts: A Justification Ledger Helps Open LLMs Approach Frontier Performance on Dialogue Revision",
+    "url": "http://arxiv.org/abs/2612.18963v1"
+  },
+  "2612.18964v1": {
+    "authors": [
+      "Sean Hung",
+      "Adrian Candocia",
+      "Mark Davenport"
+    ],
+    "category": "cs.LG",
+    "summary": "In continual learning, a model is trained on a sequence of tasks with the goal of adapting to new tasks while retaining performance on previous ones. When performance on a previous task deteriorates after training on subsequent tasks, this is called catastrophic forgetting --- one of the central challenges in continual learning. Recent work has analyzed forgetting in the context of overparameteriz",
+    "title": "Forgetting in Continual Kernel Ridge Regression with a Fixed Coreset",
+    "url": "http://arxiv.org/abs/2612.18964v1"
+  },
+  "2612.18971v1": {
+    "authors": [
+      "Ayan Kumar Dutta",
+      "Ketan Rajawat"
+    ],
+    "category": "cs.LG",
+    "summary": "We consider smooth stochastic non-convex optimization problems in which the objective is the expected loss associated with the output of a black-box system. Such problems arise in machine learning, simulation-based design and parameter estimation, where gradients are unavailable and system evaluations are expensive. Local generative surrogates provide approximate gradients, but learning them in th",
+    "title": "Stochastic Subspace Descent Algorithms for Non-Convex Black-Box Optimization",
+    "url": "http://arxiv.org/abs/2612.18971v1"
+  },
+  "2612.18973v1": {
+    "authors": [
+      "Chang Meng",
+      "Xiangfei Hu",
+      "Yuyang Ye",
+      "Nirvana Meratnia"
+    ],
+    "category": "cs.LG",
+    "summary": "Approximate multipliers (AxMs) offer a promising way to reduce power consumption and latency in AI accelerators. When AxMs are used in transformer models such as large language models (LLMs) and vision transformers (ViTs), AxM errors accumulate across layers and degrade model accuracy. Existing methods recover accuracy in ViTs through AxM-aware retraining, but retraining LLMs is prohibitively expe",
+    "title": "TAME: Training-Free Approximate Multiplier Error Compensation for Transformer Accelerators",
+    "url": "http://arxiv.org/abs/2612.18973v1"
+  },
+  "2612.18975v1": {
+    "authors": [
+      "Vishal Das",
+      "Vivek Khetan"
+    ],
+    "category": "cs.LG",
+    "summary": "Video world models learn rich motion representations, yet linear decodability does not guarantee causal control. We study a frozen V-JEPA 2 encoder on a simplified synthetic testbed (16-frame single-disk videos) to isolate how representation geometry governs steering across direction, speed, and acceleration. Under leak-free salience pooling and held-out-value evaluation, all three variables are s",
+    "title": "Topology Governs Steerability: Geometry and Causal Control of Physical Variables in V-JEPA 2",
+    "url": "http://arxiv.org/abs/2612.18975v1"
+  },
+  "2612.18998v1": {
+    "authors": [
+      "Lidiia Shchichko",
+      "Satyaveer S. Chauhan",
+      "Erick Delage",
+      "Roussos Dimitrakopoulos"
+    ],
+    "category": "cs.LG",
+    "summary": "We propose a learning framework for families of two-stage stochastic programs (2SP) with binary first-stage decisions and continuous recourse. Rather than fitting the recourse value at sampled decisions, a graph neural network predicts either a score for each first-stage variable or a (possibly infeasible) solution. The framework then obtains a decision by optimizing a surrogate objective with the",
+    "title": "L2Ofor2SP: Learning-to-Optimize for Two-stage Stochastic Programs with Continuous Recourse",
+    "url": "http://arxiv.org/abs/2612.18998v1"
+  },
+  "2612.19015v1": {
+    "authors": [
+      "Jianyao Yin",
+      "Luca Arnaboldi",
+      "Pascal Berrang",
+      "Mark Ryan"
+    ],
+    "category": "cs.LG",
+    "summary": "Existing backdoor attack evaluation paradigms primarily analyze the relationship among attack success rate, poisoning rate, and perturbation intensity, while largely overlooking the sample-specificity of triggers. Neglecting this factor can render comparisons between attacks incomplete and potentially misleading, since differences in input-dependent behavior which influence the learnability of bac",
+    "title": "SSTC: Towards a Fundamental Understanding of Sample-Specific and Sample-Agnostic Triggers in Backdoor Attacks",
+    "url": "http://arxiv.org/abs/2612.19015v1"
+  },
+  "2612.19018v1": {
+    "authors": [
+      "João Viterbo Vieira",
+      "José P. Carvalho",
+      "A. Pedro Aguiar"
+    ],
+    "category": "cs.LG",
+    "summary": "Large language models (LLMs) have demonstrated remarkable capabilities, but continue to exhibit structural limitations. They do not inherently learn continuously or maintain persistent memory, and their reasoning can be limited and difficult to audit. The performance of LLM-based systems depends both on model weights and on their harness, the set of mechanisms that determines what information is s",
+    "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+    "url": "http://arxiv.org/abs/2612.19018v1"
+  },
+  "2612.19027v1": {
+    "authors": [
+      "Jenny Kunz"
+    ],
+    "category": "cs.CL",
+    "summary": "Subword tokenizers often split closely related word forms into entirely different tokens. This has motivated the development of alternative input representations such as characters or visually rendered text. We study how the input representations affect the alignment of words with high surface similarity across languages, both within a script and across the Latin and Cyrillic scripts. To this end,",
+    "title": "True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models",
+    "url": "http://arxiv.org/abs/2612.19027v1"
+  },
+  "2612.19029v1": {
+    "authors": [
+      "Daniel Sanchez",
+      "Tolga Birdal",
+      "Stefanos Zafeiriou",
+      "Simone Foti",
+      "Massimiliano Esposito"
+    ],
+    "category": "cs.LG",
+    "summary": "Neural Operators have emerged as powerful architectures for learning mappings between infinite-dimensional function spaces. While predominantly deployed as PDE surrogates, their broader promise in data-driven AI for Science requires models capable of rigorously resolving complex non-linear interactions. To address this, we introduce ParaNO, a Fourier-based neural operator grounded in paradifferent",
+    "title": "Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs",
+    "url": "http://arxiv.org/abs/2612.19029v1"
+  },
+  "2612.19030v1": {
+    "authors": [
+      "Syamantak Kumar",
+      "Brian Jiang",
+      "Noah Golowich",
+      "Purnamrita Sarkar"
+    ],
+    "category": "cs.LG",
+    "summary": "We study robust and computationally undetectable image watermarking for diffusion models. Edits such as crop-resize can preserve visible image content while substantially perturbing the recovered latent, making watermark detection difficult. We introduce EigenMark, a watermarking scheme that draws on cryptography, signal processing, diffusion theory, and high-dimensional statistics. Our main contr",
+    "title": "EigenMark : Robust and Undetectable Image Watermarking",
+    "url": "http://arxiv.org/abs/2612.19030v1"
   }
 }
