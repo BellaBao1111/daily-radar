@@ -1,0 +1,349 @@
+{
+  "2612.18092v1": {
+    "authors": [
+      "Xi Wang",
+      "Yizhuo Liang",
+      "Taeyoon Kim",
+      "Vinicius Petrucci",
+      "Felippe Vieira Zacarias"
+    ],
+    "category": "cs.DC",
+    "summary": "Reinforcement learning (RL) post-training of large language models runs a trainer and rollout workers on dedicated GPUs, so the rollout workers must obtain the updated weights after every update. We observe that the weight transfer in existing RL systems is highly inefficient: it moves bytes that the reader does not need, moves weights that do not change, and moves offloaded bytes unnecessarily. W",
+    "title": "Unison: Unifying Weight Synchronization and Weight Offloading for LLM RL Post-Training via CXL Memory Pool",
+    "url": "http://arxiv.org/abs/2612.18092v1"
+  },
+  "2612.18125v1": {
+    "authors": [
+      "You Liu"
+    ],
+    "category": "cs.DC",
+    "summary": "We compare the choice and predicted benefit of enabling multi-token prediction (MTP) on a Qwen3.8-27B chat replay using acceptance curves measured on code and chat. Goodput counts requests meeting both latency limits per second of cohort intake. At 1.5 seconds to the first token and a mean of 30 ms per subsequent token, both curves and an always-ON rule matched the native winner in all nine paired",
+    "title": "Auditing Acceptance-Curve Transfer for MTP Serving Under a Joint Latency Objective",
+    "url": "http://arxiv.org/abs/2612.18125v1"
+  },
+  "2612.18212v1": {
+    "authors": [
+      "Murthy Durbhakula"
+    ],
+    "category": "cs.DC",
+    "summary": "Multi-socket multi-core servers are used for solving some of the important problems in computing. Depending on the application, inter-socket cache-to-cache transfers can severely impact the performance of such workloads. This paper presents a new OS scheduling optimization, using a near linear algorithm, for reducing remote cache-to-cache transfers. By keeping track of number of intra-socket and i",
+    "title": "Near Linear OS Scheduling Algorithm for Sharing Intensive Workloads on Multi-socket Multi-core servers",
+    "url": "http://arxiv.org/abs/2612.18212v1"
+  },
+  "2612.18224v1": {
+    "authors": [
+      "Gaoyuan Zhang",
+      "Xinyao Tang",
+      "Weiguang Wang"
+    ],
+    "category": "cs.DC",
+    "summary": "Constellation rotation (CR) is a common approach for achieving physical-layer security (PLS), yet existing schemes often rely on empirical rotation rules, pre-shared sequences, or the instantaneous channel state information (CSI) of the passive eavesdropper. From an information-theoretic perspective, this paper develops a CR scheme for multiple-input multiple-output (MIMO) networks, in which the p",
+    "title": "An Information-Theoretic Approach to Constellation Rotation for Secure Communication in MIMO Networks",
+    "url": "http://arxiv.org/abs/2612.18224v1"
+  },
+  "2612.18369v1": {
+    "authors": [
+      "Wenyi Li",
+      "Shaohui Peng",
+      "Jiangwei Liu",
+      "Rulan Ai",
+      "Yuanbo Wen"
+    ],
+    "category": "cs.DC",
+    "summary": "High-performance GPU kernels are critical to modern AI systems, yet their development traditionally requires substantial hardware expertise. Recent large language model (LLM) agents can generate, validate, and optimize kernels using runtime and profiling feedback, but performance optimization remains token-intensive and often falls far short of expert practice. We find that the central bottleneck ",
+    "title": "QiMeng-KernelAgent: Closing the Feedback-Action Loop for High-Performance Kernel Generation",
+    "url": "http://arxiv.org/abs/2612.18369v1"
+  },
+  "2612.18536v1": {
+    "authors": [
+      "Prateek Chawla",
+      "Stepan Nassyr",
+      "Daniel Seibel",
+      "Jayesh Badwaik",
+      "Kaveh Haghighi Mood"
+    ],
+    "category": "cs.DC",
+    "summary": "We introduce $κ$Prof, a lightweight benchmarking library for precise microkernel performance evaluation across architectures, particularly RISC-V. It provides instrumentation of code regions, and abstracts hardware performance counters via a minimal API, eliminating the dependence of kernel developers on vendor-specific nomenclature and IDs. Designed for minimal overhead, $κ$Prof embeds easily, ev",
+    "title": "κProf: A Lightweight, Fast Microkernel Benchmarking Library with Systematic Overhead Assessment",
+    "url": "http://arxiv.org/abs/2612.18536v1"
+  },
+  "2612.18616v1": {
+    "authors": [
+      "Berenger Bramas",
+      "Clement Flint"
+    ],
+    "category": "cs.DC",
+    "summary": "Long-context LLM decoding is memory-bandwidth bound: each token streams the full KV cache from GPU memory at arithmetic intensity bounded by the GQA ratio G in {4, 7}, far below compute ridge points. Sparse KV methods discard unselected tokens, degrading perplexity and fidelity on diffuse or long-range contexts below 15-20% budgets. Inspired by Barnes-Hut treecodes and N-body multipole expansions,",
+    "title": "Treecode Attention: Multipole Far-Field Approximations for Sub-Linear Long-Context LLM Decoding on GPUs",
+    "url": "http://arxiv.org/abs/2612.18616v1"
+  },
+  "2612.18701v1": {
+    "authors": [
+      "Qingyang Lucas Fang"
+    ],
+    "category": "cs.DC",
+    "summary": "Modern GPU deep-learning compilers such as TorchInductor and Triton emit PTX intermediate code and delegate final register allocation, instruction scheduling, and machine-code generation to NVIDIA's closed-source \\texttt{ptxas} assembler. \\textbf{OpenAssembler} is an open-source native compiler (currently support SM80 (NVIDIA A100)) and runtime that eliminates \\texttt{ptxas}, Triton, TorchInductor",
+    "title": "OpenAssembler: Customized Machine Learning Compilation and Whole-Model Execution",
+    "url": "http://arxiv.org/abs/2612.18701v1"
+  },
+  "2612.18765v1": {
+    "authors": [
+      "Yongfeng Qiu",
+      "Thomas Peterka",
+      "Han-Wei Shen",
+      "Hanqi Guo"
+    ],
+    "category": "cs.DC",
+    "summary": "This paper presents Co-DATA, a GPU particle-tracing algorithm that dynamically groups and reschedules particle tasks according to the vector-field regions required during integration, allowing multiple particles to reuse field data stored in fast on-chip memory. Particle tracing repeatedly interpolates a vector field to advance particles from prescribed seed positions. The naive GPU parallelize-ov",
+    "title": "Co-DATA: Co-scheduling Data and Tasks for Locality-Aware Particle Tracing on GPUs",
+    "url": "http://arxiv.org/abs/2612.18765v1"
+  },
+  "2612.18788v1": {
+    "authors": [
+      "Huanyu Zhang"
+    ],
+    "category": "cs.DC",
+    "summary": "Apple's Pro and Max chips give their CPUs far more memory bandwidth than most consumer x86 processors: on an Apple M5 Pro, the 18 CPU cores sustain 255 GB/s from DRAM, a level usually associated with server sockets. Bandwidth-bound scientific kernels run well as a result, but dense FP64 linear algebra is limited by arithmetic: even with the matrix units of Arm's Scalable Matrix Extension (SME), th",
+    "title": "Boosting FP64 Linear Algebra on Apple Silicon with GPU Neural Accelerators via the Ozaki-II Scheme",
+    "url": "http://arxiv.org/abs/2612.18788v1"
+  },
+  "2612.18795v1": {
+    "authors": [
+      "Aananth Venkatesh",
+      "Saurabh Agarwal",
+      "Yoga Sri Varshan Varadharajan",
+      "Aditya Akella"
+    ],
+    "category": "cs.DC",
+    "summary": "AI agents are increasingly used to generate and optimize the GPU kernels on which ML systems depend. The correctness of these kernels is established only through numerical tests on sampled inputs, which incorrect kernels frequently pass, while existing equivalence checkers verify each finished kernel separately and only for fixed problem sizes. We present KCert, a verified MLIR-to-MLIR GPU compile",
+    "title": "KCert: A Verified Optimizing Compiler for GPU Kernels",
+    "url": "http://arxiv.org/abs/2612.18795v1"
+  },
+  "2612.18891v1": {
+    "authors": [
+      "Karanpreet Raja",
+      "SaiKiran Tedla",
+      "Michael S. Brown"
+    ],
+    "category": "cs.CV",
+    "summary": "Image signal processors (ISPs) convert raw sensor data into images for display. AI-driven workflows require a software ISP that complies with the Digital Negative (DNG) specification and is modular, open-source, differentiable, and high-throughput. However, existing software ISPs provide only a subset of these properties. We present MOD-ISP, a 17-stage DNG-compliant ISP in PyTorch that is modular,",
+    "title": "MOD-ISP: A Modular, Open, and Differentiable Image Signal Processor",
+    "url": "http://arxiv.org/abs/2612.18891v1"
+  },
+  "2612.18892v1": {
+    "authors": [
+      "Maulik Chevli",
+      "Johannes Brandt",
+      "Rickmer Braren",
+      "Daniel Rueckert",
+      "Philip Müller"
+    ],
+    "category": "cs.CV",
+    "summary": "A chest CT report documents the examination and guides patient care, so it must state accurately which abnormalities are present, where they lie, and how large they are. Yet 3D CT report generation benchmarks mostly score findings alone and rarely include reference points showing how strong a model really is. We address both gaps by scoring location and size alongside findings and comparing every ",
+    "title": "No More Half Measures: CT Report Generation Needs Location, Size, and Better Baselines",
+    "url": "http://arxiv.org/abs/2612.18892v1"
+  },
+  "2612.18893v1": {
+    "authors": [
+      "Xiangchun Chen",
+      "Jiannong Cao",
+      "Yuvraj Sahni",
+      "Shan Jiang",
+      "Zhixuan Liang"
+    ],
+    "category": "cs.DC",
+    "summary": "Collaborative edge computing (CEC) is an emerging computing paradigm in which edge nodes collaborate to perform tasks from end devices. Task offloading decides when and at which edge node tasks are executed. Most existing studies assume task profiles and network conditions are known in advance, which can hardly adapt to dynamic real-world computation environments. Some learning-based methods use o",
+    "title": "Dynamic Task Offloading in Edge Computing Based on Dependency-Aware Reinforcement Learning",
+    "url": "http://arxiv.org/abs/2612.18893v1"
+  },
+  "2612.18902v1": {
+    "authors": [
+      "Xiangchun Chen",
+      "Jiannong Cao",
+      "Yuvraj Sahni",
+      "Mingjin Zhang",
+      "Zhixuan Liang"
+    ],
+    "category": "cs.DC",
+    "summary": "Collaborative edge computing (CEC) has emerged as a promising paradigm, enabling edge nodes to collaborate and execute tasks from end devices. Task offloading is a fundamental problem in CEC that decides when and where tasks are executed upon the arrival of tasks. However, the mobility of users often results in unstable connections, leading to network failures and resource underutilization. Existi",
+    "title": "Mobility-Aware Dependent Task Offloading in Edge Computing: A Digital Twin-Assisted Reinforcement Learning Approach",
+    "url": "http://arxiv.org/abs/2612.18902v1"
+  },
+  "2612.18911v1": {
+    "authors": [
+      "Elian Alfonso Lopez Preciado"
+    ],
+    "category": "cs.CV",
+    "summary": "This report describes our solution to the Solar Filament Segmentation Challenge 2026, a Kaggle competition on automatic segmentation of solar filaments in GONG H-alpha observations. Our system predicts every test image with twenty whole-disk ConvNeXt-T U-Nets (four model families x five cross-validation folds, eight-way test-time augmentation), turns every probability map into filament candidates,",
+    "title": "Filament-Level Fusion of Whole-Disk U-Nets with a Learned Candidate-Quality Head",
+    "url": "http://arxiv.org/abs/2612.18911v1"
+  },
+  "2612.18922v1": {
+    "authors": [
+      "Shiyun Lang",
+      "Haisu Guan",
+      "Yuliang Liu"
+    ],
+    "category": "cs.CV",
+    "summary": "Recent advances in image generation and editing have led to increasingly diverse and realistic image forgeries, making reliable detection more challenging. However, existing forensic methods are typically designed for specific forgery forms and rely on type-specific artifacts, such as boundary and noise inconsistencies in locally manipulated images or structural and frequency irregularities in AI-",
+    "title": "TRACER: Dual Evidence Modeling for Generalizable Image Forgery Detection",
+    "url": "http://arxiv.org/abs/2612.18922v1"
+  },
+  "2612.18928v1": {
+    "authors": [
+      "Suhib Bani Melhem",
+      "Muhammed Golec",
+      "Abdulmalik Alwarafy",
+      "Yaser Khamayseh"
+    ],
+    "category": "cs.DC",
+    "summary": "Agentic intelligence has emerged as a promising paradigm for distributed environments, offering autonomous and adaptive decision-making capabilities. However, there is still a research gap in the literature regarding how agentic intelligence can be systematically operationalized, orchestrated, and evaluated with edge computing, which provides low-latency and context-aware intelligent services in d",
+    "title": "Agentic Intelligence at the Edge: Lifecycles, Orchestration, and System-Level Challenges",
+    "url": "http://arxiv.org/abs/2612.18928v1"
+  },
+  "2612.18931v1": {
+    "authors": [
+      "Kahbod Aeini",
+      "Brianna Wang",
+      "Wojciech Golab",
+      "Neeraj Mittal"
+    ],
+    "category": "cs.DC",
+    "summary": "Modern multiprocessors incorporate high-density persistent memories and disaggregated architectures to reduce capital costs, which imposes new challenges on the design and implementation of data structures. In addition to synchronizing concurrent access by multiple threads, the data structures must also recover from inconsistencies that arise from the loss of state in volatile layers of the memory",
+    "title": "A Faster Universal Construction of Detectable Read-Modify-Write Objects for Persistent Memory",
+    "url": "http://arxiv.org/abs/2612.18931v1"
+  },
+  "2612.18933v1": {
+    "authors": [
+      "Krishna Srikar Durbha",
+      "Shashank Gupta",
+      "Alan C. Bovik"
+    ],
+    "category": "cs.CV",
+    "summary": "Principled few-step generation frameworks such as MeanFlow learn the average velocity over a time interval, and Bidirectional Flow Matching (BiFM) extends them to inversion by tying the forward and backward average velocities over the same interval. However, we observe that BiFM, like MeanFlow, is trained only at states constructed from ground-truth data (i.e., teacher forcing), whereas inversion ",
+    "title": "There and Back Again: Higher-Order Bidirectional Consistency for Few-Step Flow Matching",
+    "url": "http://arxiv.org/abs/2612.18933v1"
+  },
+  "2612.18943v1": {
+    "authors": [
+      "Shengming Yin",
+      "Zhening Liu",
+      "Ningyuan Tang",
+      "Zekai Zhang",
+      "Yanran Zhang"
+    ],
+    "category": "cs.CV",
+    "summary": "Existing open image generation models excel in specific verticals such as text rendering, portraits, and aesthetics. Although proprietary models demonstrate preliminary general-purpose generation capability, their pipelines are opaque, often agentic, and computationally heavy. This leaves the open-source community in need of a general, fast, and strong foundation model. To this end, we present Qwe",
+    "title": "Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model",
+    "url": "http://arxiv.org/abs/2612.18943v1"
+  },
+  "2612.18975v1": {
+    "authors": [
+      "Vishal Das",
+      "Vivek Khetan"
+    ],
+    "category": "cs.CV",
+    "summary": "Video world models learn rich motion representations, yet linear decodability does not guarantee causal control. We study a frozen V-JEPA 2 encoder on a simplified synthetic testbed (16-frame single-disk videos) to isolate how representation geometry governs steering across direction, speed, and acceleration. Under leak-free salience pooling and held-out-value evaluation, all three variables are s",
+    "title": "Topology Governs Steerability: Geometry and Causal Control of Physical Variables in V-JEPA 2",
+    "url": "http://arxiv.org/abs/2612.18975v1"
+  },
+  "2612.18985v1": {
+    "authors": [
+      "Weiyang Jin",
+      "Haoyu Wu",
+      "Songchun Zhang",
+      "Jun-hao Zhuang",
+      "Yaowei Li"
+    ],
+    "category": "cs.CV",
+    "summary": "A realistic robot video does not tell a learner which actions were commanded or whether task success was verified. We build Echo-RoboWorld, a robotic data platform that adapts an action-conditioned video world model to head-camera views and projects synchronized end-effector targets into each view to guide both arms. Each audited H-pack pairs the complete generated clip with its original commanded",
+    "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
+    "url": "http://arxiv.org/abs/2612.18985v1"
+  },
+  "2612.18988v1": {
+    "authors": [
+      "Mahyar Ghazanfari",
+      "Milad Heidari Sorkhehdizaj",
+      "Peng Wei"
+    ],
+    "category": "cs.CV",
+    "summary": "Vision-language models (VLMs) keep attending to image tokens while they generate, and many methods prune, amplify, or otherwise manipulate that generation-time attention. We ask what it adds once the prompt has been read. In option-based visual question answering, little. Cutting a model's access to the image during generation changes 34% of its answers, yet the changes that alter correctness are ",
+    "title": "Looking Without Seeing: Visual Grounding Is Frozen at the Prompt in Vision-Language Models",
+    "url": "http://arxiv.org/abs/2612.18988v1"
+  },
+  "2612.18990v1": {
+    "authors": [
+      "Matteo Morellini",
+      "Francesco Gentile",
+      "Davide Talon",
+      "Elisa Ricci",
+      "Lorenzo Vaquero"
+    ],
+    "category": "cs.CV",
+    "summary": "Vision-language models can base their predictions on the wrong evidence, relying on spurious context rather than class-defining visual features. Post-hoc debiasing can suppress such shortcuts without retraining the model, but often leaves unclear what is removed, where it resides, and whether useful class evidence is lost. We introduce WeFix, which discovers unknown shortcuts in CLIP and uses mech",
+    "title": "What, Where, Why: Explainable Weight-Space Debiasing of Vision-Language Models",
+    "url": "http://arxiv.org/abs/2612.18990v1"
+  },
+  "2612.19001v1": {
+    "authors": [
+      "Rodrigo Da-Silva-Gomez",
+      "Javier Melero-Deza",
+      "Rafael Perez-Segui",
+      "Miguel Fernandez-Cortizas",
+      "Martín Molina"
+    ],
+    "category": "cs.CV",
+    "summary": "Autonomous drone racing requires traversing a known sequence of gates at high speed while localizing onboard without GPS, where small errors rapidly lead to failure. Visual-inertial odometry (VIO), the standard solution, accumulates drift and degrades under motion blur in aggressive flight. Gates at known positions can remove this drift, as each detection provides an absolute, drift-free geometric",
+    "title": "Monocular-Inertial Multi-Gate State Estimation for Real-Time Autonomous Drone Racing",
+    "url": "http://arxiv.org/abs/2612.19001v1"
+  },
+  "2612.19012v1": {
+    "authors": [
+      "Ünsal Öztürk",
+      "Hatef Otroshi Shahreza",
+      "Sébastien Marcel"
+    ],
+    "category": "cs.CV",
+    "summary": "Face recognition (FR) models are trained on millions of images, which creates potential privacy risks for the people in the training data. Differential privacy (DP) limits how much any single entry of the training data can change the trained model, up to a privacy budget $(\\varepsilon, δ)$. We propose FaceDiP, which pretrains an FR backbone on synthetic identities and then fine-tunes this backbone",
+    "title": "FaceDiP: Identity-Level Differential Privacy for Massive Scale Open-Set Face Recognition",
+    "url": "http://arxiv.org/abs/2612.19012v1"
+  },
+  "2612.19034v1": {
+    "authors": [
+      "Sara Pieri",
+      "Paul Pacaud",
+      "Josef Sivic",
+      "Shizhe Chen",
+      "Cordelia Schmid"
+    ],
+    "category": "cs.CV",
+    "summary": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference overhead. Combining these approaches requires an effective interface for coordinating execution, feedback, and recovery. We i",
+    "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+    "url": "http://arxiv.org/abs/2612.19034v1"
+  },
+  "2612.19037v1": {
+    "authors": [
+      "Qinpei Luo",
+      "Ruichun Ma",
+      "Xinyu Zhang",
+      "Lili Qiu"
+    ],
+    "category": "cs.CV",
+    "summary": "Vision-language models (VLMs) have made promising progress in visual understanding, but it remains under-explored how well they can understand complex visual artifacts and construct practical engineering designs. We introduce SCHetch, a benchmark for verifiable printed circuit board (PCB) schematic reconstruction from images, which comprises 2171 samples from real hardware designs. Reconstructing ",
+    "title": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images",
+    "url": "http://arxiv.org/abs/2612.19037v1"
+  },
+  "2612.19038v1": {
+    "authors": [
+      "Dingkang Liang",
+      "Sifan Tu",
+      "Yilin Zhao",
+      "Luofei Tan",
+      "Xin Zhou"
+    ],
+    "category": "cs.CV",
+    "summary": "Multimodal large language models (MLLMs) have established a general-purpose interface for visual-language understanding, enabling strong performance across various vision tasks. However, most existing MLLMs remain fundamentally 2D-centric. These paradigms are insufficient for spatial intelligence systems that must interact with the physical world, where instructions should relate to objects in 3D.",
+    "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
+    "url": "http://arxiv.org/abs/2612.19038v1"
+  }
+}
