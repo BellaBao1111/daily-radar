@@ -76,14 +76,14 @@
       "created": "2026-12-10",
       "description": "",
       "name": "openface-ai/openface",
-      "stars": 434,
+      "stars": 446,
       "url": "https://github.com/openface-ai/openface"
     },
     {
       "created": "2026-12-09",
       "description": "MotionScript (mos) — Zero-dependency CLI for rendering programmatic videos from JS/TS/JSX/TSX using moejs and MyGo's GPU render plugin",
       "name": "egoist/motionscript",
-      "stars": 262,
+      "stars": 266,
       "url": "https://github.com/egoist/motionscript"
     },
     {
@@ -94,24 +94,24 @@
       "url": "https://github.com/Falknat/VoxAuth"
     },
     {
-      "created": "2026-12-08",
-      "description": "Give your agent your browser and your whole Mac: Chrome and native apps over MCP. The successor to browser-harness, in Go.",
-      "name": "browser-use/ui-harness",
-      "stars": 103,
-      "url": "https://github.com/browser-use/ui-harness"
-    },
-    {
       "created": "2026-12-10",
       "description": "React Todo List App is a lightweight task management web application built with React that lets users add, edit, filter, and track daily tasks with local storage persistence. Developers and learners u",
       "name": "LowerPyromancerLobby/react-todo-list-app",
-      "stars": 96,
+      "stars": 107,
       "url": "https://github.com/LowerPyromancerLobby/react-todo-list-app"
+    },
+    {
+      "created": "2026-12-08",
+      "description": "Give your agent your browser and your whole Mac: Chrome and native apps over MCP. The successor to browser-harness, in Go.",
+      "name": "browser-use/ui-harness",
+      "stars": 104,
+      "url": "https://github.com/browser-use/ui-harness"
     },
     {
       "created": "2026-12-11",
       "description": "Social news code used in macchinazero.com",
       "name": "antirez/macchinazero",
-      "stars": 92,
+      "stars": 104,
       "url": "https://github.com/antirez/macchinazero"
     },
     {
@@ -129,18 +129,18 @@
       "url": "https://github.com/Savagepakind/tcs-nqt-coding-practice-platform"
     },
     {
+      "created": "2026-12-11",
+      "description": "",
+      "name": "zc-zhangchen/oh-my-antigravity",
+      "stars": 66,
+      "url": "https://github.com/zc-zhangchen/oh-my-antigravity"
+    },
+    {
       "created": "2026-12-12",
       "description": "A Cosmos SDK layer 1 where AI agents can spend from an owner's account only within on-chain limits: a per-payment cap, a daily cap that resets at 00:00 UTC, a recipient allowlist and an expiry, enforc",
       "name": "proofofian/spendgate",
       "stars": 64,
       "url": "https://github.com/proofofian/spendgate"
-    },
-    {
-      "created": "2026-12-11",
-      "description": "",
-      "name": "zc-zhangchen/oh-my-antigravity",
-      "stars": 64,
-      "url": "https://github.com/zc-zhangchen/oh-my-antigravity"
     }
   ],
   "Rust": [
