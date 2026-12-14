@@ -1,0 +1,146 @@
+{
+  "C++": [
+    {
+      "created": "2026-12-09",
+      "description": "Open an app. You're in iOS.",
+      "name": "tiann/iDroid",
+      "stars": 12154,
+      "url": "https://github.com/tiann/iDroid"
+    },
+    {
+      "created": "2026-12-11",
+      "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+      "name": "petergpt/cpp-3d-styles",
+      "stars": 1429,
+      "url": "https://github.com/petergpt/cpp-3d-styles"
+    },
+    {
+      "created": "2026-12-08",
+      "description": "LarpCity Neo: experimental C++ edition of LarpCity. NOT the regular release (that is larpcity/larp).",
+      "name": "larpcity/larpcity-neo",
+      "stars": 475,
+      "url": "https://github.com/larpcity/larpcity-neo"
+    },
+    {
+      "created": "2026-12-11",
+      "description": "ReShade add-on that runs NVIDIA Reflex 2 Frame Warp (the runtime THE FINALS ships) in Cyberpunk 2077. No NVIDIA files included.",
+      "name": "chasmlol/reflex2-framewarp-reshade",
+      "stars": 256,
+      "url": "https://github.com/chasmlol/reflex2-framewarp-reshade"
+    },
+    {
+      "created": "2026-12-09",
+      "description": "Real-time local AI avatars, powered by Vidu S3/ SenseNova-Realita (H3)/Pi H3. Runs on your device. Supports Linux, Windows, and macOS.",
+      "name": "locraftapp/locavatar",
+      "stars": 243,
+      "url": "https://github.com/locraftapp/locavatar"
+    },
+    {
+      "created": "2026-12-08",
+      "description": "Native PC port of God of War and God of War II from the PS3 God of War Collection, decompiled to C++. Bring your own copy. https://discord.gg/2uVGhvhZNQ",
+      "name": "Supermedo/gowc-pc",
+      "stars": 211,
+      "url": "https://github.com/Supermedo/gowc-pc"
+    },
+    {
+      "created": "2026-12-12",
+      "description": "CPU だけで動く Irodori-TTS 向けの高速ランタイム。Muse でも使えます / A fast CPU-only runtime for Irodori-TTS v5 that works on Muse",
+      "name": "nyosegawa/irodori-cpu",
+      "stars": 164,
+      "url": "https://github.com/nyosegawa/irodori-cpu"
+    },
+    {
+      "created": "2026-12-11",
+      "description": "A Link Between Screens: A Link Between Worlds as a native single-screen PC port. Bring your own copy of the game.",
+      "name": "gminustwo/albs",
+      "stars": 129,
+      "url": "https://github.com/gminustwo/albs"
+    },
+    {
+      "created": "2026-12-12",
+      "description": "Blender source fork for direct CLI modeling, persistent JSON commands and automatic Cycles hardware selection",
+      "name": "SamG-Coder/BlenderCLI",
+      "stars": 113,
+      "url": "https://github.com/SamG-Coder/BlenderCLI"
+    },
+    {
+      "created": "2026-12-08",
+      "description": "In-game character editor for GTA VI: body sliders with the game's own names, size, bounce, clothes fit and whole looks. Press F5. A VISE plugin.",
+      "name": "Modmee/modmee-character-editor",
+      "stars": 97,
+      "url": "https://github.com/Modmee/modmee-character-editor"
+    }
+  ],
+  "Go": [
+    {
+      "created": "2026-12-10",
+      "description": "",
+      "name": "openface-ai/openface",
+      "stars": 434,
+      "url": "https://github.com/openface-ai/openface"
+    },
+    {
+      "created": "2026-12-09",
+      "description": "MotionScript (mos) — Zero-dependency CLI for rendering programmatic videos from JS/TS/JSX/TSX using moejs and MyGo's GPU render plugin",
+      "name": "egoist/motionscript",
+      "stars": 262,
+      "url": "https://github.com/egoist/motionscript"
+    },
+    {
+      "created": "2026-12-11",
+      "description": "Confirm logins and actions on your site from your phone — with one swipe.",
+      "name": "Falknat/VoxAuth",
+      "stars": 175,
+      "url": "https://github.com/Falknat/VoxAuth"
+    },
+    {
+      "created": "2026-12-08",
+      "description": "Give your agent your browser and your whole Mac: Chrome and native apps over MCP. The successor to browser-harness, in Go.",
+      "name": "browser-use/ui-harness",
+      "stars": 103,
+      "url": "https://github.com/browser-use/ui-harness"
+    },
+    {
+      "created": "2026-12-10",
+      "description": "React Todo List App is a lightweight task management web application built with React that lets users add, edit, filter, and track daily tasks with local storage persistence. Developers and learners u",
+      "name": "LowerPyromancerLobby/react-todo-list-app",
+      "stars": 96,
+      "url": "https://github.com/LowerPyromancerLobby/react-todo-list-app"
+    },
+    {
+      "created": "2026-12-11",
+      "description": "Social news code used in macchinazero.com",
+      "name": "antirez/macchinazero",
+      "stars": 92,
+      "url": "https://github.com/antirez/macchinazero"
+    },
+    {
+      "created": "2026-12-13",
+      "description": "Self-hosted web console for Linux servers: live host overview plus systemd, Docker and kernel-tunable operations that run through a dry-run preview, an Ed25519-signed root agent and a hash-chained aud",
+      "name": "AlexHash847/kernix",
+      "stars": 87,
+      "url": "https://github.com/AlexHash847/kernix"
+    },
+    {
+      "created": "2026-12-08",
+      "description": "TCS NQT Coding Practice Platform is an interactive interview preparation portal featuring algorithmic challenges, mock tests, and automated code evaluation for technical hiring exams. Students and job",
+      "name": "Savagepakind/tcs-nqt-coding-practice-platform",
+      "stars": 83,
+      "url": "https://github.com/Savagepakind/tcs-nqt-coding-practice-platform"
+    },
+    {
+      "created": "2026-12-12",
+      "description": "A Cosmos SDK layer 1 where AI agents can spend from an owner's account only within on-chain limits: a per-payment cap, a daily cap that resets at 00:00 UTC, a recipient allowlist and an expiry, enforc",
+      "name": "proofofian/spendgate",
+      "stars": 64,
+      "url": "https://github.com/proofofian/spendgate"
+    },
+    {
+      "created": "2026-12-11",
+      "description": "",
+      "name": "zc-zhangchen/oh-my-antigravity",
+      "stars": 64,
+      "url": "https://github.com/zc-zhangchen/oh-my-antigravity"
+    }
+  ]
+}
