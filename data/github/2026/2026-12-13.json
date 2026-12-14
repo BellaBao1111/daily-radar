@@ -1,4 +1,148 @@
 {
+  "Kotlin": [
+    {
+      "created": "2026-12-11",
+      "description": "LSPosed (API 102) Device Region & Environment Guard Module for Android",
+      "name": "ShintoKosei/Opusetta",
+      "stars": 841,
+      "url": "https://github.com/ShintoKosei/Opusetta"
+    },
+    {
+      "created": "2026-12-10",
+      "description": "羊跳跳是一款借助无障碍服务实现模拟点击的自动化工具，帮助用户点击界面上的指定按钮，减少重复操作，节省用户的时间。​",
+      "name": "Daoqingjun/SheepSkip",
+      "stars": 222,
+      "url": "https://github.com/Daoqingjun/SheepSkip"
+    },
+    {
+      "created": "2026-12-08",
+      "description": "松果 SONG — 原生 Android 实时液态玻璃多音源音乐播放器 (Kotlin / Jetpack Compose / Backdrop / Media3)",
+      "name": "SongTuT666/Songguo-SONG",
+      "stars": 108,
+      "url": "https://github.com/SongTuT666/Songguo-SONG"
+    },
+    {
+      "created": "2026-12-10",
+      "description": "夯到爆 GitHub 又出神器！宇宙播放器，Rust + Kotlin 原生安卓仿 Apple Music 的 HiFi 播放器！吊打一切播放器，什么椒盐之徒简直笑掉大牙！关注 TG：https://t.me/rustuniverseplayer",
+      "name": "Moriafly/UniversePlayer",
+      "stars": 83,
+      "url": "https://github.com/Moriafly/UniversePlayer"
+    },
+    {
+      "created": "2026-12-07",
+      "description": "A modern cross-platform proxy client for Android, Windows, and macOS powered by sing-box",
+      "name": "hacrubin/HacBox",
+      "stars": 82,
+      "url": "https://github.com/hacrubin/HacBox"
+    },
+    {
+      "created": "2026-12-07",
+      "description": "JMComic 第三方 Android 客户端，基于 Compose 与 ZeroUI，Miuix / Material 3",
+      "name": "Xocio/JMComicCu",
+      "stars": 76,
+      "url": "https://github.com/Xocio/JMComicCu"
+    },
+    {
+      "created": "2026-12-07",
+      "description": "COUI-style Android Xposed framework manager",
+      "name": "LyraVoid/Cofflon",
+      "stars": 53,
+      "url": "https://github.com/LyraVoid/Cofflon"
+    },
+    {
+      "created": "2026-12-07",
+      "description": "",
+      "name": "twbluenaxela/conduit-android",
+      "stars": 42,
+      "url": "https://github.com/twbluenaxela/conduit-android"
+    },
+    {
+      "created": "2026-12-10",
+      "description": "Manage your Raspberry Pi from your phone over Tailscale: live health, services, deployments and an approval-gated AI assistant.",
+      "name": "NodeNexus/PiPilot",
+      "stars": 41,
+      "url": "https://github.com/NodeNexus/PiPilot"
+    },
+    {
+      "created": "2026-12-08",
+      "description": "Free, ad-free streaming app for Android and androidTV : movies, series, anime and live TV. Works with Stremio/Nuvio addons and CloudStream repos, with AniList/MAL sync.",
+      "name": "raman-codes-6368/Reikai",
+      "stars": 35,
+      "url": "https://github.com/raman-codes-6368/Reikai"
+    }
+  ],
+  "Swift": [
+    {
+      "created": "2026-12-12",
+      "description": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
+      "name": "huami1314/Facet",
+      "stars": 766,
+      "url": "https://github.com/huami1314/Facet"
+    },
+    {
+      "created": "2026-12-08",
+      "description": "TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apache 2.0.",
+      "name": "ThinkOffApp/tensorfold-iphone",
+      "stars": 391,
+      "url": "https://github.com/ThinkOffApp/tensorfold-iphone"
+    },
+    {
+      "created": "2026-12-13",
+      "description": "A free Mac cleaner and storage monitor",
+      "name": "Lunarion31/Sweep",
+      "stars": 251,
+      "url": "https://github.com/Lunarion31/Sweep"
+    },
+    {
+      "created": "2026-12-08",
+      "description": "Cohere Transcribe 2.0 Nano on hand-written Metal kernels: about 400x real time on an M5 Pro, the same accuracy as Cohere's own code, word timestamps, and an optional 200 MB model.",
+      "name": "BradleyFarquharson/cohere-metal",
+      "stars": 194,
+      "url": "https://github.com/BradleyFarquharson/cohere-metal"
+    },
+    {
+      "created": "2026-12-07",
+      "description": "Dew, a web browser for macOS",
+      "name": "computer-agent-labs/dew",
+      "stars": 150,
+      "url": "https://github.com/computer-agent-labs/dew"
+    },
+    {
+      "created": "2026-12-10",
+      "description": "Free, open source macOS & Windows app that burns real 3D rainbow holograms onto blank Blu-ray and DVD discs with an ordinary USB burner.",
+      "name": "blosmo/holodisc",
+      "stars": 149,
+      "url": "https://github.com/blosmo/holodisc"
+    },
+    {
+      "created": "2026-12-08",
+      "description": "iPhone Mirroring for Android. Use your Android phone right from your Mac — no picking it up, no setup, no terminal.",
+      "name": "wangzan101/Porthole",
+      "stars": 108,
+      "url": "https://github.com/wangzan101/Porthole"
+    },
+    {
+      "created": "2026-12-10",
+      "description": "Exclude folders from Spotlight indexing on macOS",
+      "name": "mattt/mdexclude",
+      "stars": 105,
+      "url": "https://github.com/mattt/mdexclude"
+    },
+    {
+      "created": "2026-12-12",
+      "description": "iOS 17.0-27.3 sandbox escape!",
+      "name": "rooootdev/blobswap",
+      "stars": 99,
+      "url": "https://github.com/rooootdev/blobswap"
+    },
+    {
+      "created": "2026-12-10",
+      "description": "A native macOS menu bar companion for sing-box. Inspect connections and Tailscale paths, switch outbounds, and monitor traffic.",
+      "name": "LuciusChen/hopiris",
+      "stars": 81,
+      "url": "https://github.com/LuciusChen/hopiris"
+    }
+  ],
   "TypeScript": [
     {
       "created": "2026-12-09",
