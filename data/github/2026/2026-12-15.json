@@ -1,0 +1,74 @@
+{
+  "Python": [
+    {
+      "created": "2026-12-10",
+      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "name": "51bodila/all-uncensored-ai",
+      "stars": 6908,
+      "url": "https://github.com/51bodila/all-uncensored-ai"
+    },
+    {
+      "created": "2026-12-09",
+      "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+      "name": "51bodila/quant-trading-math",
+      "stars": 3960,
+      "url": "https://github.com/51bodila/quant-trading-math"
+    },
+    {
+      "created": "2026-12-15",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "name": "walidboulanouar/freefall",
+      "stars": 3158,
+      "url": "https://github.com/walidboulanouar/freefall"
+    },
+    {
+      "created": "2026-12-10",
+      "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+      "name": "RitOnchain/awesome-free-ai-apis",
+      "stars": 2926,
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis"
+    },
+    {
+      "created": "2026-12-11",
+      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "name": "ACE-Music/ACE-Music-V1-Flash",
+      "stars": 2594,
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+    },
+    {
+      "created": "2026-12-09",
+      "description": "Turn ONE flat image into a 60fps 2.5D parallax reel with Nano Banana 3 native RGBA layers, Original Pixel Grafting (SSIM-verified), 6.3x multiprocess renderer & 5 camera presets.",
+      "name": "maobao-ai/banana3-25d-parallax",
+      "stars": 1266,
+      "url": "https://github.com/maobao-ai/banana3-25d-parallax"
+    },
+    {
+      "created": "2026-12-11",
+      "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull v",
+      "name": "51bodila/awesome-chatgpt-trading",
+      "stars": 1103,
+      "url": "https://github.com/51bodila/awesome-chatgpt-trading"
+    },
+    {
+      "created": "2026-12-12",
+      "description": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
+      "name": "zhenbai123/GPT-code-video-skills",
+      "stars": 896,
+      "url": "https://github.com/zhenbai123/GPT-code-video-skills"
+    },
+    {
+      "created": "2026-12-09",
+      "description": "把 VPN Gate 节点自动变成不断线的 Mihomo 订阅：定时刷新＋IP 排位＋自动换班",
+      "name": "erick-hj010/vpngate-auto-sub",
+      "stars": 894,
+      "url": "https://github.com/erick-hj010/vpngate-auto-sub"
+    },
+    {
+      "created": "2026-12-09",
+      "description": "One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch.",
+      "name": "Jaksenc/icon-design",
+      "stars": 864,
+      "url": "https://github.com/Jaksenc/icon-design"
+    }
+  ]
+}
