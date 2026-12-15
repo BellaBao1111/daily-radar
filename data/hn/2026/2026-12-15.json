@@ -6,6 +6,13 @@
     "title": "How to get P-384 certificates from Let's Encrypt",
     "url": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/"
   },
+  "50865383": {
+    "author": "tokepi",
+    "comments": 0,
+    "points": 13,
+    "title": "The Five Boxing Wizards Jump Quickly (open source AI writing detection)",
+    "url": "https://www.argmin.net/p/the-five-boxing-wizards-jump-quickly"
+  },
   "50865952": {
     "author": "glebm",
     "comments": 18,
@@ -13,12 +20,47 @@
     "title": "Mecari – Japanese pronunciation and pitch accent predictor",
     "url": "https://google.github.io/mecari/"
   },
+  "50866753": {
+    "author": "andsoitis",
+    "comments": 9,
+    "points": 65,
+    "title": "\"Christmascene\": A Christmas tree illuminated by quantum physics",
+    "url": "https://www.admin.ch/en/newnsb/zxLuwCDmpUy5"
+  },
   "50867084": {
     "author": "srean",
     "comments": 3,
     "points": 23,
     "title": "Relativistic Ringworlds (2019)",
     "url": "https://oikofuge.com/relativistic-ringworlds/"
+  },
+  "50867706": {
+    "author": "Ingineer008",
+    "comments": 4,
+    "points": 38,
+    "title": "Show HN: QR Torture Lab – 112 simulated QR code stress tests",
+    "url": "https://threedollarqrcode.com/qr-print-lab/"
+  },
+  "50870037": {
+    "author": "1659447091",
+    "comments": 50,
+    "points": 153,
+    "title": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
+    "url": "https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4"
+  },
+  "50870561": {
+    "author": "leonaves",
+    "comments": 26,
+    "points": 38,
+    "title": "SoundSource 6.3 and New macOS Permissions",
+    "url": "https://weblog.rogueamoeba.com/2026/12/09/soundsource-6-3-and-new-macos-permissions/"
+  },
+  "50872035": {
+    "author": "bookofjoe",
+    "comments": 81,
+    "points": 111,
+    "title": "Owl Attacks Persist Outside Boston, Despite Capture of Top Suspect",
+    "url": "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html"
   },
   "50872717": {
     "author": "jzebedee",
@@ -33,6 +75,20 @@
     "points": 78,
     "title": "Qualcomm builds its next flagship phone chip like a laptop processor",
     "url": "https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html"
+  },
+  "50877143": {
+    "author": "garyrob",
+    "comments": 1,
+    "points": 23,
+    "title": "I found a bird in Gaussian primes, 16,658,629,816,256,936,467 from the origin",
+    "url": "https://garyrobinson.net/2026/12/09/gaussian-primes-and-the-moat-problem/"
+  },
+  "50887502": {
+    "author": "pndy",
+    "comments": 70,
+    "points": 117,
+    "title": "Polish Diacritics: How To?",
+    "url": "https://www.twardoch.com/download/polishhowto/index.html"
   },
   "50888309": {
     "author": "erdosjr",
@@ -204,9 +260,156 @@
   },
   "50903585": {
     "author": "goatley",
-    "comments": 15,
-    "points": 47,
+    "comments": 304,
+    "points": 454,
     "title": "Principles of Loop Engineering",
     "url": "https://jonathannen.com/principles-of-loop-engineering/"
+  },
+  "50905666": {
+    "author": "technics256",
+    "comments": 40,
+    "points": 190,
+    "title": "Go Contributions in the LLM Era",
+    "url": "https://go.dev/blog/llm-era"
+  },
+  "50905672": {
+    "author": "hasheddan",
+    "comments": 11,
+    "points": 84,
+    "title": "This Weight Does Not Spark Joy",
+    "url": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/"
+  },
+  "50905886": {
+    "author": "windsor",
+    "comments": 2,
+    "points": 8,
+    "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
+    "url": "https://news.ycombinator.com/item?id=50905886"
+  },
+  "50905922": {
+    "author": "gmays",
+    "comments": 41,
+    "points": 73,
+    "title": "Perplexity: The Browser in the Agent API",
+    "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api"
+  },
+  "50905945": {
+    "author": "danielmillward",
+    "comments": 18,
+    "points": 59,
+    "title": "Beal's Conjecture has been solved by OpenAI [pdf]",
+    "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf"
+  },
+  "50906074": {
+    "author": "akapadia4",
+    "comments": 299,
+    "points": 385,
+    "title": "Ask HN: How do I stop getting dumber",
+    "url": "https://news.ycombinator.com/item?id=50906074"
+  },
+  "50906148": {
+    "author": "ksec",
+    "comments": 23,
+    "points": 127,
+    "title": "ZRuby: A Ruby Implementation in Zig",
+    "url": "https://github.com/tenderlove/zruby"
+  },
+  "50906326": {
+    "author": "donk8r",
+    "comments": 3,
+    "points": 35,
+    "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+    "url": "https://arxiv.org/abs/2612.19018"
+  },
+  "50906352": {
+    "author": "akyuu",
+    "comments": 96,
+    "points": 144,
+    "title": "Spanish court has ordered Proton to comply with LaLiga's request and block sites",
+    "url": "https://twitter.com/ProtonVPN/status/2132843995231666445"
+  },
+  "50906571": {
+    "author": "edent",
+    "comments": 544,
+    "points": 1155,
+    "title": "Researcher releases iOS zero-day after no response from Apple",
+    "url": "https://github.com/lostfnm/hotd0g"
+  },
+  "50906767": {
+    "author": "jo3_l",
+    "comments": 46,
+    "points": 106,
+    "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+    "url": "https://jo3-l.dev/posts/chonky-sdk/"
+  },
+  "50906936": {
+    "author": "polyrand",
+    "comments": 70,
+    "points": 104,
+    "title": "ChatGPT: Chat, Work and Codex now share usage limits",
+    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+  },
+  "50906969": {
+    "author": "tosh",
+    "comments": 34,
+    "points": 68,
+    "title": "Sprites 2",
+    "url": "https://docs.fly.io/sprites/sprites-2/overview"
+  },
+  "50907117": {
+    "author": "colinmcd",
+    "comments": 9,
+    "points": 34,
+    "title": "Kyber – An OSS in-database reactivity engine for live queries in Postgres",
+    "url": "https://kybersql.com/whitepaper"
+  },
+  "50907564": {
+    "author": "unknownhad",
+    "comments": 18,
+    "points": 29,
+    "title": "Windows testing 2 new sub system NtBasic and TrustedApp",
+    "url": "https://blog.himanshuanand.com/2026/12/windows-basic-process-trustedapp/"
+  },
+  "50907779": {
+    "author": "rfgplk",
+    "comments": 23,
+    "points": 90,
+    "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+    "url": "https://github.com/rfgplk/fibmalloc"
+  },
+  "50908326": {
+    "author": "ex-aws-dude",
+    "comments": 66,
+    "points": 81,
+    "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+    "url": "https://news.ycombinator.com/item?id=50908326"
+  },
+  "50908817": {
+    "author": "aanet",
+    "comments": 8,
+    "points": 20,
+    "title": "Lyria 4: Evolving music generation into co-production",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+  },
+  "50908952": {
+    "author": "Bender",
+    "comments": 34,
+    "points": 38,
+    "title": "Meta is ripping books apart to scan them in bid to catch up with competitors",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523"
+  },
+  "50909348": {
+    "author": "aghuang",
+    "comments": 35,
+    "points": 154,
+    "title": "OpenPilot 1.0",
+    "url": "https://blog.comma.ai/openpilot1.0/"
+  },
+  "50909648": {
+    "author": "rcrowley",
+    "comments": 4,
+    "points": 16,
+    "title": "A Public Acme CA That Signs with ML-DSA – Smallstep",
+    "url": "https://pqc.step.toys/"
   }
 }
