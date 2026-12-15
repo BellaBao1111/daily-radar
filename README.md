@@ -25,7 +25,7 @@ picks a random subset of sources, so coverage varies from day to day.
 
 ## Trending on Hacker News this week
 
-`pdf` ×11 · `open` ×9 · `linux` ×8 · `claude` ×7 · `code` ×6 · `home` ×6 · `next` ×5 · `lean` ×5 · `where` ×5 · `models` ×5 · `time` ×5 · `way` ×5 · `all` ×5 · `live` ×5 · `chip` ×4
+`pdf` ×12 · `open` ×10 · `linux` ×8 · `code` ×7 · `claude` ×7 · `llm` ×6 · `memory` ×6 · `home` ×6 · `live` ×6 · `source` ×5 · `next` ×5 · `system` ×5 · `lean` ×5 · `stop` ×5 · `books` ×5
 
 ## How it works
 
