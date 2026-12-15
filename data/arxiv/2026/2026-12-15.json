@@ -1,0 +1,170 @@
+{
+  "2612.21585v1": {
+    "authors": [
+      "Ryoto Miyamoto",
+      "Itsunori Watanabe"
+    ],
+    "category": "cs.HC",
+    "summary": "Agent platforms hold tool calls for human approval, and LLM guardrails could cut this load by letting low-risk calls run unreviewed. We measure how many approvals such guardrails save on 1,540 approval requests that humans decided on a production agent platform. We show these requests to commercial and open LLMs of several families and sizes, prompted to judge the risk of each request. We assume t",
+    "title": "How Many Human Approvals Can an LLM Guardrail Save? A Case Study on Production Agent Logs",
+    "url": "http://arxiv.org/abs/2612.21585v1"
+  },
+  "2612.21785v1": {
+    "authors": [
+      "Tingyu Cao",
+      "Yuanbo Tang",
+      "Yan Tang",
+      "Keer Hu",
+      "Huaze Tang"
+    ],
+    "category": "cs.HC",
+    "summary": "Most LLM agents remain reactive: they act only after an explicit instruction. A proactive agent must instead decide, before the user asks, both when to intervene (When-to-Assist) and what help to provide (What-to-Assist), and a mistimed intervention is itself disruptive. Existing methods reason directly from screen text, application histories, or retrieved episodes, and lack a situational represen",
+    "title": "Mining Sparse Intent Prototypes from Desktop Activity for Proactive Agent Intervention",
+    "url": "http://arxiv.org/abs/2612.21785v1"
+  },
+  "2612.21798v1": {
+    "authors": [
+      "Shiqi Huang",
+      "Chenhe Fan",
+      "Zihan Wang",
+      "Bojian Li",
+      "Yachun Fan"
+    ],
+    "category": "cs.HC",
+    "summary": "Pre-visit spatial learning helps visually impaired students understand unfamiliar educational environments and prepare for independent mobility. However, creating accessible learning materials requires substantial manual effort. We address the task of generating auditory spatial learning materials from a single monocular indoor video. We reconstruct navigable space, plan feasible routes, and gener",
+    "title": "Spatial learning for visually impaired students based on rapid 3D reconstruction",
+    "url": "http://arxiv.org/abs/2612.21798v1"
+  },
+  "2612.21883v1": {
+    "authors": [
+      "Kary Främling"
+    ],
+    "category": "cs.HC",
+    "summary": "Explainable AI (XAI) methods are increasingly required for ensuring that AI systems are considered trustworthy. Yet the dominant XAI paradigm -additive feature attribution (AFA) - conflates two distinct notions: how much a feature matters in a given context, and whether its current value is favourable or unfavourable. SHAP, the leading AFA method, assigns near-zero attributions to critically impor",
+    "title": "Importance is not influence: separating what matters from what is favourable in explainable AI",
+    "url": "http://arxiv.org/abs/2612.21883v1"
+  },
+  "2612.21936v1": {
+    "authors": [
+      "Chaozhuo Li",
+      "Xin Yao",
+      "Yuhui Wang",
+      "Zihao Xiao",
+      "Zelong Yu"
+    ],
+    "category": "cs.HC",
+    "summary": "As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment. Yet existing safety evaluations primarily emphasize \\textbf{machine-centric safety}, which focuses on robotic motion and physical constraints while overlooking that physical compliance does not guarantee real-world harmlessness and that safety depends on bot",
+    "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+    "url": "http://arxiv.org/abs/2612.21936v1"
+  },
+  "2612.21978v1": {
+    "authors": [
+      "Matteo Calabria",
+      "Marvin Lichtsteiner",
+      "Hao Zhu",
+      "Jorge Peña Queralta"
+    ],
+    "category": "cs.HC",
+    "summary": "Extended reality (XR) headsets offer a reusable interface for teleoperating high-DoF bimanual and humanoid robots, yet turning live teleoperation into scalable real-world data collection remains a workflow bottleneck. Existing XR setups often need a second operator at a keyboard to start and save episodes and to reset the scene, while the operator wearing the headset must teleoperate the arms back",
+    "title": "SoloXR: Streamlined XR Teleoperation for Humanoid Data Collection",
+    "url": "http://arxiv.org/abs/2612.21978v1"
+  },
+  "2612.21996v1": {
+    "authors": [
+      "Lei Wang",
+      "Guodong Liu",
+      "Yuanjing Luo",
+      "Haipeng Dai",
+      "Wei Wang"
+    ],
+    "category": "cs.HC",
+    "summary": "Accurate assessment of cardiac structure is essential for diagnosing and managing cardiovascular diseases, yet it typically relies on computed tomography (CT), magnetic resonance imaging (MRI), or echocardiography performed in specialized clinical facilities, limiting frequent or timely assessment in home and resource-limited settings. Smartphones provide an accessible sensing platform, but existi",
+    "title": "Exploring 3D Cardiac Anatomy Reconstruction from Smartphone Inertial Sensing",
+    "url": "http://arxiv.org/abs/2612.21996v1"
+  },
+  "2612.22196v1": {
+    "authors": [
+      "ATM Mizanur Rahman",
+      "Syed Ishtiaque Ahmed",
+      "Sharifa Sultana"
+    ],
+    "category": "cs.HC",
+    "summary": "Governments promote data centers as a means of national development, yet their construction and operation can reshape the livelihoods and environments of local communities. Understanding such development requires examining whether its promises translate into improvements in residents' lives and who remains accountable to these communities when governments change. To examine this, we conducted a fo",
+    "title": "Living Beneath the Cloud: Community Accountability and Political Transitions Around a State-Owned Data Center in Bangladesh",
+    "url": "http://arxiv.org/abs/2612.22196v1"
+  },
+  "2612.22272v1": {
+    "authors": [
+      "Scott C. Worland",
+      "Matt Neary",
+      "Anthony Alers"
+    ],
+    "category": "cs.HC",
+    "summary": "An attorney's delivered work product is one of several ways to serve a client's objectives. Attorneys use the circumstances of a matter and their judgment to choose among competing negotiation priorities. An artificial intelligence (AI) system that learns only to reproduce one delivered markup can therefore treat other appropriate choices as errors. We develop an acceptance-band framework for eval",
+    "title": "Acceptance Bands for Evaluation and Reward Modeling in Legal Drafting",
+    "url": "http://arxiv.org/abs/2612.22272v1"
+  },
+  "2612.22562v1": {
+    "authors": [
+      "Hao Chen",
+      "Jingcong Li"
+    ],
+    "category": "cs.HC",
+    "summary": "Cross-subject electroencephalography (EEG) emotion recognition evaluates transfer to new subjects but often reuses the training stimuli, leaving stimulus dependence unexamined. Direct seen-unseen comparisons conflate training exposure with stimulus difficulty. We introduce counterbalanced stimulus exposure evaluation (CSEE), in which two matched models train on stimulus sets differing by a within-",
+    "title": "Beyond Subject Independence: Counterbalanced Evaluation Reveals Stimulus Dependence in EEG Emotion Recognition",
+    "url": "http://arxiv.org/abs/2612.22562v1"
+  },
+  "2612.22620v1": {
+    "authors": [
+      "Wenhan Lyu",
+      " Tingting",
+      " Chung",
+      "Yixuan Zhang"
+    ],
+    "category": "cs.HC",
+    "summary": "Commercial large language model (LLM) products provide learning modes that use questioning and staged explanations to support learning, but their contribution to students' independent understanding remains unclear. We examined Gemini's Guided Learning in two classroom studies, each with 54 students learning neural-network concepts. Study 1 compared Guided Learning with instructor-led teaching on n",
+    "title": "Do AI Learning Modes Improve Learning Outcomes? An Empirical Study in AI Education",
+    "url": "http://arxiv.org/abs/2612.22620v1"
+  },
+  "2612.22732v1": {
+    "authors": [
+      "Oleg Smirnov"
+    ],
+    "category": "cs.HC",
+    "summary": "What would people who already use artificial intelligence (AI) every day like to see it do next? In December 2026, Anthropic released 187,098 interviews from a study of Claude users in 180 countries. Of the 93,372 interviews in English, 4,153 indicated how often participants used AI. In 3,884 of these interviews, Anthropic also classified the changes participants wanted AI to help bring about. Dai",
+    "title": "What Do Daily AI Users Want? Wider Use and Human Control in Anthropic's Global Interviews",
+    "url": "http://arxiv.org/abs/2612.22732v1"
+  },
+  "2612.22758v1": {
+    "authors": [
+      "Zihan Chen",
+      "Di Zhu",
+      "Lei Nico Zheng"
+    ],
+    "category": "cs.HC",
+    "summary": "Providers of AI assistants routinely replace the model behind an assistant's name without telling its users. Research on AI use, grounded in instance-based learning, holds that people learn a system from experience and adapt their use. We observe what users of a free chatbot service built on large language models did at seven unannounced replacements and two announced ones, dated by the service's ",
+    "title": "Would You Notice? How Users Respond When a Large Language Model Assistant Is Silently Updated",
+    "url": "http://arxiv.org/abs/2612.22758v1"
+  },
+  "2612.22768v1": {
+    "authors": [
+      "Qing Xiao",
+      "Hancheng Cao",
+      "Arvind Karunakaran"
+    ],
+    "category": "cs.HC",
+    "summary": "Occupational authority rests on expertise and on the capacity to make it recognizable to the audiences that grant deference. For knowledge occupations, recognition has long depended partly on artifacts of skilled labor, which audiences read as evidence of competence. Generative AI (GenAI) makes plausible versions of such artifacts cheap to produce, shifting the burden of proof from the output to t",
+    "title": "Defending Authority When Artifacts No Longer Certify Expertise: Occupational Credentialing after Generative AI",
+    "url": "http://arxiv.org/abs/2612.22768v1"
+  },
+  "2612.22894v1": {
+    "authors": [
+      "Amina Izbassar",
+      "Luis Vitor Zerkowski"
+    ],
+    "category": "cs.HC",
+    "summary": "While numerous interpretability pipelines exist to demystify Convolutional Neural Networks (CNNs), they primarily focus on static, post-hoc explanations or class-specific feature visualizations. Consequently, there remains a critical gap in tools that visually and interactively capture how individual convolutional kernels evolve holistically across training epochs, independent of specific target c",
+    "title": "SeeNN Visualizer: A Holistic Way to Interpret Convolutional Neural Networks",
+    "url": "http://arxiv.org/abs/2612.22894v1"
+  }
+}
