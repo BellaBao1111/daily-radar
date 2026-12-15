@@ -1,0 +1,212 @@
+{
+  "50854178": {
+    "author": "weddpros",
+    "comments": 69,
+    "points": 173,
+    "title": "How to get P-384 certificates from Let's Encrypt",
+    "url": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/"
+  },
+  "50865952": {
+    "author": "glebm",
+    "comments": 18,
+    "points": 54,
+    "title": "Mecari – Japanese pronunciation and pitch accent predictor",
+    "url": "https://google.github.io/mecari/"
+  },
+  "50867084": {
+    "author": "srean",
+    "comments": 3,
+    "points": 23,
+    "title": "Relativistic Ringworlds (2019)",
+    "url": "https://oikofuge.com/relativistic-ringworlds/"
+  },
+  "50872717": {
+    "author": "jzebedee",
+    "comments": 0,
+    "points": 6,
+    "title": "Puffin: A deterministic deflate re-compressor (for patching purposes)",
+    "url": "https://chromium.googlesource.com/chromium/src/third_party/puffin/"
+  },
+  "50872804": {
+    "author": "thunderbong",
+    "comments": 61,
+    "points": 78,
+    "title": "Qualcomm builds its next flagship phone chip like a laptop processor",
+    "url": "https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html"
+  },
+  "50888309": {
+    "author": "erdosjr",
+    "comments": 3,
+    "points": 20,
+    "title": "Show HN: Polyhedron nets, rearrange and fold in SVG+JS",
+    "url": "https://erdos.dev/polyhedra/#cuboctahedron"
+  },
+  "50889013": {
+    "author": "dares2573",
+    "comments": 935,
+    "points": 2217,
+    "title": "DeepSeek-v4.1-Flash-1214",
+    "url": "https://api-docs.deepseek.com/zh-cn/updates/"
+  },
+  "50889233": {
+    "author": "Atreiden",
+    "comments": 403,
+    "points": 656,
+    "title": "HashiCorp HCP Terraform is still down after the weekend",
+    "url": "https://status.hashicorp.com"
+  },
+  "50891222": {
+    "author": "rmedaer",
+    "comments": 122,
+    "points": 304,
+    "title": "Service Degradation on Microsoft 365",
+    "url": "https://status.cloud.microsoft/#2026-12-14"
+  },
+  "50891904": {
+    "author": "sonabinu",
+    "comments": 20,
+    "points": 129,
+    "title": "LLM Memory Calculator",
+    "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/"
+  },
+  "50892557": {
+    "author": "rbanffy",
+    "comments": 151,
+    "points": 203,
+    "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+    "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/"
+  },
+  "50893169": {
+    "author": "asdfologist",
+    "comments": 270,
+    "points": 559,
+    "title": "Gemini Agent",
+    "url": "https://gemini.google/overview/agent/"
+  },
+  "50893491": {
+    "author": "bhrlady",
+    "comments": 29,
+    "points": 267,
+    "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+    "url": "https://www.lighthousereports.com/investigation/hidden-exploits/"
+  },
+  "50893962": {
+    "author": "ohy",
+    "comments": 156,
+    "points": 369,
+    "title": "I cut GTA Online loading times by 70% (2021)",
+    "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/"
+  },
+  "50894248": {
+    "author": "mikhael",
+    "comments": 177,
+    "points": 466,
+    "title": "No home",
+    "url": "https://ethanmarcotte.com/wrote/no-home/"
+  },
+  "50894420": {
+    "author": "ilamont",
+    "comments": 289,
+    "points": 215,
+    "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+    "url": "https://twitter.com/paulg/status/2132515722815316160"
+  },
+  "50894458": {
+    "author": "tech234a",
+    "comments": 96,
+    "points": 843,
+    "title": "Permission received from Arm to keep running this site",
+    "url": "https://arm.jonpalmisc.com/?date=20261214"
+  },
+  "50894740": {
+    "author": "nwienert",
+    "comments": 31,
+    "points": 232,
+    "title": "Simulating iOS and Android",
+    "url": "https://peachsim.com/why"
+  },
+  "50895017": {
+    "author": "amima",
+    "comments": 1252,
+    "points": 1483,
+    "title": "Skydive",
+    "url": "https://openai.com/index/meet-skydive/"
+  },
+  "50895210": {
+    "author": "MrLokans",
+    "comments": 133,
+    "points": 336,
+    "title": "I got hacked and now treat local security with more care",
+    "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/"
+  },
+  "50895419": {
+    "author": "steveklabnik",
+    "comments": 125,
+    "points": 407,
+    "title": "Technical Review at Oxide",
+    "url": "https://rfd.shared.oxide.computer/rfd/0801"
+  },
+  "50896804": {
+    "author": "daRealDodo",
+    "comments": 109,
+    "points": 359,
+    "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+    "url": "https://github.com/ds-kimi/keytremor"
+  },
+  "50897197": {
+    "author": "LelouBil",
+    "comments": 62,
+    "points": 252,
+    "title": "Unauthorized access to the information system of France's Ministry of Finance",
+    "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/"
+  },
+  "50899093": {
+    "author": "slopinthebag",
+    "comments": 94,
+    "points": 117,
+    "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+    "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html"
+  },
+  "50899404": {
+    "author": "bigwheels",
+    "comments": 313,
+    "points": 690,
+    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+    "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+  },
+  "50899739": {
+    "author": "vilasa",
+    "comments": 34,
+    "points": 68,
+    "title": "Brazil's Nubank will provide an MCP server for AI agents",
+    "url": "https://nu-mcp.nubank.com.br/?lang=en"
+  },
+  "50899849": {
+    "author": "renehsz",
+    "comments": 42,
+    "points": 90,
+    "title": "Haiku Activity and Contract Report, November 2026",
+    "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026"
+  },
+  "50899866": {
+    "author": "renehsz",
+    "comments": 61,
+    "points": 132,
+    "title": "Kill Your Darlings: Your Network Edge Needs to Go",
+    "url": "https://taggart-tech.com/edge/"
+  },
+  "50902382": {
+    "author": "bananaflag",
+    "comments": 65,
+    "points": 82,
+    "title": "Beal's Conjecture Solved [pdf]",
+    "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf"
+  },
+  "50903585": {
+    "author": "goatley",
+    "comments": 15,
+    "points": 47,
+    "title": "Principles of Loop Engineering",
+    "url": "https://jonathannen.com/principles-of-loop-engineering/"
+  }
+}
