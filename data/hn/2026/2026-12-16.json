@@ -1,10 +1,24 @@
 {
+  "50869337": {
+    "author": "thunderbong",
+    "comments": 13,
+    "points": 29,
+    "title": "How Redis Stays Fast with a Single-Threaded Event Loop",
+    "url": "https://sushantdhiman.dev/blog/redis-decode-2/"
+  },
   "50869955": {
     "author": "canucker2016",
     "comments": 21,
     "points": 119,
     "title": "Al Leong, 'Most Killed Man in Hollywood,' Dies at 74",
     "url": "https://www.usatoday.com/story/entertainment/movies/2026/12/12/al-leong-lethal-weapon-death/93209494007/"
+  },
+  "50872453": {
+    "author": "jonbaer",
+    "comments": 6,
+    "points": 18,
+    "title": "PGPony: Real PGP encryption, in your pocket",
+    "url": "https://pgpony.app/"
   },
   "50873515": {
     "author": "vismit2000",
@@ -34,6 +48,13 @@
     "title": "Mapping my living room with a toy drone",
     "url": "https://marlinski.org/2026/12/13/bumblebee-toy-drones-3d-mapping.html"
   },
+  "50875801": {
+    "author": "hasheddan",
+    "comments": 2,
+    "points": 8,
+    "title": "Zap Maintaining stable context size through forgetting",
+    "url": "https://timkellogg.me/blog/2026/12/10/zap"
+  },
   "50880194": {
     "author": "mathgenius",
     "comments": 31,
@@ -47,6 +68,13 @@
     "points": 16,
     "title": "WD TrackFlex switches between conventional and shingled capacity levels",
     "url": "https://www.blocksandfiles.com/disk/2026/12/08/wd-trackflex-switches-between-conventional-and-shingled-capacity-levels/5315256"
+  },
+  "50897442": {
+    "author": "xavdid",
+    "comments": 23,
+    "points": 99,
+    "title": "Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier",
+    "url": "https://a.wholelottanothing.org/neither-snow-nor-rain-nor-heat-nor-gloom-of-night-becoming-a-mail-carrier/"
   },
   "50905666": {
     "author": "technics256",
@@ -148,8 +176,8 @@
   },
   "50917360": {
     "author": "Ericuka",
-    "comments": 55,
-    "points": 298,
+    "comments": 84,
+    "points": 421,
     "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
     "url": "https://cloud-lab-lovis.vercel.app"
   },
@@ -169,8 +197,8 @@
   },
   "50918356": {
     "author": "reimertz",
-    "comments": 45,
-    "points": 125,
+    "comments": 115,
+    "points": 266,
     "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
     "url": "https://blog.ui.com/article/introducing-unifi-remote"
   },
@@ -190,23 +218,170 @@
   },
   "50919789": {
     "author": "mfrw",
-    "comments": 19,
-    "points": 76,
+    "comments": 74,
+    "points": 202,
     "title": "Decoupling the Unix Dynamic Linker from the C Library",
     "url": "https://arxiv.org/abs/2612.23815"
   },
+  "50919927": {
+    "author": "benbreen",
+    "comments": 0,
+    "points": 12,
+    "title": "Finding Shakespeare in a Haystack",
+    "url": "https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack"
+  },
   "50920167": {
     "author": "frizlab",
-    "comments": 7,
-    "points": 41,
+    "comments": 171,
+    "points": 385,
     "title": "Micron and Apple expand partnership with American-made memory",
     "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
   },
   "50920909": {
     "author": "alfanick",
-    "comments": 3,
-    "points": 9,
-    "title": "Opensky – The best open-source alternative to OpenAI Skydive",
+    "comments": 101,
+    "points": 374,
+    "title": "Opensky – Open-source alternative to OpenAI Skydive",
     "url": "https://github.com/saadkamal/opensky"
+  },
+  "50921426": {
+    "author": "malshe",
+    "comments": 208,
+    "points": 519,
+    "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+    "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/"
+  },
+  "50921498": {
+    "author": "skimberk1",
+    "comments": 10,
+    "points": 42,
+    "title": "What's using all my System Data on iOS?",
+    "url": "https://sebastian.io/blog/tracking-ios-storage-system-data"
+  },
+  "50921547": {
+    "author": "acossta",
+    "comments": 287,
+    "points": 596,
+    "title": "Gemini Titanium",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+  },
+  "50921576": {
+    "author": "eatonphil",
+    "comments": 33,
+    "points": 64,
+    "title": "Some final thoughts for the students in my grad programming languages class",
+    "url": "https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/"
+  },
+  "50921788": {
+    "author": "deroe",
+    "comments": 284,
+    "points": 364,
+    "title": "Allstate has been attacked almost continuously by AI tools",
+    "url": "https://www.allstate.com/serviceupdate"
+  },
+  "50921804": {
+    "author": "eigenBasis",
+    "comments": 122,
+    "points": 304,
+    "title": "AI undermines decades of research on effective problem solving",
+    "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/"
+  },
+  "50922351": {
+    "author": "brianjkim21",
+    "comments": 0,
+    "points": 0,
+    "title": "Statular (YC S23) Is Hiring a Founding Engineer",
+    "url": "https://www.workatastartup.com/jobs/130698"
+  },
+  "50922922": {
+    "author": "kfrancesco1",
+    "comments": 7,
+    "points": 69,
+    "title": "LoomNano: Three tiny transformers you can train from scratch",
+    "url": "https://github.com/kaicianflone/LoomNano"
+  },
+  "50923155": {
+    "author": "zdw",
+    "comments": 29,
+    "points": 92,
+    "title": "SDR32 – A Modern RTL-SDR Alternative",
+    "url": "https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative"
+  },
+  "50923985": {
+    "author": "wondersky",
+    "comments": 53,
+    "points": 185,
+    "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+    "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/"
+  },
+  "50924202": {
+    "author": "jarboot",
+    "comments": 385,
+    "points": 1718,
+    "title": "The end of Anna's Archive",
+    "url": "https://annas-archive.gl/"
+  },
+  "50924255": {
+    "author": "andyszy",
+    "comments": 11,
+    "points": 52,
+    "title": "Show HN: A relief map you can pour water on",
+    "url": "https://tactile.earth/cloudburst/"
+  },
+  "50924467": {
+    "author": "throwway262515",
+    "comments": 50,
+    "points": 106,
+    "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+    "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html"
+  },
+  "50924548": {
+    "author": "MrFinch",
+    "comments": 64,
+    "points": 224,
+    "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+    "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/"
+  },
+  "50924795": {
+    "author": "tosh",
+    "comments": 6,
+    "points": 25,
+    "title": "ClickHouse: Add the `KDB` table engine and the `kdb` table function",
+    "url": "https://github.com/ClickHouse/ClickHouse/pull/140426"
+  },
+  "50925118": {
+    "author": "marmight",
+    "comments": 19,
+    "points": 92,
+    "title": "Xorg-Server 26.1.0",
+    "url": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html"
+  },
+  "50925154": {
+    "author": "todsacerdoti",
+    "comments": 125,
+    "points": 397,
+    "title": "Own Your Phone Initiative",
+    "url": "https://www.ownyourphone.org/"
+  },
+  "50925298": {
+    "author": "acossta",
+    "comments": 62,
+    "points": 159,
+    "title": "Gemini Live 1 and Gemini Live Duplex 1",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+  },
+  "50925648": {
+    "author": "nthypes",
+    "comments": 21,
+    "points": 62,
+    "title": "Muse Ember 1.1",
+    "url": "https://dev.meta.ai/models/muse-ember"
+  },
+  "50926021": {
+    "author": "skram",
+    "comments": 6,
+    "points": 17,
+    "title": "OpenCode – Degraded Performance",
+    "url": "https://opencode.ai/status/"
   }
 }
