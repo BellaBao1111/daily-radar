@@ -1,0 +1,74 @@
+{
+  "Zig": [
+    {
+      "created": "2026-12-11",
+      "description": "more ergonomic and graphical runtime your coding agents live on, still lightweight.",
+      "name": "gosuda/drher",
+      "stars": 87,
+      "url": "https://github.com/gosuda/drher"
+    },
+    {
+      "created": "2026-12-12",
+      "description": "Embeddable sandbox for agent harnesses.",
+      "name": "wevm/zembed",
+      "stars": 8,
+      "url": "https://github.com/wevm/zembed"
+    },
+    {
+      "created": "2026-12-13",
+      "description": "🧳 cosmoified curl install.sh | bash",
+      "name": "elide-dev/rhun",
+      "stars": 7,
+      "url": "https://github.com/elide-dev/rhun"
+    },
+    {
+      "created": "2026-12-15",
+      "description": "Direct Apple Metal GPU compute runtime for Apple Silicon LLM inference — a zero-graph, static-arena MLX alternative in Zig",
+      "name": "quicksilver-ai/quicksilver",
+      "stars": 5,
+      "url": "https://github.com/quicksilver-ai/quicksilver"
+    },
+    {
+      "created": "2026-12-14",
+      "description": "A fast general-purpose memory allocator for zig",
+      "name": "rdmsr/vroom",
+      "stars": 5,
+      "url": "https://github.com/rdmsr/vroom"
+    },
+    {
+      "created": "2026-12-13",
+      "description": "Nix-driven pure-Wasm64 Linux 7.3 unkernel unikernel builder and FS-DAX container runtime (macOS & Linux, SMP, zero JIT, Seatbelt/seccomp-bpf)",
+      "name": "semistrict/rekernel",
+      "stars": 4,
+      "url": "https://github.com/semistrict/rekernel"
+    },
+    {
+      "created": "2026-12-11",
+      "description": "Query and operate social accounts from the terminal",
+      "name": "gakonst/social",
+      "stars": 4,
+      "url": "https://github.com/gakonst/social"
+    },
+    {
+      "created": "2026-12-12",
+      "description": "ZigTor Text Editor for Windows in Zig and Rust",
+      "name": "MasterSharp3210/zigtor",
+      "stars": 3,
+      "url": "https://github.com/MasterSharp3210/zigtor"
+    },
+    {
+      "created": "2026-12-12",
+      "description": "A TUI lib made in zig",
+      "name": "NoTimeDev/tui-zig",
+      "stars": 3,
+      "url": "https://github.com/NoTimeDev/tui-zig"
+    },
+    {
+      "created": "2026-12-12",
+      "description": "A simple, agent-native programming language",
+      "name": "01010011-01100001-01111001/Say",
+      "stars": 3,
+      "url": "https://github.com/01010011-01100001-01111001/Say"
+    }
+  ]
+}
