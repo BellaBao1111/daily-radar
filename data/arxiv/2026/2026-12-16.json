@@ -1,0 +1,180 @@
+{
+  "2612.23954v1": {
+    "authors": [
+      "Haobin Li",
+      "Zhichao Huang",
+      "Liang Jiang",
+      "Zhenyu Huang",
+      "Mouxing Yang"
+    ],
+    "category": "cs.SE",
+    "summary": "Computational Fluid Dynamics (CFD) simulations are central to numerous industrial applications, yet involve complex workflows that demand substantial domain expertise. To lower this barrier, large language models (LLMs) equipped with general harnesses, e.g., Claude Code and Codex, have emerged as a promising paradigm. However, the lack of CFD-oriented knowledge and the complexity of CFD procedures",
+    "title": "FoamRSI: Dual-level Harness Evolution for Agentic CFD Simulation in OpenFOAM",
+    "url": "http://arxiv.org/abs/2612.23954v1"
+  },
+  "2612.24057v1": {
+    "authors": [
+      "Nicole Hoess",
+      "Christoph Steiger",
+      "Felix Moessbauer",
+      "Ralf Ramsauer",
+      "Carlos Paradis"
+    ],
+    "category": "cs.SE",
+    "summary": "Modern software-intensive systems are rarely built from scratch, but combine and adapt existing components. Qualities and vulnerabilities of the sometimes hundreds of components determine many properties of the overall system. Regulations such as the EU Cyber Resilience Act require transparency of such software supply chains through software bills of materials (SBOMs). These list deployed componen",
+    "title": "Beyond a Bill: Tracing, Mining and Assessing Packages in the Debian Ecosystem",
+    "url": "http://arxiv.org/abs/2612.24057v1"
+  },
+  "2612.24145v1": {
+    "authors": [
+      "Shuangxiang Kan",
+      "Penghao Jiang",
+      "Yuelin Wang",
+      "Jiaolong Kong",
+      "Yuekang Li"
+    ],
+    "category": "cs.SE",
+    "summary": "Hash-collision denial of service (HashDoS) exploits the worst-case behavior of hash tables by using colliding keys to increase computational costs and degrade service availability. Existing approaches identify weak hash algorithms or search for inputs that increase execution cost. However, a weak hash does not establish that an attacker controls the table's keys, and a costly execution does not es",
+    "title": "Collisions in Context: Detecting HashDoS Risks in C++ Software",
+    "url": "http://arxiv.org/abs/2612.24145v1"
+  },
+  "2612.24171v1": {
+    "authors": [
+      "Thomas Alexander Voelk",
+      "Frederik Beck",
+      "Thomas Graf",
+      "Stefan Eric Schwarz",
+      "Minh Son Lickefett"
+    ],
+    "category": "cs.SE",
+    "summary": "In interdisciplinary development of cyber-physical systems (CPS), inconsistencies frequently emerge between engineering domains and are often detected only during reviews, causing rising costs and reducing organizational agility. Existing development processes primarily focus on activities and milestones, while consistency is treated as a verification outcome rather than a process-driving element.",
+    "title": "Consistency-Enabled Processes: Developing an Agile Process Kit based on a new Process Paradigm",
+    "url": "http://arxiv.org/abs/2612.24171v1"
+  },
+  "2612.24182v1": {
+    "authors": [
+      "Erik Johannes Husom",
+      "Arda Goknil",
+      "Merve Astekin",
+      "Hui Song"
+    ],
+    "category": "cs.SE",
+    "summary": "Language-model agents are increasingly used for software-engineering tasks that require interacting with external data and tools. Their effectiveness depends not only on the underlying model but also on the agent harness that determines how data are accessed, analyses are performed, and actions are executed. In root cause analysis (RCA) of microservice failures, this raises a key design question: ",
+    "title": "Harness Matters: Code Execution versus Analytical Tools for Agentic Root Cause Analysis",
+    "url": "http://arxiv.org/abs/2612.24182v1"
+  },
+  "2612.24188v1": {
+    "authors": [
+      "Xiaoping Yu",
+      "Jirat Pasuksmit",
+      "Patanamon Thongtanunam",
+      "Minwoo Jeong",
+      "Ming Wu"
+    ],
+    "category": "cs.SE",
+    "summary": "Agentic code review tools can generate review comments at scale, but it remains unclear how often developers act on these comments and whether such responses can be predicted at review time. Using an LLM-based semantic linkage method, we analyze 10,000 review comments from open-source software (OSS) projects and 12,000 comments from Atlassian internal repositories. We find that 32.8%--52.2% of com",
+    "title": "From Open Source to Industry: An Experience Report on Actionability Prediction for Agentic Code Reviews",
+    "url": "http://arxiv.org/abs/2612.24188v1"
+  },
+  "2612.24256v1": {
+    "authors": [
+      "Chao Li",
+      "Jia Chen",
+      "Xiaomin Zhang",
+      "Le Chen",
+      "Daiyuan Yu"
+    ],
+    "category": "cs.SE",
+    "summary": "Two diagnostic agents can identify the same microservice failure after very different amounts of investigation. We study how often an agent reaches a correct diagnosis earlier when it can follow runtime objects across telemetry sources. We use MModel, an implementation informed by UModel's object-centric approach to observability. We compare direct source queries, object-scoped reads, and object-s",
+    "title": "Object-Grounded Evidence Access for LLM-Based Microservice Diagnosis",
+    "url": "http://arxiv.org/abs/2612.24256v1"
+  },
+  "2612.24412v1": {
+    "authors": [
+      "François-René Rideau"
+    ],
+    "category": "cs.SE",
+    "summary": "Orthogonal persistence, migration of running processes across machines and processor architectures, live reoptimization, dynamic software upgrades and security based on fine-grained capabilities---these features have each been separately achieved before through heroic engineering. I argue that a reflective architecture can automatically provide all these features together to every program, thereby",
+    "title": "Creators, Turtles and Puppeteers: Three Axes of Runtime Reflection for Simpler, Safer Computing",
+    "url": "http://arxiv.org/abs/2612.24412v1"
+  },
+  "2612.24509v1": {
+    "authors": [
+      "Murat Karakaya"
+    ],
+    "category": "cs.SE",
+    "summary": "AI-assisted programming can accelerate delivery, but informal \"vibe coding\" with large language models (LLMs) often leads to context loss, architectural drift, and weak traceability. We propose Explicit Context-Driven Development (ECDD), a reusable, artifact-centric methodology that externalizes prompts and project state into version-controlled files. ECDD combines (i) Prompt-Driven AI Governance,",
+    "title": "Explicit Context-Driven Development: From Vibe Coding to Verifiable Workflows in AI-Augmented Software Engineering",
+    "url": "http://arxiv.org/abs/2612.24509v1"
+  },
+  "2612.24511v1": {
+    "authors": [
+      "Zhai Wenjia"
+    ],
+    "category": "cs.SE",
+    "summary": "Less is more. A modern general agent, we argue, owes its reliability not to a stronger model but to \\emph{stronger constraint mechanisms and more restrained design}: one model loop, one tool-dispatch path, default-deny permissions, explicit budgets, durable state, and the discipline to defer---or delete---everything that cannot yet be kept correct. We ground that thesis in a retrospective over the",
+    "title": "Less Is More: Modern General Agent Paradigm",
+    "url": "http://arxiv.org/abs/2612.24511v1"
+  },
+  "2612.24519v1": {
+    "authors": [
+      "Hailong Qu",
+      "Xinzhuo Li",
+      "Feng Wang",
+      "Zhengyang Zhang",
+      "Zhaolin Gu"
+    ],
+    "category": "cs.SE",
+    "summary": "Evaluations of large language models (LLMs) in wind energy have focused primarily on domain knowledge and document retrieval, leaving multistep numerical calculation without a unified closed-book benchmark with independently verifiable results. How attention allocated to numerical conditions specified in an engineering problem evolves over a long reasoning trace also remains unclear. Here, WindBen",
+    "title": "Reasoning Length, Calculation Errors and Condition Dilution on WindBench",
+    "url": "http://arxiv.org/abs/2612.24519v1"
+  },
+  "2612.24719v1": {
+    "authors": [
+      "Heidi Howard",
+      "Chris Jensen",
+      "Amaury Chamayou",
+      "Edward Ashton"
+    ],
+    "category": "cs.SE",
+    "summary": "Distributed systems are notoriously difficult to design and implement correctly because they require careful reasoning about concurrency, partial failures, and asynchronous communication. The Confidential Consortium Framework (CCF), an open-source platform for developing trustworthy and reliable cloud applications, is no exception to these challenges. This paper reports our experience applying sma",
+    "title": "Lean Mean Tracing Machines: Continuous Validation of the Confidential Consortium Framework",
+    "url": "http://arxiv.org/abs/2612.24719v1"
+  },
+  "2612.24852v1": {
+    "authors": [
+      "Ivana Ragusa",
+      "Pasquale Vitale",
+      "Lorenzo Rettori",
+      "Laura Fiorini",
+      "Antonio Ferritto"
+    ],
+    "category": "cs.SE",
+    "summary": "The increasing prevalence of neurodegenerative diseases and the aging population demand innovative solutions for continuous patient monitoring and remote healthcare. This paper presents a FIWARE-based Internet of Robotic Things (IoRT) platform designed to enhance real-time patient monitoring, system interoperability, and data security. The proposed architecture integrates wearable sensors, telepre",
+    "title": "FIWARE-Based Internet of Robotic Things (IoRT) Platform for Secure, Scalable, and Remote Clinical Monitoring of Neurodegenerative Patients",
+    "url": "http://arxiv.org/abs/2612.24852v1"
+  },
+  "2612.24854v1": {
+    "authors": [
+      "Saman Sarker Joy",
+      "Cleo Sarker"
+    ],
+    "category": "cs.SE",
+    "summary": "We test how prompt tone affects code generation and repair on 250 Mostly Basic Python Problems (MBPP). MBPP-SA-Tone gives each task eight phrasings in Bengali, Hindi, Nepali and Urdu. Five models see one example and have up to ten attempts to pass the full test suite. By attempt ten, polite requests led blunt or hostile requests by 1.14 percentage points on average. The politest request led the ru",
+    "title": "Some Rude Prompts Beat Polite Ones After Retries in Multilingual Code Generation and Repair",
+    "url": "http://arxiv.org/abs/2612.24854v1"
+  },
+  "2612.24976v1": {
+    "authors": [
+      "Wei Zhang",
+      "Jian Yang",
+      "Mu Li",
+      "Yuanbo Wang",
+      "Aishan Liu"
+    ],
+    "category": "cs.SE",
+    "summary": "Programmable logic controllers execute deterministic 10 ms scan loops in which persistent state latches carry physical interlocks, retry counters, and safety lockouts across cycles. Evaluating 29 model, post-training, and serving configurations over 1,150 Structured Text tasks and 743,687 native scan cycles uncovers two measurement illusions in executable code benchmarks. First, rigid entry-symbol",
+    "title": "Beyond Stateless Composition: Disentangling Interface Compliance and Stateful Transfer in Cyclic Control Code Generation",
+    "url": "http://arxiv.org/abs/2612.24976v1"
+  }
+}
