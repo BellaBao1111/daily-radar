@@ -1,4 +1,76 @@
 {
+  "Python": [
+    {
+      "created": "2026-12-15",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "name": "walidboulanouar/freefall",
+      "stars": 21270,
+      "url": "https://github.com/walidboulanouar/freefall"
+    },
+    {
+      "created": "2026-12-10",
+      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "name": "51bodila/all-uncensored-ai",
+      "stars": 7198,
+      "url": "https://github.com/51bodila/all-uncensored-ai"
+    },
+    {
+      "created": "2026-12-11",
+      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "name": "ACE-Music/ACE-Music-V1-Flash",
+      "stars": 3487,
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+    },
+    {
+      "created": "2026-12-10",
+      "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+      "name": "RitOnchain/awesome-free-ai-apis",
+      "stars": 3067,
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis"
+    },
+    {
+      "created": "2026-12-11",
+      "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull v",
+      "name": "51bodila/awesome-chatgpt-trading",
+      "stars": 1153,
+      "url": "https://github.com/51bodila/awesome-chatgpt-trading"
+    },
+    {
+      "created": "2026-12-12",
+      "description": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
+      "name": "zhenbai123/GPT-code-video-skills",
+      "stars": 1044,
+      "url": "https://github.com/zhenbai123/GPT-code-video-skills"
+    },
+    {
+      "created": "2026-12-13",
+      "description": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & au",
+      "name": "cayden970207/nb3-pixel-character-craft",
+      "stars": 983,
+      "url": "https://github.com/cayden970207/nb3-pixel-character-craft"
+    },
+    {
+      "created": "2026-12-10",
+      "description": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
+      "name": "O2eg/prompt-and-agent-engineering",
+      "stars": 882,
+      "url": "https://github.com/O2eg/prompt-and-agent-engineering"
+    },
+    {
+      "created": "2026-12-12",
+      "description": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
+      "name": "hejingzhouai/geminidock",
+      "stars": 868,
+      "url": "https://github.com/hejingzhouai/geminidock"
+    },
+    {
+      "created": "2026-12-12",
+      "description": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
+      "name": "Exploit-Garbage/Plumb",
+      "stars": 781,
+      "url": "https://github.com/Exploit-Garbage/Plumb"
+    }
+  ],
   "Zig": [
     {
       "created": "2026-12-11",
