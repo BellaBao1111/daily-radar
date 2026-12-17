@@ -4,10 +4,11 @@ A small bot that keeps a daily log of what is happening in tech: the Hacker News
 front page, fast-rising new GitHub repositories, and fresh arXiv papers. Each run
 picks a random subset of sources, so coverage varies from day to day.
 
-**37** daily digests so far · snapshots: hn 28, github 29, arxiv 31
+**38** daily digests so far · snapshots: hn 28, github 29, arxiv 32
 
 ## Recent digests
 
+- [2026-12-17](digests/2026/2026-12-17.md)
 - [2026-12-16](digests/2026/2026-12-16.md)
 - [2026-12-15](digests/2026/2026-12-15.md)
 - [2026-12-14](digests/2026/2026-12-14.md)
@@ -21,11 +22,10 @@ picks a random subset of sources, so coverage varies from day to day.
 - [2026-12-06](digests/2026/2026-12-06.md)
 - [2026-12-05](digests/2026/2026-12-05.md)
 - [2026-12-04](digests/2026/2026-12-04.md)
-- [2026-12-03](digests/2026/2026-12-03.md)
 
 ## Trending on Hacker News this week
 
-`open` ×11 · `pdf` ×11 · `linux` ×9 · `live` ×8 · `time` ×7 · `memory` ×7 · `code` ×7 · `ios` ×6 · `gemini` ×6 · `source` ×6 · `openai` ×6 · `system` ×6 · `claude` ×6 · `stop` ×6 · `home` ×6
+`pdf` ×9 · `open` ×8 · `time` ×6 · `openai` ×6 · `memory` ×6 · `stop` ×6 · `live` ×6 · `linux` ×6 · `home` ×6 · `just` ×5 · `world` ×5 · `llm` ×5 · `ios` ×5 · `security` ×5 · `gemini` ×5
 
 ## How it works
 
