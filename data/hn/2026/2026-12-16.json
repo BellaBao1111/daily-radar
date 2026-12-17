@@ -1,4 +1,18 @@
 {
+  "50866380": {
+    "author": "Ariarule",
+    "comments": 0,
+    "points": 14,
+    "title": "Typography of Neon Genesis Evangelion (2019)",
+    "url": "https://fontsinuse.com/uses/28760/neon-genesis-evangelion"
+  },
+  "50867238": {
+    "author": "neom",
+    "comments": 15,
+    "points": 71,
+    "title": "One of the Largest Crab Aggregations Ever Recorded [video]",
+    "url": "https://www.youtube.com/watch?v=LrsSWNXLFyc"
+  },
   "50869337": {
     "author": "thunderbong",
     "comments": 13,
@@ -26,6 +40,13 @@
     "points": 131,
     "title": "Myths of Maths: The Golden Ratio",
     "url": "https://plus.maths.org/myths-maths-golden-ratio"
+  },
+  "50873899": {
+    "author": "yeetosaurusrex",
+    "comments": 19,
+    "points": 88,
+    "title": "What Is Entropy? A Measure of Just How Little We Know",
+    "url": "https://www.quantamagazine.org/what-is-entropy-a-measure-of-just-how-little-we-really-know-20241213/"
   },
   "50874149": {
     "author": "vinhnx",
@@ -62,6 +83,13 @@
     "title": "New Number Theory Results",
     "url": "https://johncarlosbaez.wordpress.com/2026/12/13/new-number-theory-results/"
   },
+  "50885457": {
+    "author": "Letterui",
+    "comments": 1,
+    "points": 32,
+    "title": "Rilke in Spain and the Spirit World",
+    "url": "https://publicdomainreview.org/essay/rilke-in-spain-and-the-spirit-world/"
+  },
   "50887950": {
     "author": "rbanffy",
     "comments": 2,
@@ -69,12 +97,26 @@
     "title": "WD TrackFlex switches between conventional and shingled capacity levels",
     "url": "https://www.blocksandfiles.com/disk/2026/12/08/wd-trackflex-switches-between-conventional-and-shingled-capacity-levels/5315256"
   },
+  "50890124": {
+    "author": "lawn",
+    "comments": 42,
+    "points": 86,
+    "title": "Pixel Art for an Incompetent Artist",
+    "url": "https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/"
+  },
   "50897442": {
     "author": "xavdid",
     "comments": 23,
     "points": 99,
     "title": "Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier",
     "url": "https://a.wholelottanothing.org/neither-snow-nor-rain-nor-heat-nor-gloom-of-night-becoming-a-mail-carrier/"
+  },
+  "50900902": {
+    "author": "kev009",
+    "comments": 7,
+    "points": 42,
+    "title": "FreeBSD 15.2 Release",
+    "url": "https://www.freebsd.org/releases/15.2R/relnotes/"
   },
   "50905666": {
     "author": "technics256",
@@ -232,15 +274,15 @@
   },
   "50920167": {
     "author": "frizlab",
-    "comments": 171,
-    "points": 385,
+    "comments": 221,
+    "points": 465,
     "title": "Micron and Apple expand partnership with American-made memory",
     "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
   },
   "50920909": {
     "author": "alfanick",
-    "comments": 101,
-    "points": 374,
+    "comments": 121,
+    "points": 494,
     "title": "Opensky – Open-source alternative to OpenAI Skydive",
     "url": "https://github.com/saadkamal/opensky"
   },
@@ -253,15 +295,15 @@
   },
   "50921498": {
     "author": "skimberk1",
-    "comments": 10,
-    "points": 42,
+    "comments": 62,
+    "points": 181,
     "title": "What's using all my System Data on iOS?",
     "url": "https://sebastian.io/blog/tracking-ios-storage-system-data"
   },
   "50921547": {
     "author": "acossta",
-    "comments": 287,
-    "points": 596,
+    "comments": 313,
+    "points": 686,
     "title": "Gemini Titanium",
     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
   },
@@ -274,15 +316,15 @@
   },
   "50921788": {
     "author": "deroe",
-    "comments": 284,
-    "points": 364,
+    "comments": 359,
+    "points": 487,
     "title": "Allstate has been attacked almost continuously by AI tools",
     "url": "https://www.allstate.com/serviceupdate"
   },
   "50921804": {
     "author": "eigenBasis",
-    "comments": 122,
-    "points": 304,
+    "comments": 199,
+    "points": 464,
     "title": "AI undermines decades of research on effective problem solving",
     "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/"
   },
@@ -309,15 +351,15 @@
   },
   "50923985": {
     "author": "wondersky",
-    "comments": 53,
-    "points": 185,
+    "comments": 85,
+    "points": 334,
     "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
     "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/"
   },
   "50924202": {
     "author": "jarboot",
-    "comments": 385,
-    "points": 1718,
+    "comments": 712,
+    "points": 2886,
     "title": "The end of Anna's Archive",
     "url": "https://annas-archive.gl/"
   },
@@ -330,15 +372,15 @@
   },
   "50924467": {
     "author": "throwway262515",
-    "comments": 50,
-    "points": 106,
+    "comments": 109,
+    "points": 152,
     "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
     "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html"
   },
   "50924548": {
     "author": "MrFinch",
-    "comments": 64,
-    "points": 224,
+    "comments": 120,
+    "points": 422,
     "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
     "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/"
   },
@@ -351,29 +393,36 @@
   },
   "50925118": {
     "author": "marmight",
-    "comments": 19,
-    "points": 92,
+    "comments": 80,
+    "points": 165,
     "title": "Xorg-Server 26.1.0",
     "url": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html"
   },
+  "50925121": {
+    "author": "xd",
+    "comments": 135,
+    "points": 222,
+    "title": "Upcoming Critical PHP Security Release",
+    "url": "https://www.php.net/archive/2026.php"
+  },
   "50925154": {
     "author": "todsacerdoti",
-    "comments": 125,
-    "points": 397,
-    "title": "Own Your Phone Initiative",
+    "comments": 279,
+    "points": 1029,
+    "title": "Own Your Phone",
     "url": "https://www.ownyourphone.org/"
   },
   "50925298": {
     "author": "acossta",
-    "comments": 62,
-    "points": 159,
+    "comments": 112,
+    "points": 287,
     "title": "Gemini Live 1 and Gemini Live Duplex 1",
     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
   },
   "50925648": {
     "author": "nthypes",
-    "comments": 21,
-    "points": 62,
+    "comments": 77,
+    "points": 176,
     "title": "Muse Ember 1.1",
     "url": "https://dev.meta.ai/models/muse-ember"
   },
@@ -383,5 +432,68 @@
     "points": 17,
     "title": "OpenCode – Degraded Performance",
     "url": "https://opencode.ai/status/"
+  },
+  "50926931": {
+    "author": "sdko",
+    "comments": 48,
+    "points": 337,
+    "title": "Windscribe Is Leaving Canada",
+    "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/"
+  },
+  "50927560": {
+    "author": "pmandelstein",
+    "comments": 55,
+    "points": 254,
+    "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+    "url": "https://wisdomtable.ai/"
+  },
+  "50927980": {
+    "author": "slopinthebag",
+    "comments": 479,
+    "points": 1210,
+    "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+    "url": "https://news.ycombinator.com/item?id=50927980"
+  },
+  "50927987": {
+    "author": "caminanteblanco",
+    "comments": 7,
+    "points": 68,
+    "title": "CU scientists discover first new land mammal from the US in 8 decades",
+    "url": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades"
+  },
+  "50928210": {
+    "author": "MarcScott",
+    "comments": 116,
+    "points": 320,
+    "title": "Linux privilege escalation on every kernel from v4.20",
+    "url": "https://seclists.org/oss-sec/2026/q4/1214"
+  },
+  "50928992": {
+    "author": "wondersky",
+    "comments": 23,
+    "points": 140,
+    "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+    "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x"
+  },
+  "50929378": {
+    "author": "zeristor",
+    "comments": 18,
+    "points": 63,
+    "title": "A woman buried in France 23k years ago carried Siberian DNA",
+    "url": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635"
+  },
+  "50930674": {
+    "author": "sega_sai",
+    "comments": 180,
+    "points": 217,
+    "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+    "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/"
+  },
+  "50931374": {
+    "author": "standingpad",
+    "comments": 3,
+    "points": 27,
+    "title": "Reflections on Xkcd's \"Internet Friends\"",
+    "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/"
   }
 }
