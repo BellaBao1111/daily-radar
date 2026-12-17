@@ -352,5 +352,335 @@
     "summary": "Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and interactions with similar objects, since a mistaken association can persist across many frames. We present a training-free agentic framework that equips a multimodal large language model with tools to ",
     "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
     "url": "http://arxiv.org/abs/2612.25148v1"
+  },
+  "2612.27006v1": {
+    "authors": [
+      "Simin Huo",
+      "Ning Li"
+    ],
+    "category": "cs.LG",
+    "summary": "Modern SO(3)- and SE(3)-equivariant graph neural networks compute high-order spherical-tensor features ($l \\ge 2$) in hidden layers, yet rigid-pose decoders on globally pooled descriptors typically project onto first-order vectors ($l=1$ Kabsch/SVD or 6D Gram-Schmidt). We analyze this interface via the second-order rotation Gram matrix $M_{ab}(v^{(l)}) = (L_a v^{(l)})^\\top (L_b v^{(l)})$ of real S",
+    "title": "Multi-Order SO(3) Rotation Gram Geometry and Differentiable Riemannian Gauss-Newton Decoding for 3D Molecular Alignment and Ligand Overlay",
+    "url": "http://arxiv.org/abs/2612.27006v1"
+  },
+  "2612.27035v1": {
+    "authors": [
+      "Walther Litteri",
+      "Massimiliano Vasile"
+    ],
+    "category": "cs.LG",
+    "summary": "This work advances the field of Generative Astrodynamics by extending generative modeling to the problem of angles-only orbit determination in the cislunar environment. The estimation problem is expressed as conditional density estimation, whereby the probability distribution of the target state is inferred from short observation tracklets. A geometry-informed representation of the target state is",
+    "title": "A Generative Framework for Angles-only Cislunar Orbit Determination",
+    "url": "http://arxiv.org/abs/2612.27035v1"
+  },
+  "2612.27039v1": {
+    "authors": [
+      "Abhishek Tyagi",
+      "Bharadwaj Veeravalli",
+      "Xuanyao Fong"
+    ],
+    "category": "cs.LG",
+    "summary": "Mixture-of-Experts (MoE) models reduce inference computation through sparse expert activation, but loading expert weights remains a performance bottleneck. Small expert footprints and predictable routing create an opportunity to prefetch weights into on-chip caches before execution. Yet existing software prefetching primarily targets CPU-GPU transfers, leaving this on-chip opportunity under-exploi",
+    "title": "ExpertFetch: An Autonomous Engine for Predictive Prefetching and Deterministic Caching in LLMs",
+    "url": "http://arxiv.org/abs/2612.27039v1"
+  },
+  "2612.27042v1": {
+    "authors": [
+      "Andr{é}a Joly",
+      "Ana Luiza Girio Berlingieri",
+      "Leonardo S. Cardoso"
+    ],
+    "category": "cs.LG",
+    "summary": "Receiver oversampling increases the number of \\ac{IQ} samples within a fixed observation interval. We compare a Transformer and a bidirectional Mamba for \\ac{AMC} using paired \\ac{OTA} recordings collected over four days. At sampling rates from 0.5 to 20~MS/s, Mamba achieves 56.9--58.4\\% test accuracy, while Transformer accuracy ranges from 46.0\\% to 53.7\\%. Inference benchmarks cover sequence len",
+    "title": "Sampling Rate Scaling in Automatic Modulation Classification",
+    "url": "http://arxiv.org/abs/2612.27042v1"
+  },
+  "2612.27053v1": {
+    "authors": [
+      "Laurent Orseau",
+      "Marcus Hutter",
+      "Levi H. S. Lelis"
+    ],
+    "category": "cs.LG",
+    "summary": "In the bootstrap search-and-learn setting, an algorithm must learn to solve a set of unsolved problems using a search procedure guided by learnt policies or heuristics. In this setting, Levin Tree Search (LTS) has proved effective on challenging combinatorial domains such as Rubik's Cube, Sokoban, and the Sliding Tile Puzzle (STP). We propose $\\sqrt{\\mathrm{LTS}}$ (\"root LTS\"), a best-first tree s",
+    "title": "Search-and-Learn Faster by Rerooting Levin Tree Search",
+    "url": "http://arxiv.org/abs/2612.27053v1"
+  },
+  "2612.27067v1": {
+    "authors": [
+      "Peter Sushko",
+      "Guang Yang",
+      "Mingqian Zheng",
+      "Shakti Senthil",
+      "Zixian Ma"
+    ],
+    "category": "cs.LG",
+    "summary": "Web agents automate complex online workflows by directly operating a web browser. The strongest agents today are built on proprietary models behind closed APIs, and the few open alternatives do not release the full details of their training procedures, leaving practitioners without a clear picture of what drives performance. To address this gap, we present MolmoWeb2, a family of fully open visual ",
+    "title": "MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning",
+    "url": "http://arxiv.org/abs/2612.27067v1"
+  },
+  "2612.27085v1": {
+    "authors": [
+      "Dai Ba Nguyen",
+      "Tin Van Huynh",
+      "Kiet Van Nguyen",
+      "Ngan Luu-Thuy Nguyen"
+    ],
+    "category": "cs.AI",
+    "summary": "Question answering systems increasingly cite the passages they read, yet few resources can check whether each statement is supported by the sentences it cites, and none exists for Vietnamese. We present ViOMuRe, to the best of our knowledge the first Vietnamese benchmark for citation-grounded question answering over multiple documents. It pairs every answerable question with sentence-level gold ev",
+    "title": "Do Language Models Cite What They Say? Evidence from ViOMuRe, a Vietnamese Benchmark for Citation-Grounded Question Answering",
+    "url": "http://arxiv.org/abs/2612.27085v1"
+  },
+  "2612.27086v1": {
+    "authors": [
+      "Qizhen Lan",
+      "Hang Zhang",
+      "Xiangchen Guan",
+      "Jingwei Duan",
+      "Yao Zhao"
+    ],
+    "category": "cs.AI",
+    "summary": "Radiologists read brain MRIs through a sequence of visual judgments across patient visits and synthesize their findings into a written report. However, existing vision-language model (VLM) benchmarks only ask isolated questions on preselected 2D slices, while medical agent benchmarks restrict brain tasks to tumor cohorts and omit written reports. To bridge these gaps, we introduce BrainTRACE v2, t",
+    "title": "BrainTRACE v2: Benchmarking Vision-Language Models and Tool-Using Agents on Multi-Disease, Longitudinal Brain MRI",
+    "url": "http://arxiv.org/abs/2612.27086v1"
+  },
+  "2612.27088v1": {
+    "authors": [
+      "Yanzhao Wu",
+      "Raju Rangaswami"
+    ],
+    "category": "cs.AI",
+    "summary": "Storage systems traditionally expose structured APIs with explicitly defined operation semantics. As generative AI (GenAI) increasingly mediates user interactions, users implicitly rely on natural language requests to store and manage information. However, systematic studies are lacking on whether natural language requests convey precise storage semantics and whether they can be executed correctly",
+    "title": "Exploring Natural Language Interfaces for Storage Systems",
+    "url": "http://arxiv.org/abs/2612.27088v1"
+  },
+  "2612.27093v1": {
+    "authors": [
+      "Andrew T. Cadotte"
+    ],
+    "category": "cs.AI",
+    "summary": "Every descendant of self-replicating artificial intelligence can inherit a successful method of defeating a defense. Reports of an AI-discovered weakness in elliptic-curve cryptography illustrate this risk, although the weakness remains unconfirmed. We calculate the cost of three defenses that require no computational hardness. If every program execution requires a separate, single-use approval fr",
+    "title": "When Encryption Falls: Information-Theoretic Containment of Self-Replicating AI",
+    "url": "http://arxiv.org/abs/2612.27093v1"
+  },
+  "2612.27096v1": {
+    "authors": [
+      "Giovanni Dettori",
+      "Matteo Boffa",
+      "Danilo Giordano",
+      "Marco Mellia",
+      "Than Bui Minh"
+    ],
+    "category": "cs.AI",
+    "summary": "Single-target benchmarks offer limited insight into how LLM-based penetration testing agents combine exploration and exploitation across hosts. We present CyberMaze, a framework that automatically converts existing vulnerable environments into reusable capture-the-flag (CTF) challenges. It assembles them into multi-host scenarios with configurable topologies and access dependencies and collects ex",
+    "title": "CyberMaze: Automatically Crafting Multi-Host CTF Scenarios for AI Agents",
+    "url": "http://arxiv.org/abs/2612.27096v1"
+  },
+  "2612.27098v1": {
+    "authors": [
+      "Qize Yu",
+      "Ziteng Cui",
+      "Yue Chen",
+      "Alex You",
+      "Haojun Zhang"
+    ],
+    "category": "cs.LG",
+    "summary": "Bridging modalities matters. It determines how a large language model (LLM) perceives, reasons over, and acts upon continuous sensory streams without sacrificing post-trained intelligence. Yet prevailing designs either force the LLM to swallow raw tokens via brute-force alignment that degrades reasoning, or chain frozen models through discrete text harnesses that strip paralinguistic cues, sever g",
+    "title": "Skydive Duo: Bridge, Don't Swallow -- A Differentiable Latent Harness for Frozen-LM Multimodality and Full-Duplex Speech",
+    "url": "http://arxiv.org/abs/2612.27098v1"
+  },
+  "2612.27099v1": {
+    "authors": [
+      "Davis Marc Vigneault",
+      "Nina Maria Kerschbaumer",
+      "Charles Sillett",
+      "Gabriel Mistelbauer",
+      "Veit Sandfort"
+    ],
+    "category": "cs.AI",
+    "summary": "Registration with implicit neural representations (INRs) has been extended from image pairs to image sequences; one such extension, Temporal-IDIR, conditions a single displacement-field network on time. However, its network is large (five hidden layers of 512 units) and slow to optimize, and the contributions of its design features have not been systematically investigated. We build Fast Temporal-",
+    "title": "Fast 4D Image Registration with Time-Conditioned Implicit Neural Representations",
+    "url": "http://arxiv.org/abs/2612.27099v1"
+  },
+  "2612.27110v1": {
+    "authors": [
+      "Gabriel D{í}az Ramos",
+      "Debshila Basu Mallick",
+      "Lorenzo Luzi",
+      "Richard G. Baraniuk"
+    ],
+    "category": "cs.LG",
+    "summary": "Synthesizing tabular data sets with structured columns (numerical and categorical) alongside free-text columns (unconstrained-length text) presents challenges in fidelity, privacy, and computational and monetary cost. Privacy risks often restrict sharing or analysis of such data. Existing large language model (LLM)-based approaches do not resolve these risks, exposing sensitive records during trai",
+    "title": "NIFTSy: Combining Private Tabular Synthesis with Context-Aware Language Model-Generated Tex",
+    "url": "http://arxiv.org/abs/2612.27110v1"
+  },
+  "2612.27113v1": {
+    "authors": [
+      "Jing Wang",
+      "Jie Shen",
+      "Sayantan Kumar",
+      "Misaki Matsuura",
+      "Jeremy C. Weiss"
+    ],
+    "category": "cs.LG",
+    "summary": "Many high-stakes prediction problems produce an output that is not a single number but a trajectory, such as the recovery curve of a patient, the movement of the stock market, or the progression of the solar cycle. The measured features arrive in groups, are noisy, and contain only a few signals that actually drive the trajectory. To this end, we propose TRACE (TRajectory-Aligned Coupled Encoder),",
+    "title": "Feature Selection for Trajectory Inference",
+    "url": "http://arxiv.org/abs/2612.27113v1"
+  },
+  "2612.27114v1": {
+    "authors": [
+      "Chengtai Li",
+      "Huiwen Chen",
+      "Jianfeng Ren",
+      "Ruibin Bai",
+      "Yitian Zhao"
+    ],
+    "category": "cs.AI",
+    "summary": "Prevailing Abstract Visual Reasoning (AVR) benchmarks rely on single-step dependencies, often reducing to superficial pattern matching. To address this, we introduce Chain-of-Abstract Visual Reasoning (CAVR), a new benchmark structuring AVR problems into interdependent chains requiring rule propagation across steps, including masked suffixes without ground-truth. Correspondingly, we propose Chain-",
+    "title": "CARI: Chain-Aware Recursive Induction Towards Coherent Multi-Step Visual Reasoning",
+    "url": "http://arxiv.org/abs/2612.27114v1"
+  },
+  "2612.27115v1": {
+    "authors": [
+      "Xinkun Wang",
+      "Linjie Li",
+      "Jiawei Gu",
+      "Ranjay Krishna"
+    ],
+    "category": "cs.AI",
+    "summary": "Visual reasoning often benefits from intermediate visual steps. Multimodal models can obtain them through one of two routes: generating images themselves (visual imagination) or calling external programs that return images (visual tool use). However, existing visual reasoning models typically rely on a single route, which has two drawbacks. No route works best across all tasks, and a model cannot ",
+    "title": "Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning",
+    "url": "http://arxiv.org/abs/2612.27115v1"
+  },
+  "2612.27143v1": {
+    "authors": [
+      "Mauricio Gonzalez-Soto"
+    ],
+    "category": "cs.AI",
+    "summary": "In Bayesian nonparametric inference, an agent may choose a prior over causal graphs on the grounds of symmetry and full support without having considered what probabilities she wishes to assign to particular causal claims. To what extent are these probabilities already determined by such requirements? In this work we consider an agent who is able to decide which variables to measure from a countab",
+    "title": "Prior Beliefs about Causal Structure: On the Consequences of Assuming Exchangeability",
+    "url": "http://arxiv.org/abs/2612.27143v1"
+  },
+  "2612.27149v1": {
+    "authors": [
+      "Jing Wang",
+      "Jie Shen",
+      "Amar Sra",
+      "Yiming Luo",
+      "Qiaomin Xie"
+    ],
+    "category": "cs.LG",
+    "summary": "Medical researchers rely heavily on case reports for tracking rare diseases. These documents are the richest resources for applications such as finding early drug side effects, yet manual annotation of free-text reports is too expensive for large-scale statistical analysis. While LLMs can scale this process up, they make imperfect classifications that bias the final count. In this work, we treat L",
+    "title": "Prediction-Powered Corpus Mining: Coverage-Valid Statistics from Scarce Labels",
+    "url": "http://arxiv.org/abs/2612.27149v1"
+  },
+  "2612.27189v1": {
+    "authors": [
+      "Renjitha Kulavil",
+      "Hari Prasad"
+    ],
+    "category": "cs.LG",
+    "summary": "Conformal prediction is increasingly used to quantify uncertainty in language models. Its reliability, however, can be compromised when examples used for calibration have already been encountered during fine-tuning. The extent to which such exposure affects prediction coverage remains poorly understood. We investigate this problem through controlled experiments across 48 fine-tuned checkpoints spa",
+    "title": "Conformal Prediction Under Calibration Data Leakage in Language Models",
+    "url": "http://arxiv.org/abs/2612.27189v1"
+  },
+  "2612.27198v1": {
+    "authors": [
+      "Tom Hickling",
+      "Justin Sirignano",
+      "Jonathan MacArt"
+    ],
+    "category": "cs.LG",
+    "summary": "This paper works towards addressing two challenges in large-eddy simulation (LES) subgrid-scale (SGS) modeling: (i) how to scale machine learning (ML) SGS models to high Reynolds numbers when generating direct numerical simulation (DNS) training data is computationally intractable, and (ii) how to stabilize dynamic SGS models without \\emph{ad hoc} clipping or averaging. We propose online Germano l",
+    "title": "Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity",
+    "url": "http://arxiv.org/abs/2612.27198v1"
+  },
+  "2612.27211v1": {
+    "authors": [
+      "Ruirong Huang",
+      "Zhe Ou",
+      "Jienan Chen",
+      "Zihan Wang",
+      "Renjie Zhao"
+    ],
+    "category": "cs.AI",
+    "summary": "AI agents can design circuit boards, but they have no unit tests to check their own edits. Design-rule checks cover only the fabricator's geometry rules, not the limits in each part's datasheet, so violations of those limits surface weeks later on a built board. We present PCBUnit, a harness that gives circuit boards unit tests. Our key observation is that the test oracle is already written in dat",
+    "title": "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design",
+    "url": "http://arxiv.org/abs/2612.27211v1"
+  },
+  "2612.27214v1": {
+    "authors": [
+      "Mantas Mazeika",
+      "Addison J. Wu",
+      "Richard Ren",
+      "Matei Anghel",
+      "Zhengyang Shan"
+    ],
+    "category": "cs.LG",
+    "summary": "Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with catastrophic consequences. As AIs take on more research and development, consequential choices inside AI companies shift from human researchers to these agents, yet little is known about what risks t",
+    "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
+    "url": "http://arxiv.org/abs/2612.27214v1"
+  },
+  "2612.27215v1": {
+    "authors": [
+      "Chao Liu",
+      "Ying Shen",
+      "Shaowei Liu",
+      "Julius Berner",
+      "Amirmojtaba Sabour"
+    ],
+    "category": "cs.LG",
+    "summary": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context requirements over long time horizons. While existing methods try to mitigate error accumulation by matching the distribution of a pretrained teacher",
+    "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
+    "url": "http://arxiv.org/abs/2612.27215v1"
+  },
+  "2612.27220v1": {
+    "authors": [
+      "Or Tal",
+      "Yossi Adi"
+    ],
+    "category": "cs.LG",
+    "summary": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a four-stem convention: drums, bass, vocals and a residual other that absorbs every other instrument. In this work, we introduce DeFormer, a music source separation ",
+    "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+    "url": "http://arxiv.org/abs/2612.27220v1"
+  },
+  "2612.27226v1": {
+    "authors": [
+      "Tingyi Yang",
+      "Yinghua Zhou",
+      "Hao Gu",
+      "Hao Dong",
+      "Maulik Bhatt"
+    ],
+    "category": "cs.AI",
+    "summary": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting, the current observation alone is insufficient, and only a task-dependent part of history is useful. Existing memory policies typically process the full history",
+    "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
+    "url": "http://arxiv.org/abs/2612.27226v1"
+  },
+  "2612.27227v1": {
+    "authors": [
+      "Akshat Gupta",
+      "Alexander Lu",
+      "Janice May Lin",
+      "Marquita Ellis",
+      "Leshem Choshen"
+    ],
+    "category": "cs.AI",
+    "summary": "Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution while the weights stay fixed. We instead do the reverse: we perturb the weights of a model, in effect drawing an entire model from a distribution of models centered around the original, and always pick its",
+    "title": "Sampling a Language Model by Perturbing Its Weights",
+    "url": "http://arxiv.org/abs/2612.27227v1"
+  },
+  "2612.27231v1": {
+    "authors": [
+      "Shilong Zhang",
+      "Shoufa Chen",
+      "Yatai Ji",
+      "Hui Ding",
+      "Wei Peng"
+    ],
+    "category": "cs.AI",
+    "summary": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue that improving the representations of noisy latents is the key to pushing the reconstruction-diffusability frontier. Gu",
+    "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
+    "url": "http://arxiv.org/abs/2612.27231v1"
   }
 }
