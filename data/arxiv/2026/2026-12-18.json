@@ -1,0 +1,339 @@
+{
+  "2612.27967v1": {
+    "authors": [
+      "Minsol Michelle Kim",
+      "Chelsea E. Boccagno",
+      "Navya Tiwari",
+      "Chenyu Zhang",
+      "Paul Pu Liang"
+    ],
+    "category": "cs.HC",
+    "summary": "Beyond improving AI's ability to model and predict users, can we help people better anticipate the outcomes of their own choices? We explore human self-prediction as an explicit design and evaluation target for personalized AI. We present FoodBody, a mobile app supporting repeated prediction-experience-reflection practice, with agents drawing on personal histories to resurface past experiences (Re",
+    "title": "FoodBody: Exploring Multidimensional Human Self-Prediction with Personalized AI Agents in Everyday Eating Decisions",
+    "url": "http://arxiv.org/abs/2612.27967v1"
+  },
+  "2612.27976v1": {
+    "authors": [
+      "Sarthak Antal",
+      "Ayan Biswas"
+    ],
+    "category": "cs.HC",
+    "summary": "Continuous seizure detection needs one decision per second from multichannel EEG, so data movement and duty cycle matter as much as arithmetic throughput. We present NeuroEdge SoC, a MicroBlaze-based system on a Spartan-7 XC7S50 (Real Digital Urbana board) that runs a 17,814-parameter squeeze-and-excitation CNN on 18-channel EEG, and use it to characterize how the hardware/software (HW/SW) boundar",
+    "title": "NeuroEdge SoC: Characterizing Latency--Resource Trade-offs of HW/SW Partitioning in a CNN-Based EEG Seizure Detector",
+    "url": "http://arxiv.org/abs/2612.27976v1"
+  },
+  "2612.28067v1": {
+    "authors": [
+      "Jinyu Cai",
+      "Xinling Du",
+      "Guang Yang",
+      "Liu Yang",
+      "Lijie Yao"
+    ],
+    "category": "cs.HC",
+    "summary": "We implemented EduAgent, an educational agent that teaches Python to beginners and supports their self-directed learning, and conducted a pilot study to explore learners' interaction experiences and identify improvements needed for the current prototype. Teaching large-scale programming courses with 700+ students is challenging, as teaching staff cannot answer every question immediately. AI agents",
+    "title": "EduAgent: A Visual Feedback Agent for Teaching Python to Novices",
+    "url": "http://arxiv.org/abs/2612.28067v1"
+  },
+  "2612.28102v1": {
+    "authors": [
+      "Haiqi Shen",
+      "Wensi Jiang",
+      "Zexuan Liu",
+      "Mengyi Wei",
+      "Yaoyao Qian"
+    ],
+    "category": "cs.HC",
+    "summary": "This study examines how trolling operates as a communicative practice on Chinese social media, using 60,823 comments collected from Xiaohongshu. We combine prompt-engineered classification with large language models and qualitative thematic coding to ask what trolling attacks, why it is mounted, and how it is phrased. The analysis identifies 1,466 trolling comments and develops a topic-motivation-",
+    "title": "\"Some Peers Simply Cannot Stand Seeing Others Do Well\": Trolling, Social Comparison, and the Anatomy of Digital Hostility on Chinese Social Media",
+    "url": "http://arxiv.org/abs/2612.28102v1"
+  },
+  "2612.28180v1": {
+    "authors": [
+      "Bertram Taetz",
+      "Janki Dodiya",
+      "Armin Grasnick",
+      "Gabriele Bleser-Taetz"
+    ],
+    "category": "cs.HC",
+    "summary": "Virtual agents in Extended Reality (XR) increasingly need to interpret human movement, respond to language and scene context, and produce embodied actions under real-time and computational constraints. This paper presents IMA-XR, a conceptual architecture and research agenda for interactive motion agents based on Small Foundation Models (SFMs) and continual personalization. Building on an initial ",
+    "title": "IMA-XR: A Modular Architecture for Lifelong-Learning Motion Agents in XR",
+    "url": "http://arxiv.org/abs/2612.28180v1"
+  },
+  "2612.28355v1": {
+    "authors": [
+      "Wajdi Zaghouani",
+      "Md. Rafiul Biswas",
+      "Abir Sidilemine",
+      "Mabrouka Bessghaier"
+    ],
+    "category": "cs.HC",
+    "summary": "A typical text classification study moves through several tools: a corpus is chosen and described in one, labelled in a second, modelled in a third and written up in a fourth. Each hand-over is a chance for a silent error, such as a prediction file joined to the wrong labels, a table that predates a label correction, or Arabic text that was normalised on the way. MARSAD is a multilingual web workb",
+    "title": "MARSAD: A Multilingual NLP Workbench for Traceable and Reproducible Research",
+    "url": "http://arxiv.org/abs/2612.28355v1"
+  },
+  "2612.28512v1": {
+    "authors": [
+      "Victoria Vziatysheva"
+    ],
+    "category": "cs.HC",
+    "summary": "Used by millions of people worldwide, AI chatbots are becoming a major source of information on a range of issues, including politics. However, with their extensive personalization and sensitivity to feedback, AI chatbots have the potential to amplify politically motivated reasoning, which occurs when individuals interpret new information in line with their ideology. Yet, little research has been ",
+    "title": "Is this chatbot trustworthy? How motivated reasoning and attitudes towards AI affect perceptions of AI-attributed information about politics",
+    "url": "http://arxiv.org/abs/2612.28512v1"
+  },
+  "2612.28679v1": {
+    "authors": [
+      "Xiao Zhang",
+      "Qianru Meng",
+      "Huiyuan Lai"
+    ],
+    "category": "cs.HC",
+    "summary": "A designed world, however beautiful, is still a script. Open-world games have mastered immersion through narrative, art, and music, yet their inhabitants remain bounded by authored conversations and relationship branches. Game players want more: randomness, free conversation and dynamic relationships. Large language models have begun to loosen the script, but between a model that talks and a chara",
+    "title": "The Non-Player Character Bank",
+    "url": "http://arxiv.org/abs/2612.28679v1"
+  },
+  "2612.28886v1": {
+    "authors": [
+      "Jina Lee",
+      "Young-In Song",
+      "Jung Ah Park",
+      "Hee-Cheol Seo",
+      "Tetsuya Sakai"
+    ],
+    "category": "cs.HC",
+    "summary": "AI-generated summaries placed above the organic results, such as NAVER's AI Briefing (AIB), let searchers find an answer without clicking. As a result, a satisfied searcher and one who gave up can leave the same trace in the log, and click-based measures of satisfaction become unreliable. We study session-level satisfaction on NAVER through a user study in which participants recorded 1,523 search ",
+    "title": "User Satisfaction Prediction in the Era of AI-Generated Summaries at NAVER",
+    "url": "http://arxiv.org/abs/2612.28886v1"
+  },
+  "2612.28889v1": {
+    "authors": [
+      "Dimitrios Chiotis",
+      "Matina Trachana"
+    ],
+    "category": "cs.HC",
+    "summary": "Generative artificial intelligence (GenAI) offers opportunities to support educators in developing digital teaching materials, but converting handwritten mathematical notes into lecture presentations requires human review. This paper investigates a human-AI workflow for producing LaTeX Beamer presentations across six lectures comprising 18 hours of teaching material. A retrospective case study exa",
+    "title": "An Empirical Case Study of Human-AI Workflow in Mathematics Lecture Preparation",
+    "url": "http://arxiv.org/abs/2612.28889v1"
+  },
+  "2612.28948v1": {
+    "authors": [
+      "Shihao Xu",
+      "Mingcong Zuo",
+      "Xinying Zhang",
+      "Zhenlin Zhang",
+      "Jiani Cheng"
+    ],
+    "category": "cs.HC",
+    "summary": "Large language models (LLMs) are increasingly deployed for mental-health support. Most existing benchmarks, however, focus on single-session dialogues, static reconstructions, or text-only interactions, falling short of evaluating therapeutic continuity across a full course of care. We introduce Omni-PsyBench, a Chinese-language benchmark for evaluating both text and speech language models in simu",
+    "title": "Omni-PsyBench: Benchmarking Counseling Competence of Text and Speech Language Models over Multi-Session Counseling",
+    "url": "http://arxiv.org/abs/2612.28948v1"
+  },
+  "2612.29059v1": {
+    "authors": [
+      "Supriya Khadka",
+      "Dhiman Goswami",
+      "Sanchari Das"
+    ],
+    "category": "cs.HC",
+    "summary": "Digital systems continue to govern accounts, devices, data, and recovery channels after the account holder dies, even though security and privacy mechanisms are usually designed around a user who can authenticate, consent, recover access, object, or clarify intent. We introduce post-user security to describe the security and privacy problems that emerge when digital systems continue operating afte",
+    "title": "The User Is Gone, the System Remains: Post-User Security and Digital Governance After Death",
+    "url": "http://arxiv.org/abs/2612.29059v1"
+  },
+  "2612.29118v1": {
+    "authors": [
+      "Yurii Laba",
+      "Kyrylo Yemets",
+      "Viktor Zozulia",
+      "Yana Kurliak",
+      "Mariya Hirna"
+    ],
+    "category": "cs.HC",
+    "summary": "Personalized desktop agents must transform continuous, multimodal traces of user activity into a memory that contains enough useful information for retrieval while remaining compact over time. However, it remains unclear which observation modalities capture the most useful user knowledge, how complementary those modalities are, and how repeated observations should be consolidated without losing me",
+    "title": "Quantifying Modality Contribution in Continuous User Memory",
+    "url": "http://arxiv.org/abs/2612.29118v1"
+  },
+  "2612.29127v1": {
+    "authors": [
+      "Samuel Thio",
+      "David Tang",
+      "Gordon Forbes",
+      "James Roberts",
+      "Joseph Mayhew"
+    ],
+    "category": "cs.HC",
+    "summary": "Objective: To evaluate the effect of an artificial intelligence (AI) assistant that retrieves national and local guidelines, compared with manual search of the same guidelines, on the speed, accuracy and safety of doctors' answers to clinical questions. Design: Randomised, counterbalanced crossover study using written clinical vignettes. Setting: Online, United Kingdom, August to November 2026. Pa",
+    "title": "Artificial intelligence assistant versus manual search of national and local clinical guidelines by doctors (Clinical Arena): randomised crossover study",
+    "url": "http://arxiv.org/abs/2612.29127v1"
+  },
+  "2612.29373v1": {
+    "authors": [
+      "Xiyuan Wei",
+      "Siqi Guo",
+      "Fahim Ahmed Zaman",
+      "Yuyi Chen",
+      "Xiaodong Wu"
+    ],
+    "category": "cs.LG",
+    "summary": "Echocardiography is central to assessing cardiac structure and function. Large collections of clinical echocardiograms enable the development of foundation models through self-supervised learning. However, learning representations that capture both clinically meaningful structural features and myocardial motion remains challenging because these complementary aspects require modeling distinct spati",
+    "title": "CARDIO: An Echocardiography Foundation Model through Decoupled Self-supervised Learning of Cardiac Structure and Motion",
+    "url": "http://arxiv.org/abs/2612.29373v1"
+  },
+  "2612.29375v1": {
+    "authors": [
+      "Elie Aljalbout",
+      "Moritz Reuss",
+      "Alperen Degirmenci",
+      "Jenai Xuning Yang",
+      "Yashraj Narang"
+    ],
+    "category": "cs.LG",
+    "summary": "World action models (WAMs) jointly predict future video and actions, typically building on pretrained language-conditioned video models to yield generalist robot policies. Because WAMs are expensive to train, their numerous design choices remain largely under-studied, and new models often inherit them from prior work. We perform a large-scale study of WAMs, training over 200 policies and running o",
+    "title": "WAMology: What Matters in World Action Modeling",
+    "url": "http://arxiv.org/abs/2612.29375v1"
+  },
+  "2612.29385v1": {
+    "authors": [
+      "Puyu Wang",
+      "Marcio Monteiro",
+      "Dennis Wagner",
+      "Junyu Zhou",
+      "Boris Ndjia Njike"
+    ],
+    "category": "cs.LG",
+    "summary": "Deep one-class classification (DOCC) maps normal samples toward a fixed center, yet at test time it must distinguish unseen normal and anomalous inputs. How DOCC training shapes representations of inputs that never appear in the training objective remains poorly understood. We study the training dynamics of DOCC under gradient descent and derive a finite-time first-order description of the represe",
+    "title": "Understanding Deep One-Class Classification: A Training-Dynamics Viewpoint",
+    "url": "http://arxiv.org/abs/2612.29385v1"
+  },
+  "2612.29390v1": {
+    "authors": [
+      "Akshat Valse",
+      "Mahdi Samani",
+      "Ali Jannesari"
+    ],
+    "category": "cs.LG",
+    "summary": "Multi-turn LLM agents resend growing contexts each turn, relying on GPU prefix caches to bypass redundant prefill. Above an engine's cache-disabled (all-miss) throughput, steady-state service requires high KV-cache hit rates. On SGLang and vLLM under FCFS scheduling above this rate, a 1-minute surge of 200 sessions triggered persistent KV-cache thrashing almost devoid of hits to run end (30/30 ini",
+    "title": "Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving",
+    "url": "http://arxiv.org/abs/2612.29390v1"
+  },
+  "2612.29397v1": {
+    "authors": [
+      "Fanzhe Yan",
+      "An Wang",
+      "Hankun Dai",
+      "Ming Hu",
+      "Jiaqi Yu"
+    ],
+    "category": "cs.LG",
+    "summary": "Long-video reinforcement learning (RL) is essential for advancing the visual understanding capabilities of vision-language models in tasks such as movie comprehension and video question answering. However, group-based RL algorithms such as GRPO generate and optimize multiple trajectories sharing the same visual prompts, incurring substantial computational redundancy across execution stages. Existi",
+    "title": "EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Execution Orchestration",
+    "url": "http://arxiv.org/abs/2612.29397v1"
+  },
+  "2612.29398v1": {
+    "authors": [
+      "Matthew Gombolay"
+    ],
+    "category": "cs.LG",
+    "summary": "A long-standing goal of human--machine teaming is a team that performs better than its best member. Yet, a meta-analysis of 106 experiments found that human--AI teams, on average, outperform the human alone (Hedges' g = 0.64) while underperforming the better of the human and the AI (g = -0.23). We propose a novel mathematical framework for human--machine teaming in which co-adaptation itself can m",
+    "title": "Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt",
+    "url": "http://arxiv.org/abs/2612.29398v1"
+  },
+  "2612.29399v1": {
+    "authors": [
+      "Soroosh Tayebi Arasteh",
+      "Andreas Maier",
+      "Daniel Truhn"
+    ],
+    "category": "cs.LG",
+    "summary": "Intervention-based measures assess chain-of-thought faithfulness by supplying a modified reasoning chain to a model and recording the answer change. The answer change is interpretable only where a teacher-forced replay of the model's unmodified chain reproduces its answer under free generation and the intervention changes what the chain implies. Neither assumption is usually tested. We introduce C",
+    "title": "CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness",
+    "url": "http://arxiv.org/abs/2612.29399v1"
+  },
+  "2612.29403v1": {
+    "authors": [
+      "Subrata Ashe",
+      "Thomas Rochman",
+      "Naren Nallapareddy",
+      "Adhithya Ravichandran"
+    ],
+    "category": "cs.LG",
+    "summary": "Process reward models are often evaluated with step-level AUROC, computed per corpus or averaged over corpora. Under the absorbing-label convention, which marks the first incorrect step and every later step as incorrect, this number can reward a verifier that reads no reasoning but knows where a step sits in a solution. Pooled over several corpora, it also rewards knowing which corpus a step came ",
+    "title": "Curse of Corpus: Do Models Reason Beyond Counting and Composition?",
+    "url": "http://arxiv.org/abs/2612.29403v1"
+  },
+  "2612.29405v1": {
+    "authors": [
+      "Benito van der Zander",
+      "Esfandiar Mohammadi",
+      "Maciej Liśkiewicz"
+    ],
+    "category": "cs.LG",
+    "summary": "Front-door adjustment identifies causal effects from observational data even when the treatment and the outcome share unobserved confounders. Pearl's front-door criterion gives sufficient, but not necessary, graphical conditions for the validity of the front-door formula. Recently, Wu and Robeva proposed a generalized front-door criterion that admits strictly more front-door adjustment sets. We st",
+    "title": "Minimal Front-Door Adjustment Sets: Fast Algorithms for a Generalized Complete Criterion",
+    "url": "http://arxiv.org/abs/2612.29405v1"
+  },
+  "2612.29415v1": {
+    "authors": [
+      "Jungwon Choi",
+      "Saehoon Kim",
+      "Byungseok Roh",
+      "Juho Lee"
+    ],
+    "category": "cs.LG",
+    "summary": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than only with the amount of speech exchanged. We first analyze what this cache holds on two full-duplex models, MiniCPM-o 4.5 and Raon-SpeechChat. The cost of losing a token depends not",
+    "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+    "url": "http://arxiv.org/abs/2612.29415v1"
+  },
+  "2612.29416v1": {
+    "authors": [
+      "Aditya N. Singh"
+    ],
+    "category": "cs.LG",
+    "summary": "Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fire at a prevalence of $10^{-4}$, LLM descriptions are evaluated on balanced accuracy. Rescored at natural prevalence, descriptions collapse to 0.01-0.05 $F_1$ and describe concepts that are 40-200$\\times$ more prevalent than the feature. In this work, we show that annotating a feature is equivalent ",
+    "title": "Executable annotations of SAE features",
+    "url": "http://arxiv.org/abs/2612.29416v1"
+  },
+  "2612.29429v1": {
+    "authors": [
+      "Eliot Xing",
+      "Eric Heiden",
+      "Miles Macklin"
+    ],
+    "category": "cs.LG",
+    "summary": "GPU-batched differentiable simulators usually obtain gradients through source-to-source auto-differentiation of the forward dynamics, implemented as operations in a tensor framework. Obtaining stable gradients this way can require ad hoc smoothing and modifications of the dynamics, solver, or integrator, thereby altering the forward simulation. In principle, MuJoCo's soft-contact and soft-constrai",
+    "title": "Hybrid Analytic Differentiability for Physics Simulation",
+    "url": "http://arxiv.org/abs/2612.29429v1"
+  },
+  "2612.29435v1": {
+    "authors": [
+      "Zehao Chen",
+      "Guojun Liu"
+    ],
+    "category": "cs.LG",
+    "summary": "Multiplying exact bit marginals can still underestimate the probability of common visual tokens. WalshDeg2 models the bits jointly by reweighting a learned product distribution with squared degree-two Walsh amplitudes and a positive tail. One network pass per context branch supports exact likelihoods and $O(Mk^2)$ sampling for $M$ channels and $k$ bits. On two frozen Imagenette contexts, four chan",
+    "title": "Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes",
+    "url": "http://arxiv.org/abs/2612.29435v1"
+  },
+  "2612.29437v1": {
+    "authors": [
+      "Andreas Bjerregaard",
+      "Ole Winther"
+    ],
+    "category": "cs.LG",
+    "summary": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diffusion (JoDD), which adds a small linear-chain conditional random field (CRF) head to a frozen diffusion backbone to model",
+    "title": "Joint Discrete Diffusion",
+    "url": "http://arxiv.org/abs/2612.29437v1"
+  },
+  "2612.29447v1": {
+    "authors": [
+      "Shravan Venkatraman",
+      "Abdelrahman Shaker",
+      "Rao Muhammad Anwer",
+      "Salman Khan",
+      "Fahad Khan"
+    ],
+    "category": "cs.LG",
+    "summary": "Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We show that much of this degradation is an optimization cost rather than a limit of the sparse code, as aggressive sparsity shrinks gradients and limits early formation of informative features. We theref",
+    "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
+    "url": "http://arxiv.org/abs/2612.29447v1"
+  }
+}
