@@ -1,0 +1,212 @@
+{
+  "50905771": {
+    "author": "surprisetalk",
+    "comments": 0,
+    "points": 41,
+    "title": "Linear scan register allocation in Datalog",
+    "url": "https://bernsteinbear.com/blog/lsra-datalog/"
+  },
+  "50908720": {
+    "author": "jxmorris12",
+    "comments": 14,
+    "points": 57,
+    "title": "The law of leaky abstractions (2002)",
+    "url": "https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/"
+  },
+  "50920046": {
+    "author": "surprisetalk",
+    "comments": 2,
+    "points": 25,
+    "title": "The Shoebox Mindset",
+    "url": "https://brennan.day/the-shoebox-mindset/"
+  },
+  "50936463": {
+    "author": "g0xA52A2A",
+    "comments": 1,
+    "points": 10,
+    "title": "HTC, the Haskell Typechecker",
+    "url": "https://artingh.com/posts/introducing-htc/index.html"
+  },
+  "50945868": {
+    "author": "josephduffy",
+    "comments": 6,
+    "points": 22,
+    "title": "FLAME: Modified LAME MP3 encoder",
+    "url": "https://github.com/marcoarment/flame"
+  },
+  "50950740": {
+    "author": "frostbyte7",
+    "comments": 3,
+    "points": 12,
+    "title": "The Resurrection of StaLIn",
+    "url": "http://www.call-with-current-continuation.org/articles/resurrection-of-stalin.txt"
+  },
+  "50951469": {
+    "author": "jashkenas",
+    "comments": 11,
+    "points": 17,
+    "title": "Notes from atop the A.I. summit",
+    "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm"
+  },
+  "50952429": {
+    "author": "clircle",
+    "comments": 14,
+    "points": 101,
+    "title": "Lisperati 1000 DIY handheld computer (2021)",
+    "url": "https://github.com/drcode/lisperati-1000-diy"
+  },
+  "50955613": {
+    "author": "cookmeplox",
+    "comments": 6,
+    "points": 28,
+    "title": "City Wikis could make the internet kinda fun again",
+    "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again"
+  },
+  "50957838": {
+    "author": "devinplumb",
+    "comments": 11,
+    "points": 11,
+    "title": "Show HN: Assert – A new way to review software",
+    "url": "https://news.ycombinator.com/item?id=50957838"
+  },
+  "50958165": {
+    "author": "olup",
+    "comments": 0,
+    "points": 13,
+    "title": "Digital Watercolors Postcards",
+    "url": "https://postcards.olup.me/windward-point"
+  },
+  "50960304": {
+    "author": "surprisetalk",
+    "comments": 744,
+    "points": 724,
+    "title": "Expanding our safeguards on AI research",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+  },
+  "50961166": {
+    "author": "thunderbong",
+    "comments": 4,
+    "points": 43,
+    "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+    "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter"
+  },
+  "50962809": {
+    "author": "0-day",
+    "comments": 294,
+    "points": 982,
+    "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+    "url": "https://news.ycombinator.com/item?id=50962809"
+  },
+  "50964485": {
+    "author": "msephton",
+    "comments": 2,
+    "points": 26,
+    "title": "Pwning the Wii: Contentbomb",
+    "url": "https://layle.me/posts/contentbomb/"
+  },
+  "50965083": {
+    "author": "fauigerzigerk",
+    "comments": 617,
+    "points": 1609,
+    "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+    "url": "https://twitter.com/mark_k/status/2134189805395120497"
+  },
+  "50965110": {
+    "author": "mwcampbell",
+    "comments": 6,
+    "points": 48,
+    "title": "What code looks like when you're blind",
+    "url": "https://quin.fyi/posts/what-code-looks-like.html"
+  },
+  "50965782": {
+    "author": "taubek",
+    "comments": 165,
+    "points": 183,
+    "title": "1Password to stop using Linux devices after fake job interview led to breach",
+    "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662"
+  },
+  "50966333": {
+    "author": "ohy",
+    "comments": 73,
+    "points": 245,
+    "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
+    "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/"
+  },
+  "50966500": {
+    "author": "Betelbuddy",
+    "comments": 3,
+    "points": 28,
+    "title": "Linux in the Land of LLMs [video]",
+    "url": "https://www.youtube.com/watch?v=YGoV73qx12c"
+  },
+  "50966598": {
+    "author": "grej",
+    "comments": 367,
+    "points": 1404,
+    "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+    "url": "https://github.com/the-shop/mitnc"
+  },
+  "50966622": {
+    "author": "ohjeez",
+    "comments": 24,
+    "points": 77,
+    "title": "Low Tech Webring Directory",
+    "url": "https://emreed.net/LowTech_Directory"
+  },
+  "50967415": {
+    "author": "Brajeshwar",
+    "comments": 0,
+    "points": 10,
+    "title": "Precision Clock XL",
+    "url": "https://mitxela.com/projects/precision_clock_xl"
+  },
+  "50967788": {
+    "author": "taubek",
+    "comments": 3,
+    "points": 43,
+    "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+    "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy"
+  },
+  "50967977": {
+    "author": "todsacerdoti",
+    "comments": 15,
+    "points": 98,
+    "title": "Brilliant computer chip Diné weaving",
+    "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html"
+  },
+  "50968279": {
+    "author": "ivewonyoung",
+    "comments": 42,
+    "points": 115,
+    "title": "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say",
+    "url": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege"
+  },
+  "50968353": {
+    "author": "f6v",
+    "comments": 242,
+    "points": 666,
+    "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+    "url": "https://news.ycombinator.com/item?id=50968353"
+  },
+  "50968901": {
+    "author": "neya",
+    "comments": 33,
+    "points": 202,
+    "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+    "url": "https://news.ycombinator.com/item?id=50968901"
+  },
+  "50969015": {
+    "author": "pilingual",
+    "comments": 18,
+    "points": 78,
+    "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
+    "url": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/"
+  },
+  "50969462": {
+    "author": "embedding-shape",
+    "comments": 0,
+    "points": 1,
+    "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+    "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html"
+  }
+}
