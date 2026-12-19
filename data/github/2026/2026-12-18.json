@@ -71,6 +71,78 @@
       "url": "https://github.com/FNGames/turnstile-unlock"
     }
   ],
+  "Python": [
+    {
+      "created": "2026-12-15",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "name": "walidboulanouar/freefall",
+      "stars": 30701,
+      "url": "https://github.com/walidboulanouar/freefall"
+    },
+    {
+      "created": "2026-12-13",
+      "description": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & au",
+      "name": "cayden970207/nb3-pixel-character-craft",
+      "stars": 1182,
+      "url": "https://github.com/cayden970207/nb3-pixel-character-craft"
+    },
+    {
+      "created": "2026-12-12",
+      "description": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
+      "name": "zhenbai123/GPT-code-video-skills",
+      "stars": 1120,
+      "url": "https://github.com/zhenbai123/GPT-code-video-skills"
+    },
+    {
+      "created": "2026-12-12",
+      "description": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
+      "name": "hejingzhouai/geminidock",
+      "stars": 909,
+      "url": "https://github.com/hejingzhouai/geminidock"
+    },
+    {
+      "created": "2026-12-16",
+      "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+      "name": "TiElixir/blender-anything",
+      "stars": 893,
+      "url": "https://github.com/TiElixir/blender-anything"
+    },
+    {
+      "created": "2026-12-16",
+      "description": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
+      "name": "xzx34/PaperDraw",
+      "stars": 876,
+      "url": "https://github.com/xzx34/PaperDraw"
+    },
+    {
+      "created": "2026-12-14",
+      "description": "Open 'Solved JEPA'",
+      "name": "vanwayplus/open_solved_jepa",
+      "stars": 855,
+      "url": "https://github.com/vanwayplus/open_solved_jepa"
+    },
+    {
+      "created": "2026-12-12",
+      "description": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
+      "name": "Exploit-Garbage/Plumb",
+      "stars": 851,
+      "url": "https://github.com/Exploit-Garbage/Plumb"
+    },
+    {
+      "created": "2026-12-12",
+      "description": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
+      "name": "xsser/agx",
+      "stars": 757,
+      "url": "https://github.com/xsser/agx"
+    },
+    {
+      "created": "2026-12-16",
+      "description": "Caramel-2, a voice model that runs on your MacBook",
+      "name": "naklecha/caramel-2",
+      "stars": 750,
+      "url": "https://github.com/naklecha/caramel-2"
+    }
+  ],
   "Rust": [
     {
       "created": "2026-12-15",
