@@ -232,7 +232,7 @@
     "authors": [
       "Matthew Gombolay"
     ],
-    "category": "cs.LG",
+    "category": "cs.HC",
     "summary": "A long-standing goal of human--machine teaming is a team that performs better than its best member. Yet, a meta-analysis of 106 experiments found that human--AI teams, on average, outperform the human alone (Hedges' g = 0.64) while underperforming the better of the human and the AI (g = -0.23). We propose a novel mathematical framework for human--machine teaming in which co-adaptation itself can m",
     "title": "Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt",
     "url": "http://arxiv.org/abs/2612.29398v1"
