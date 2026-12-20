@@ -8,10 +8,17 @@
   },
   "50908720": {
     "author": "jxmorris12",
-    "comments": 14,
-    "points": 57,
+    "comments": 22,
+    "points": 77,
     "title": "The law of leaky abstractions (2002)",
     "url": "https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/"
+  },
+  "50918178": {
+    "author": "chakintosh",
+    "comments": 48,
+    "points": 96,
+    "title": "ADHD Simulator",
+    "url": "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html"
   },
   "50920046": {
     "author": "surprisetalk",
@@ -20,17 +27,31 @@
     "title": "The Shoebox Mindset",
     "url": "https://brennan.day/the-shoebox-mindset/"
   },
+  "50923027": {
+    "author": "matheusmoreira",
+    "comments": 0,
+    "points": 4,
+    "title": "Fast Software Rendered 3D Graphics in an Interpreted Language",
+    "url": "https://pointersgonewild.com/2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language/"
+  },
+  "50934692": {
+    "author": "surprisetalk",
+    "comments": 0,
+    "points": 8,
+    "title": "Tektronix TDS3000(B) Rotary Encoder Repair",
+    "url": "https://tomverbeure.github.io/2026/11/28/TDS3000-Rotary-Encoder-Repair.html"
+  },
   "50936463": {
     "author": "g0xA52A2A",
-    "comments": 1,
-    "points": 10,
+    "comments": 3,
+    "points": 24,
     "title": "HTC, the Haskell Typechecker",
     "url": "https://artingh.com/posts/introducing-htc/index.html"
   },
   "50945868": {
     "author": "josephduffy",
-    "comments": 6,
-    "points": 22,
+    "comments": 30,
+    "points": 87,
     "title": "FLAME: Modified LAME MP3 encoder",
     "url": "https://github.com/marcoarment/flame"
   },
@@ -43,22 +64,22 @@
   },
   "50951469": {
     "author": "jashkenas",
-    "comments": 11,
-    "points": 17,
+    "comments": 41,
+    "points": 100,
     "title": "Notes from atop the A.I. summit",
     "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm"
   },
   "50952429": {
     "author": "clircle",
-    "comments": 14,
-    "points": 101,
+    "comments": 18,
+    "points": 106,
     "title": "Lisperati 1000 DIY handheld computer (2021)",
     "url": "https://github.com/drcode/lisperati-1000-diy"
   },
   "50955613": {
     "author": "cookmeplox",
-    "comments": 6,
-    "points": 28,
+    "comments": 38,
+    "points": 129,
     "title": "City Wikis could make the internet kinda fun again",
     "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again"
   },
@@ -71,8 +92,8 @@
   },
   "50958165": {
     "author": "olup",
-    "comments": 0,
-    "points": 13,
+    "comments": 4,
+    "points": 49,
     "title": "Digital Watercolors Postcards",
     "url": "https://postcards.olup.me/windward-point"
   },
@@ -85,113 +106,113 @@
   },
   "50961166": {
     "author": "thunderbong",
-    "comments": 4,
-    "points": 43,
+    "comments": 75,
+    "points": 147,
     "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
     "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter"
   },
   "50962809": {
     "author": "0-day",
-    "comments": 294,
-    "points": 982,
+    "comments": 311,
+    "points": 1057,
     "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
     "url": "https://news.ycombinator.com/item?id=50962809"
   },
   "50964485": {
     "author": "msephton",
     "comments": 2,
-    "points": 26,
+    "points": 39,
     "title": "Pwning the Wii: Contentbomb",
     "url": "https://layle.me/posts/contentbomb/"
   },
   "50965083": {
     "author": "fauigerzigerk",
-    "comments": 617,
-    "points": 1609,
+    "comments": 680,
+    "points": 1875,
     "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
     "url": "https://twitter.com/mark_k/status/2134189805395120497"
   },
   "50965110": {
     "author": "mwcampbell",
-    "comments": 6,
-    "points": 48,
+    "comments": 23,
+    "points": 156,
     "title": "What code looks like when you're blind",
     "url": "https://quin.fyi/posts/what-code-looks-like.html"
   },
   "50965782": {
     "author": "taubek",
-    "comments": 165,
-    "points": 183,
+    "comments": 222,
+    "points": 230,
     "title": "1Password to stop using Linux devices after fake job interview led to breach",
     "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662"
   },
   "50966333": {
     "author": "ohy",
-    "comments": 73,
-    "points": 245,
+    "comments": 86,
+    "points": 297,
     "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
     "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/"
   },
   "50966500": {
     "author": "Betelbuddy",
-    "comments": 3,
-    "points": 28,
+    "comments": 5,
+    "points": 49,
     "title": "Linux in the Land of LLMs [video]",
     "url": "https://www.youtube.com/watch?v=YGoV73qx12c"
   },
   "50966598": {
     "author": "grej",
-    "comments": 367,
-    "points": 1404,
+    "comments": 400,
+    "points": 1599,
     "title": "MIT + NO CLAUDE License (MITNC-1.0)",
     "url": "https://github.com/the-shop/mitnc"
   },
   "50966622": {
     "author": "ohjeez",
-    "comments": 24,
-    "points": 77,
-    "title": "Low Tech Webring Directory",
+    "comments": 25,
+    "points": 85,
+    "title": "Low Tech Webring Directory (2025)",
     "url": "https://emreed.net/LowTech_Directory"
   },
   "50967415": {
     "author": "Brajeshwar",
-    "comments": 0,
-    "points": 10,
+    "comments": 1,
+    "points": 39,
     "title": "Precision Clock XL",
     "url": "https://mitxela.com/projects/precision_clock_xl"
   },
   "50967788": {
     "author": "taubek",
-    "comments": 3,
-    "points": 43,
+    "comments": 4,
+    "points": 61,
     "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
     "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy"
   },
   "50967977": {
     "author": "todsacerdoti",
-    "comments": 15,
-    "points": 98,
+    "comments": 17,
+    "points": 123,
     "title": "Brilliant computer chip Diné weaving",
     "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html"
   },
   "50968279": {
     "author": "ivewonyoung",
-    "comments": 42,
-    "points": 115,
+    "comments": 90,
+    "points": 175,
     "title": "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say",
     "url": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege"
   },
   "50968353": {
     "author": "f6v",
-    "comments": 242,
-    "points": 666,
-    "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+    "comments": 334,
+    "points": 958,
+    "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
     "url": "https://news.ycombinator.com/item?id=50968353"
   },
   "50968901": {
     "author": "neya",
-    "comments": 33,
-    "points": 202,
+    "comments": 62,
+    "points": 340,
     "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
     "url": "https://news.ycombinator.com/item?id=50968901"
   },
@@ -204,9 +225,30 @@
   },
   "50969462": {
     "author": "embedding-shape",
-    "comments": 0,
-    "points": 1,
+    "comments": 1,
+    "points": 56,
     "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
     "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html"
+  },
+  "50969998": {
+    "author": "dantyti",
+    "comments": 6,
+    "points": 26,
+    "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
+    "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/"
+  },
+  "50970919": {
+    "author": "bpierre",
+    "comments": 4,
+    "points": 15,
+    "title": "SSHush – a policy-aware SSH agent",
+    "url": "https://sshu.sh/"
+  },
+  "50971112": {
+    "author": "lukasschwab",
+    "comments": 95,
+    "points": 223,
+    "title": "Don't Pay Claude API Rates",
+    "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
   }
 }
