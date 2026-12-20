@@ -1,4 +1,76 @@
 {
+  "Kotlin": [
+    {
+      "created": "2026-12-16",
+      "description": "Skydive foreground prototype for stock Android",
+      "name": "fundotinc/joyride",
+      "stars": 616,
+      "url": "https://github.com/fundotinc/joyride"
+    },
+    {
+      "created": "2026-12-14",
+      "description": "BandPilot（频段领航）1.2.4：完整保留原始求助海报与赞赏码（无损 PNG），开屏 5 秒倒计时；按运营商选最优频段，root/Shizuku 下频段级强锁 + 通用制式 + 厂商工程模式；Android APK + iOS 16+ 未签名 IPA。",
+      "name": "budongdaimadejilao/BandPilot",
+      "stars": 300,
+      "url": "https://github.com/budongdaimadejilao/BandPilot"
+    },
+    {
+      "created": "2026-12-16",
+      "description": "An open-source Skydive alternative for Android.",
+      "name": "LarryWg/freedive",
+      "stars": 145,
+      "url": "https://github.com/LarryWg/freedive"
+    },
+    {
+      "created": "2026-12-17",
+      "description": "MuseDive for Android — Talk to Muse and let it operate your Android phone through accessibility. No ESP32 required.",
+      "name": "notef-neighbor/musedive-android",
+      "stars": 134,
+      "url": "https://github.com/notef-neighbor/musedive-android"
+    },
+    {
+      "created": "2026-12-15",
+      "description": "Weather panel wallpaper plugin for Projectivy Launcher",
+      "name": "nitindeswal90/Projectivy-Weather-Wallpaper",
+      "stars": 73,
+      "url": "https://github.com/nitindeswal90/Projectivy-Weather-Wallpaper"
+    },
+    {
+      "created": "2026-12-19",
+      "description": "Android app store, tracker scanner, and replacement planner",
+      "name": "sunraku-dev7/handset-store",
+      "stars": 67,
+      "url": "https://github.com/sunraku-dev7/handset-store"
+    },
+    {
+      "created": "2026-12-14",
+      "description": "turnstile-unlock. Watches the live camera at the front turnstile and reports one decision per member per cooldown window. FaceOnLive face recognition and liveness across platforms for identity verific",
+      "name": "FNGames/turnstile-unlock",
+      "stars": 60,
+      "url": "https://github.com/FNGames/turnstile-unlock"
+    },
+    {
+      "created": "2026-12-14",
+      "description": "Parcel locker (Android, Kotlin). Logs every decision for the recipients to an append-only file, with no images, and can purge by age. FaceOnLive face recognition and liveness across platforms for iden",
+      "name": "kadysfolly/locker-open-log",
+      "stars": 60,
+      "url": "https://github.com/kadysfolly/locker-open-log"
+    },
+    {
+      "created": "2026-12-15",
+      "description": "Members and faces: camera gate. Watches the live camera at the registration table and reports one decision per member per cooldown window. FaceOnLive face recognition and liveness across platforms for",
+      "name": "joaoruivodesign/hall-door-scan",
+      "stars": 59,
+      "url": "https://github.com/joaoruivodesign/hall-door-scan"
+    },
+    {
+      "created": "2026-12-15",
+      "description": "event-entry-tablet. A full-screen kiosk for the main gate that resets itself after every attendee and has an operator fallback. FaceOnLive face recognition and liveness across platforms for identity v",
+      "name": "glaydxx/event-entry-tablet",
+      "stars": 59,
+      "url": "https://github.com/glaydxx/event-entry-tablet"
+    }
+  ],
   "TypeScript": [
     {
       "created": "2026-12-14",
