@@ -25,7 +25,7 @@ picks a random subset of sources, so coverage varies from day to day.
 
 ## Trending on Hacker News this week
 
-`linux` ×7 · `openai` ×6 · `security` ×5 · `ios` ×5 · `gemini` ×5 · `memory` ×5 · `pdf` ×5 · `years` ×4 · `now` ×4 · `code` ×4 · `video` ×4 · `claude` ×4 · `chip` ×4 · `google` ×4 · `out` ×4
+`linux` ×7 · `openai` ×6 · `claude` ×5 · `security` ×5 · `ios` ×5 · `gemini` ×5 · `memory` ×5 · `pdf` ×5 · `software` ×4 · `years` ×4 · `now` ×4 · `code` ×4 · `video` ×4 · `chip` ×4 · `agent` ×4
 
 ## How it works
 
