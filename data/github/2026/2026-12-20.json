@@ -1,0 +1,74 @@
+{
+  "Go": [
+    {
+      "created": "2026-12-17",
+      "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & ",
+      "name": "web-casa/divemakeup",
+      "stars": 1184,
+      "url": "https://github.com/web-casa/divemakeup"
+    },
+    {
+      "created": "2026-12-15",
+      "description": "Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use harness with agent voice for Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code, G",
+      "name": "icodehq/icode-dive",
+      "stars": 570,
+      "url": "https://github.com/icodehq/icode-dive"
+    },
+    {
+      "created": "2026-12-17",
+      "description": "Open-source deception proxy for AI attackers. Divert autonomous agents into fake credentials, decoy APIs and simulated writes. Written in Go.",
+      "name": "manifold-security/chicane",
+      "stars": 162,
+      "url": "https://github.com/manifold-security/chicane"
+    },
+    {
+      "created": "2026-12-15",
+      "description": "Bootstrap Kubernetes clusters and workloads in a single terraform apply. Surgical patching of existing resources. Multi-cluster support. Powered by Server-Side…",
+      "name": "rtgdgh/Terraform-Provider-K8sconnect",
+      "stars": 69,
+      "url": "https://github.com/rtgdgh/Terraform-Provider-K8sconnect"
+    },
+    {
+      "created": "2026-12-14",
+      "description": "ssesweb/local-mcp 的纯 Go 语言二改版（零 CGo 单二进制、跨平台桌面控制、公网隧道与极简 Web 管理台，Apache-2.0）",
+      "name": "x500x/local-mcp-go",
+      "stars": 64,
+      "url": "https://github.com/x500x/local-mcp-go"
+    },
+    {
+      "created": "2026-12-15",
+      "description": "MakeMKV Blu-ray DVD Ripper is a media conversion utility that reads physical Blu-ray and DVD discs and remuxes video, audio, and subtitle tracks into lossless MKV files without re-encoding. Home theat",
+      "name": "Doortrosteal/makemkv-bluray-dvd-ripper",
+      "stars": 63,
+      "url": "https://github.com/Doortrosteal/makemkv-bluray-dvd-ripper"
+    },
+    {
+      "created": "2026-12-14",
+      "description": "Open Factory: a team of AI coding agents run as a small software factory, with a web app for people to file tasks, answer cards and approve steps.",
+      "name": "browser-use/factory",
+      "stars": 60,
+      "url": "https://github.com/browser-use/factory"
+    },
+    {
+      "created": "2026-12-17",
+      "description": "阿里云 ECS & CDT 智能流量守卫与多机编排控制台 — 三口径流量熔断 · 4步无损换EIP(含共享带宽包) · 时刻表/按月换班 · 单机保活 · 多域名DNS · 独立Bark推送",
+      "name": "clawpai/CDT-ecs",
+      "stars": 57,
+      "url": "https://github.com/clawpai/CDT-ecs"
+    },
+    {
+      "created": "2026-12-15",
+      "description": "Control your Windows or Linux PC from Gemini on your phone or browser. A single-binary Go MCP server with shell access, file management, screen capture, mouse and keyboard control, UI automation, and ",
+      "name": "Waddah0-0/gemini-pc-mcp",
+      "stars": 57,
+      "url": "https://github.com/Waddah0-0/gemini-pc-mcp"
+    },
+    {
+      "created": "2026-12-17",
+      "description": "An agent multiplexer and a full IDE in one window",
+      "name": "ThreeDotsLabs/bento",
+      "stars": 55,
+      "url": "https://github.com/ThreeDotsLabs/bento"
+    }
+  ]
+}
