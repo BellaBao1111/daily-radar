@@ -1,4 +1,11 @@
 {
+  "50911125": {
+    "author": "jwstarr",
+    "comments": 3,
+    "points": 20,
+    "title": "Leo I and Univac I: The Race to Build the First Business Computer",
+    "url": "https://ieeexplore.ieee.org/document/11835877"
+  },
   "50918178": {
     "author": "chakintosh",
     "comments": 177,
@@ -15,10 +22,17 @@
   },
   "50929628": {
     "author": "Rochus",
-    "comments": 1,
-    "points": 68,
+    "comments": 21,
+    "points": 161,
     "title": "The reconstructed Simula 1986 standard is now available",
     "url": "https://news.ycombinator.com/item?id=50929628"
+  },
+  "50934262": {
+    "author": "ctxcode",
+    "comments": 18,
+    "points": 29,
+    "title": "Valk Lang 0.11 Release",
+    "url": "https://valk-lang.dev/blog/valk-0-11"
   },
   "50934922": {
     "author": "redwood",
@@ -34,6 +48,20 @@
     "title": "The idea was so cool I just had to try it",
     "url": "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/"
   },
+  "50935846": {
+    "author": "surprisetalk",
+    "comments": 38,
+    "points": 126,
+    "title": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
+    "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer"
+  },
+  "50937697": {
+    "author": "ibobev",
+    "comments": 61,
+    "points": 182,
+    "title": "Rome: Rise and Fall – A new C64 strategy game",
+    "url": "https://windigoproductions.itch.io/rome-rise-and-fall"
+  },
   "50938455": {
     "author": "pombo",
     "comments": 0,
@@ -41,10 +69,24 @@
     "title": "The Icing Problem",
     "url": "https://icinganalysis.github.io/the-icing-problem.html"
   },
-  "50945257": {
-    "author": "cauliflower99",
+  "50938774": {
+    "author": "surprisetalk",
     "comments": 0,
     "points": 5,
+    "title": "Skin-breathing in naked mole-rats",
+    "url": "https://royalsocietypublishing.org/rspb/article-media/484565/pdfviewer/6183380"
+  },
+  "50939404": {
+    "author": "asadm",
+    "comments": 63,
+    "points": 203,
+    "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
+    "url": "https://mightycamera.com/pro"
+  },
+  "50945257": {
+    "author": "cauliflower99",
+    "comments": 109,
+    "points": 302,
     "title": "We Still Need to Memorise",
     "url": "https://www.dcaulfield.com/memorisation-chatgpt"
   },
@@ -62,12 +104,33 @@
     "title": "Show HN: Supergif – Rethinking GIF compression 38 years later",
     "url": "https://github.com/jordanful/supergif"
   },
+  "50951409": {
+    "author": "bookofjoe",
+    "comments": 9,
+    "points": 26,
+    "title": "What Cosmic Ray Damage Does to Cameras in Space",
+    "url": "https://petapixel.com/2026/12/15/this-is-what-cosmic-ray-damage-does-to-cameras-in-space/"
+  },
   "50951469": {
     "author": "jashkenas",
     "comments": 169,
     "points": 280,
     "title": "Notes from atop the A.I. summit",
     "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm"
+  },
+  "50952125": {
+    "author": "msuvakov",
+    "comments": 17,
+    "points": 32,
+    "title": "Show HN: Which way should your coffee lid hole point?",
+    "url": "https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html"
+  },
+  "50952276": {
+    "author": "ModelForge",
+    "comments": 43,
+    "points": 325,
+    "title": "Mistral 5 Architecture Notes",
+    "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html"
   },
   "50955262": {
     "author": "philipchen32",
@@ -118,6 +181,13 @@
     "title": "What code looks like when you're blind",
     "url": "https://quin.fyi/posts/what-code-looks-like.html"
   },
+  "50965179": {
+    "author": "moyer",
+    "comments": 15,
+    "points": 115,
+    "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
+    "url": "https://www.youtube.com/watch?v=t78lDbjub_c"
+  },
   "50965782": {
     "author": "taubek",
     "comments": 337,
@@ -141,8 +211,8 @@
   },
   "50968353": {
     "author": "f6v",
-    "comments": 466,
-    "points": 1481,
+    "comments": 542,
+    "points": 1824,
     "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
     "url": "https://news.ycombinator.com/item?id=50968353"
   },
@@ -204,9 +274,121 @@
   },
   "50974454": {
     "author": "colinmcd",
-    "comments": 25,
-    "points": 130,
+    "comments": 139,
+    "points": 540,
     "title": "TypeScript's new Content Mapper API is a big deal",
     "url": "https://colinhacks.com/essays/typescript-content-mappers"
+  },
+  "50975131": {
+    "author": "johndamaia",
+    "comments": 187,
+    "points": 408,
+    "title": "Show HN: A web browser for going down rabbit holes",
+    "url": "https://news.ycombinator.com/item?id=50975131"
+  },
+  "50975293": {
+    "author": "qwertox",
+    "comments": 39,
+    "points": 220,
+    "title": "40C3 – Schedule Calendar",
+    "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/"
+  },
+  "50975635": {
+    "author": "ferfumarma",
+    "comments": 332,
+    "points": 668,
+    "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+    "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg"
+  },
+  "50976255": {
+    "author": "ashbreaker",
+    "comments": 595,
+    "points": 1379,
+    "title": "Block Anthropic traffic from your websites",
+    "url": "https://github.com/LEXUGE/robotic"
+  },
+  "50977627": {
+    "author": "csomar",
+    "comments": 847,
+    "points": 356,
+    "title": "Ask HN: What are your predictions for 2027?",
+    "url": "https://news.ycombinator.com/item?id=50977627"
+  },
+  "50977830": {
+    "author": "wallflower",
+    "comments": 48,
+    "points": 81,
+    "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+    "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf"
+  },
+  "50978800": {
+    "author": "giuliomagnifico",
+    "comments": 72,
+    "points": 209,
+    "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
+    "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html"
+  },
+  "50979374": {
+    "author": "indigodaddy",
+    "comments": 22,
+    "points": 63,
+    "title": "Lode Runner 2099 (now with online vs/coop play)",
+    "url": "https://loderunner2099.techpique.com"
+  },
+  "50979538": {
+    "author": "kordlessagain",
+    "comments": 17,
+    "points": 105,
+    "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+    "url": "https://luxir.org/"
+  },
+  "50979750": {
+    "author": "todsacerdoti",
+    "comments": 18,
+    "points": 136,
+    "title": "A 17 year old macOS bug",
+    "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug"
+  },
+  "50979897": {
+    "author": "anigbrowl",
+    "comments": 51,
+    "points": 244,
+    "title": "3FS: High Performance Distributed Filesystem",
+    "url": "https://github.com/deepseek-ai/3fs"
+  },
+  "50980867": {
+    "author": "sdko",
+    "comments": 124,
+    "points": 399,
+    "title": "I got a live feed of everyone's Gemini chat titles",
+    "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
+  },
+  "50981562": {
+    "author": "wojfilgames",
+    "comments": 3,
+    "points": 47,
+    "title": "Iskierka – programming language for synthetic data generation",
+    "url": "https://github.com/wojfil/iskierka"
+  },
+  "50981693": {
+    "author": "todsacerdoti",
+    "comments": 1,
+    "points": 17,
+    "title": "An Unneccessary Number of Alphas",
+    "url": "https://thejpster.org.uk/blog/blog-2026-12-16/"
+  },
+  "50982646": {
+    "author": "frozenseven",
+    "comments": 1,
+    "points": 8,
+    "title": "Mixture-of-Loops Transformer",
+    "url": "https://arxiv.org/abs/2611.34923"
+  },
+  "50982994": {
+    "author": "p-s-v",
+    "comments": 45,
+    "points": 56,
+    "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+    "url": "https://www.petervijeh.com/projects/hacks-and-outages"
   }
 }
