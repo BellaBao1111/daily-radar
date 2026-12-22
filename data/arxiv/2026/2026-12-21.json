@@ -1,0 +1,172 @@
+{
+  "2612.32838v1": {
+    "authors": [
+      "Fan He",
+      "Min Liu",
+      "Hao Lan",
+      "Jiwu Shu"
+    ],
+    "category": "cs.DC",
+    "summary": "Federated fine-tuning of large models on edge devices is severely constrained by client memory, computation, and communication bandwidth. While parameter-efficient fine-tuning (PEFT) reduces the trainable footprint, it still requires memory-intensive backpropagation through a frozen backbone. Zeroth-order (ZO) methods eliminate this backward pass, but applying uniform perturbations across heteroge",
+    "title": "FedAHZO: Module-Aware Federated Fine-Tuning without Backbone Backpropagation",
+    "url": "http://arxiv.org/abs/2612.32838v1"
+  },
+  "2612.32948v1": {
+    "authors": [
+      "Jonas Lindstrøm",
+      "Kostas Kryptos Chalkias",
+      "Lam-Anh Phan"
+    ],
+    "category": "cs.DC",
+    "summary": "Tournament lotteries select winners on chain using players' secrets: two players settle a duel by commit-reveal, and winners advance through a bracket with aggregate weight. We study fairness with multiple prizes, weighted stakes, adaptive pairings, and players who join, top up, or exit. For multiple prizes, fairness in expectation leaves a coalition's winnings distribution unconstrained. We defin",
+    "title": "Multiplayer Lotteries Without Advanced Cryptography",
+    "url": "http://arxiv.org/abs/2612.32948v1"
+  },
+  "2612.33292v1": {
+    "authors": [
+      "Eduardo Brito",
+      "Noa Zilberman"
+    ],
+    "category": "cs.DC",
+    "summary": "As AI systems become more capable, oversight of the physical infrastructure on which they depend offers an important means of managing the risks they pose. Verifying where advanced accelerators are deployed can help detect diversion and support compliance with restrictions on access to computing capacity. However, an operator could retain approved hardware at an inspected facility while performing",
+    "title": "Witnessing AI Execution: Location Assurance for Datacentre Workloads",
+    "url": "http://arxiv.org/abs/2612.33292v1"
+  },
+  "2612.33381v1": {
+    "authors": [
+      "Lingqi Zhang",
+      "Yuhao Guo",
+      "Chen Zhuang",
+      "Du Wu",
+      "Sheng Di"
+    ],
+    "category": "cs.DC",
+    "summary": "AI workloads are reshaping GPU architectures, filling them with specialized components that scientific applications struggle to exploit. We show that one such component, NVIDIA Blackwell's Tensor Memory (TMEM), a software-managed on-chip memory built for Tensor Core pipelines, can be repurposed as a general-purpose memory tier that pushes the temporal-blocking frontier of GPU stencils. This repurp",
+    "title": "Pushing the Stencil Frontier with Repurposed Tensor Memory",
+    "url": "http://arxiv.org/abs/2612.33381v1"
+  },
+  "2612.33453v1": {
+    "authors": [
+      "Desen Sun",
+      "Sihang Liu"
+    ],
+    "category": "cs.DC",
+    "summary": "Serving large language models (LLMs) on commodity PCIe-connected GPUs simultaneously contains device-to-device (D2D) collectives for parallel execution and host-device copies for offloaded model weights and key-value (KV) caches. Existing serving stacks issue these data flows independently, implicitly assuming that PCIe bandwidth could be divided additively under concurrency. Our characterization ",
+    "title": "CoordFlow: Taming PCIe Contention Collapse via Time-Shared Link Scheduling for LLM Serving",
+    "url": "http://arxiv.org/abs/2612.33453v1"
+  },
+  "2612.33685v1": {
+    "authors": [
+      "Yuvraj Sehgal",
+      "Sneh Patel",
+      "Mahsa Panahandeh",
+      "Naser Ezzati-Jivan"
+    ],
+    "category": "cs.DC",
+    "summary": "Cloud platforms run AI coding agents in containers with fixed CPU and memory limits, from two vCPUs down to a quarter of a core. An agent waits for a remote language model for much of each run, so the size of its container matters less than for other workloads. It is not known where such limits start to cost, how much of the cost reaches the user, or what the limits do to the agent. We ran Claude ",
+    "title": "Diluted, Not Removed: How System Limits Slow Down AI Coding Agents",
+    "url": "http://arxiv.org/abs/2612.33685v1"
+  },
+  "2612.33690v1": {
+    "authors": [
+      "Kevin Antonio Nava Garcia",
+      "Istvan Zoltan Reguly"
+    ],
+    "category": "cs.DC",
+    "summary": "Large-scale structured-mesh stencil applications can run for hours or days on HPC GPU platforms, making launch-configuration choices important. OPS enables high-level stencil codes to target multiple GPU architectures, but its GPU backends rely on a default or user-selected global block/workgroup shape. This paper presents a per-kernel block/workgroup-shape autotuning extension for OPS that covers",
+    "title": "Why Autotuning Matters: Exploring GPU Thread Block Sizes and MPI Domain Decomposition for Stencil Applications Using OPS",
+    "url": "http://arxiv.org/abs/2612.33690v1"
+  },
+  "2612.33714v1": {
+    "authors": [
+      "Ofer Grossman",
+      "Tomer Grossman",
+      "Moni Naor",
+      "Jonathan Shulman"
+    ],
+    "category": "cs.DC",
+    "summary": "What information must a protocol or algorithm reveal beyond the value it computes? To study this question we introduce the notion of inevitable knowledge: whether every algorithm or protocol solving a decision problem can be augmented, using little additional work or communication, to solve an associated search problem, say for finding a witness. This notion captures a phenomenon opposite to zero-",
+    "title": "Inevitable Knowledge in Communication Complexity and the LOCAL Model",
+    "url": "http://arxiv.org/abs/2612.33714v1"
+  },
+  "2612.33774v1": {
+    "authors": [
+      "Zitong Li",
+      "Zijun Sun",
+      "Yanning Shen",
+      "Aparna Chandramowlishwaran"
+    ],
+    "category": "cs.DC",
+    "summary": "Semi-structured 2:4 sparsity is the only weight-sparsity pattern that GPUs accelerate across both prefill and decoding, but pruning a large language model to 2:4 loses far more accuracy than 50\\% unstructured pruning. This loss comes from collisions where multiple important weights fall into the same group of four. Existing channel-permutation methods reduce these collisions, but they share a sing",
+    "title": "Fast and Accurate 2:4 Pruning with Per-Block Column Permutations",
+    "url": "http://arxiv.org/abs/2612.33774v1"
+  },
+  "2612.34038v1": {
+    "authors": [
+      "Kento Ueda",
+      "Jun Doi"
+    ],
+    "category": "cs.DC",
+    "summary": "Algebraic T-count optimization can itself become a substantial classical workload for large fault-tolerant quantum circuits. Third-order homogeneous polynomial elimination (TOHPE), for example, repeatedly constructs and reduces a binary constraint matrix and aggregates transformations generated from a quadratic number of parity-table column pairs. We present a distributed multi-GPU implementation ",
+    "title": "Multi-GPU Acceleration of Large-Scale T-Count Optimization",
+    "url": "http://arxiv.org/abs/2612.34038v1"
+  },
+  "2612.34057v1": {
+    "authors": [
+      "Seungwoo Lee",
+      "Jeeheok Bang",
+      "Youngmin Yi"
+    ],
+    "category": "cs.DC",
+    "summary": "Solving sparse linear systems is often the runtime bottleneck of scientific and engineering applications. Many applications repeatedly solve linear systems whose values change but whose sparsity pattern stays the same. For such systems, the analysis can be performed once and reused, and independent systems can be solved together as a batch on the GPU. For matrices with few nonzeros, however, the s",
+    "title": "A GPU Sparse LU Solver for Small Sparse Matrices",
+    "url": "http://arxiv.org/abs/2612.34057v1"
+  },
+  "2612.34076v1": {
+    "authors": [
+      "Biniyam Deressa",
+      "M. Anwar Hasan"
+    ],
+    "category": "cs.DC",
+    "summary": "Reputation-based client selection can delay detection of changes in clients that a federated learning server rarely queries. We quantify how this feedback constraint affects detection and Byzantine participation. When a change affects only a subset of clients and the conditional feedback laws elsewhere remain unchanged, detection probability is at most the false-alarm probability plus the probabil",
+    "title": "ADAPT: Change-Point-Aware Client Selection for Byzantine Federated Learning under Non-Stationary Adversaries",
+    "url": "http://arxiv.org/abs/2612.34076v1"
+  },
+  "2612.34111v1": {
+    "authors": [
+      "Zengzipeng Tang",
+      "Yuxuan Sun",
+      "Jialin Dong",
+      "Sheng Zhou",
+      "Zhisheng Niu"
+    ],
+    "category": "cs.DC",
+    "summary": "Intelligent end devices, such as robots, vehicles, and drones, increasingly require latency-sensitive and computation-intensive large language model (LLM) inference services. Token offloading enables collaborative inference between end devices and edge servers across both prefill and decode. During prefill, prompt tokens are partitioned into chunks and routed to suitable nodes for processing and K",
+    "title": "Hierarchical Adaptive Token Offloading for Device-Edge Collaborative LLM Inference with Speculative Decoding",
+    "url": "http://arxiv.org/abs/2612.34111v1"
+  },
+  "2612.34132v1": {
+    "authors": [
+      "G Vasantha Reddy",
+      "Chandrashekhar Dharmarajan",
+      "Suvarthi Sarkar",
+      "Aryabartta Sahu"
+    ],
+    "category": "cs.DC",
+    "summary": "Serverless computing is a cost-effective, on-demand paradigm for deploying application workflows, but it faces a key challenge in efficient resource allocation. Platforms must provision resources that satisfy Service Level Objectives (SLOs) while minimizing operational cost. In real workflows, execution time depends on input size, but most approaches are input-agnostic, causing SLO violations for ",
+    "title": "C-PCP: Correlation-Aware Proportional Critical Path Scheduling for Input-Sensitive Serverless Workflows",
+    "url": "http://arxiv.org/abs/2612.34132v1"
+  },
+  "2612.34149v1": {
+    "authors": [
+      "Suvarthi Sarkar",
+      "Aditya Gupta",
+      "Salil Kashyap",
+      "Aryabartta Sahu"
+    ],
+    "category": "cs.DC",
+    "summary": "The growing demand for autonomous vehicles (AVs) has led to a surge in real-time sensor data. This demands high computational power for safe navigation. Vehicular edge computing (VEC) enables AVs to offload such computational tasks to roadside base stations (BSs), but frequent redundant processing of similar scenes unnecessarily increases latency, energy use, and limits scalability. This paper pro",
+    "title": "DriveCache: On-Board Compute Caching for Scalable Vehicular Edge Computing Networks",
+    "url": "http://arxiv.org/abs/2612.34149v1"
+  }
+}
