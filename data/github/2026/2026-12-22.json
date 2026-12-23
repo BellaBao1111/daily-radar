@@ -1,0 +1,74 @@
+{
+  "Swift": [
+    {
+      "created": "2026-12-21",
+      "description": "",
+      "name": "21ar/open-ui",
+      "stars": 2682,
+      "url": "https://github.com/21ar/open-ui"
+    },
+    {
+      "created": "2026-12-16",
+      "description": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Map",
+      "name": "yushu-ing/MacOverseas",
+      "stars": 1366,
+      "url": "https://github.com/yushu-ing/MacOverseas"
+    },
+    {
+      "created": "2026-12-19",
+      "description": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。 Port of upstream 3uFPSync with aid native encrypted IPA + 3uTools c1f2 dual-channel install, on-device wireless pairing and built-in loopb",
+      "name": "soci-art/3uFPSync-iOS",
+      "stars": 952,
+      "url": "https://github.com/soci-art/3uFPSync-iOS"
+    },
+    {
+      "created": "2026-12-16",
+      "description": "Voice-driven agent that operates an iPhone in real time, running on the phone.",
+      "name": "DanielOu1208/stardive",
+      "stars": 702,
+      "url": "https://github.com/DanielOu1208/stardive"
+    },
+    {
+      "created": "2026-12-17",
+      "description": "用手机接手电脑上的 Codex 和 Cursor，查看进度、语音回复、远程操作。Control desktop AI coding sessions from your phone or tablet. Personal, non-commercial use only.",
+      "name": "challmy/Sharkode",
+      "stars": 506,
+      "url": "https://github.com/challmy/Sharkode"
+    },
+    {
+      "created": "2026-12-17",
+      "description": "Control your Mac with your voice. Open source, and fast.",
+      "name": "voice-cursor/open-voice-cursor",
+      "stars": 391,
+      "url": "https://github.com/voice-cursor/open-voice-cursor"
+    },
+    {
+      "created": "2026-12-19",
+      "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+      "name": "PycKamil/skyfall",
+      "stars": 364,
+      "url": "https://github.com/PycKamil/skyfall"
+    },
+    {
+      "created": "2026-12-21",
+      "description": "Local-first iOS dashboard for Oura Ring 4 over Bluetooth",
+      "name": "adhikary97/RingScope",
+      "stars": 357,
+      "url": "https://github.com/adhikary97/RingScope"
+    },
+    {
+      "created": "2026-12-16",
+      "description": "Prevent target apps from detecting AI Computer Use clicks on macOS — 100% zero hooks, SIP enabled, pure Kernel Virtual HID (Apple Silicon)",
+      "name": "tu95/Skypro",
+      "stars": 348,
+      "url": "https://github.com/tu95/Skypro"
+    },
+    {
+      "created": "2026-12-19",
+      "description": "Notype: free, private voice dictation for your Mac. Stop typing. Start talking.",
+      "name": "nishant-Tiwari24/notype",
+      "stars": 276,
+      "url": "https://github.com/nishant-Tiwari24/notype"
+    }
+  ]
+}
