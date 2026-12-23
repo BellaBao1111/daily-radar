@@ -1,0 +1,358 @@
+{
+  "2612.34111v1": {
+    "authors": [
+      "Zengzipeng Tang",
+      "Yuxuan Sun",
+      "Jialin Dong",
+      "Sheng Zhou",
+      "Zhisheng Niu"
+    ],
+    "category": "cs.DC",
+    "summary": "Intelligent end devices, such as robots, vehicles, and drones, increasingly require latency-sensitive and computation-intensive large language model (LLM) inference services. Token offloading enables collaborative inference between end devices and edge servers across both prefill and decode. During prefill, prompt tokens are partitioned into chunks and routed to suitable nodes for processing and K",
+    "title": "Hierarchical Adaptive Token Offloading for Device-Edge Collaborative LLM Inference with Speculative Decoding",
+    "url": "http://arxiv.org/abs/2612.34111v1"
+  },
+  "2612.34132v1": {
+    "authors": [
+      "G Vasantha Reddy",
+      "Chandrashekhar Dharmarajan",
+      "Suvarthi Sarkar",
+      "Aryabartta Sahu"
+    ],
+    "category": "cs.DC",
+    "summary": "Serverless computing is a cost-effective, on-demand paradigm for deploying application workflows, but it faces a key challenge in efficient resource allocation. Platforms must provision resources that satisfy Service Level Objectives (SLOs) while minimizing operational cost. In real workflows, execution time depends on input size, but most approaches are input-agnostic, causing SLO violations for ",
+    "title": "C-PCP: Correlation-Aware Proportional Critical Path Scheduling for Input-Sensitive Serverless Workflows",
+    "url": "http://arxiv.org/abs/2612.34132v1"
+  },
+  "2612.34149v1": {
+    "authors": [
+      "Suvarthi Sarkar",
+      "Aditya Gupta",
+      "Salil Kashyap",
+      "Aryabartta Sahu"
+    ],
+    "category": "cs.DC",
+    "summary": "The growing demand for autonomous vehicles (AVs) has led to a surge in real-time sensor data. This demands high computational power for safe navigation. Vehicular edge computing (VEC) enables AVs to offload such computational tasks to roadside base stations (BSs), but frequent redundant processing of similar scenes unnecessarily increases latency, energy use, and limits scalability. This paper pro",
+    "title": "DriveCache: On-Board Compute Caching for Scalable Vehicular Edge Computing Networks",
+    "url": "http://arxiv.org/abs/2612.34149v1"
+  },
+  "2612.34304v1": {
+    "authors": [
+      "Xiaohang Nie",
+      "Zhengxi Yu",
+      "Youling Xiang",
+      "Zihan Guo",
+      "Hanwen Zhu"
+    ],
+    "category": "cs.DC",
+    "summary": "As agents take on longer tasks, limited human attention favors a single persistent interface for conversation, external triggers, and background work. A new message may ask an unrelated question or revise a task already underway. A sequential ReAct loop delays the question, while eager execution can make the revision arrive too late. We introduce O-Machine, an asynchronous harness that lets a sing",
+    "title": "O-Machine: Asynchronous Agent Harnesses for Persistent Intelligence",
+    "url": "http://arxiv.org/abs/2612.34304v1"
+  },
+  "2612.34309v1": {
+    "authors": [
+      "Waris Gill",
+      "Matthew Dressman",
+      "Angela Argentati"
+    ],
+    "category": "cs.DC",
+    "summary": "Threat actors evade the safeguards of generative AI services by rephrasing, translating, obscuring, or splitting refused requests until a variant passes. When an incident is declared, responders must find policy-violating activity across millions of requests, yet per-request detectors miss these variants, and exhaustive human review is infeasible and exposes reviewers to harmful content. We presen",
+    "title": "BEACON: A Scalable System for Investigating Generative AI Abuse",
+    "url": "http://arxiv.org/abs/2612.34309v1"
+  },
+  "2612.34329v1": {
+    "authors": [
+      "Homayoun Maleki",
+      "Nekane Sainz",
+      "Jon Legarda",
+      "Igor Santos-Grueiro"
+    ],
+    "category": "cs.DC",
+    "summary": "Consensus weighted by computation gives power to whoever computes most. Money turns into such power through two channels: it buys more devices under any kind of work, and specialized hardware multiplies what each dollar buys. The multiplier depends on the kind of work. In proof of work, a search, any number of chips can share one puzzle. In a verifiable delay function (VDF), a sequence, each step ",
+    "title": "Search or Sequence? Hardware Advantage of Proof of Work and Verifiable Delay Functions in Consensus",
+    "url": "http://arxiv.org/abs/2612.34329v1"
+  },
+  "2612.34363v1": {
+    "authors": [
+      "Zixuan Chen",
+      "Haiping Wang",
+      "Yuxin Qi",
+      "Zirui Wan",
+      "Hao Wang"
+    ],
+    "category": "cs.DC",
+    "summary": "Multi-agent large language model (LLM) services often share long contexts from one specialized model to another. Recomputing the receiver's key-value (KV) cache repeats prefix work, but existing state-of-the-art migration methods repair the cache only on the receiver and leave sender compute idle. We present \\solution, which co-schedules sender compute, network transfer, and receiver compute to ac",
+    "title": "Co-Optimizing Compute and Network for Fast KV Cache Migration Across LLM Agents",
+    "url": "http://arxiv.org/abs/2612.34363v1"
+  },
+  "2612.34404v1": {
+    "authors": [
+      "Chanyoung Moon",
+      "Jinwoo Jeong",
+      "Jeongseob Ahn"
+    ],
+    "category": "cs.DC",
+    "summary": "LLMs increasingly work as agents that call the model many times per task, and every call resends a growing history. Serving engines reuse the key-value (KV) cache of this history and extend the cache into host memory when GPU memory runs out. However, host memory is becoming scarce and costly. Replaying an agentic SWE-bench trace, we find two regimes. In the recompute regime, the working set of ac",
+    "title": "ZipBack: Agentic LLM Serving with Lossless KV Compression and Write-Back",
+    "url": "http://arxiv.org/abs/2612.34404v1"
+  },
+  "2612.34721v1": {
+    "authors": [
+      "Chunyang Zhao"
+    ],
+    "category": "cs.DC",
+    "summary": "A sparse-attention server can hold a session's main KV history yet fail to reuse it, because the model's index (the per-position keys that select which historical tokens each query attends to) may be evicted while main KV survives. Reusing a prefix therefore requires both state groups to remain valid, addressable, and correctly accounted: a reusable prefix ends at the earliest missing position in ",
+    "title": "FolioKV: State-Complete Prefix Reuse for Disaggregated Sparse-Attention Serving",
+    "url": "http://arxiv.org/abs/2612.34721v1"
+  },
+  "2612.34744v1": {
+    "authors": [
+      "Simon Haepers",
+      "Robin Geens",
+      "Chao Fang",
+      "Marian Verhelst"
+    ],
+    "category": "cs.DC",
+    "summary": "Top-k selection is a critical bottleneck in workloads such as retrieval-augmented generation and long-context sparse attention, where AI accelerators must offload compare-and-swap operations to vector units that are orders of magnitude slower than matrix units. Prior two-stage approximate methods alleviate this bottleneck by partitioning the input into buckets, retaining a few candidates per bucke",
+    "title": "Multi-Stage Approximate Top-k Selection with Hardware-Aware Optimizer on Vector Processors",
+    "url": "http://arxiv.org/abs/2612.34744v1"
+  },
+  "2612.34761v1": {
+    "authors": [
+      "Shuochuan Li",
+      "Dong Wang",
+      "Patanamon Thongtanunam",
+      "Zan Wang",
+      "Wentao Zou"
+    ],
+    "category": "cs.SE",
+    "summary": "Code review is a crucial practice for ensuring software quality, motivating extensive research on automated code review. Recent advances in code agents have further extended automated code review from analyzing isolated code changes to actively exploring repository-level context. However, existing agentic approaches rely on incremental, tool-based exploration and mainly use model parametric knowle",
+    "title": "RAVEN: Repository-Aware Code Review via Context Navigation and Reusable Review Knowledge",
+    "url": "http://arxiv.org/abs/2612.34761v1"
+  },
+  "2612.34836v1": {
+    "authors": [
+      "Soheyla Tofighi",
+      "Patrik Christen"
+    ],
+    "category": "cs.SE",
+    "summary": "Context: Large-scale agent-based economic models store evolving population states and extensive historical output, where retaining and reprocessing full trajectories increases runtime and memory in long simulations. Inquiry: How can memory-aware programming strategies reduce active memory and runtime in array-based economic simulations while preserving the history needed for computation and post-h",
+    "title": "Separating Active State from Historical Output: Memory-Aware Programming Patterns for Agent-Based Economic Models",
+    "url": "http://arxiv.org/abs/2612.34836v1"
+  },
+  "2612.34876v1": {
+    "authors": [
+      "Elijah Kayode Adejumo",
+      "Matteo Vaccargiu",
+      "Brittany Johnson"
+    ],
+    "category": "cs.SE",
+    "summary": "Software design decisions in Open Source Software (OSS) emerge through a deliberative process where a proposal is submitted, the community discusses it, and a verdict is eventually reached. Although this deliberative process shapes the direction of widely used software, the dynamics that determine its outcomes remain poorly understood: who needs to engage for a proposal to succeed, how emotional a",
+    "title": "Engagement, Affect, and Governance Debt in Rust Request for Comments",
+    "url": "http://arxiv.org/abs/2612.34876v1"
+  },
+  "2612.34896v1": {
+    "authors": [
+      "Fabian Meerkötter",
+      "Ragnar Mogk",
+      "Georges Aaron Randrianaina",
+      "Larissa Schmid",
+      "Thomas Degueule"
+    ],
+    "category": "cs.SE",
+    "summary": "AI coding agents have enabled a new class of developers who commit code at volumes an order of magnitude above historical norms. We present a longitudinal, commit-level study of nine such hyperactive AI-augmented developers on GitHub: 146,587 commits across 443 repositories, from September 2025 to April 2026. We study temporal and spatial work patterns, coding agent harness usage, commit character",
+    "title": "What Are They Doing?! A Commit-Level Study of Hyperactive AI-Augmented Developers on GitHub",
+    "url": "http://arxiv.org/abs/2612.34896v1"
+  },
+  "2612.34913v1": {
+    "authors": [
+      "Eunkyeong Lee",
+      "Mihyeon Kim",
+      "Ji-Eun Han",
+      "Minho Lee"
+    ],
+    "category": "cs.SE",
+    "summary": "A mathematical process reward model (PRM) can rank a correct line of code above a faulty alternative yet struggle to locate the first error in a program. How does adaptation change these abilities when mathematical supervision far outweighs data from new domains? We study tool-assisted scientific reasoning and line-level code verification. On Llama, full fine-tuning with a new classifier improves ",
+    "title": "BalPRM: Balanced Multi-Domain Adaptation of Process Reward Models",
+    "url": "http://arxiv.org/abs/2612.34913v1"
+  },
+  "2612.34920v1": {
+    "authors": [
+      "Chong Chen",
+      "Shuohan Wu",
+      "Yuhan Jin",
+      "Yi Sun",
+      "Xiaohu Yang"
+    ],
+    "category": "cs.SE",
+    "summary": "Large language models have enabled autonomous agents that can use tools, complete tasks, and interact with other agents with limited human supervision. This growing agent ecosystem requires reliable mechanisms for agent discovery and delegation. To address this need, the proposed ERC-8004 protocol allows agents to publish on-chain identities and reputation records. However, ERC-8004 also introduce",
+    "title": "Broken Promises: Agent Abuse in the ERC-8004 Ecosystem",
+    "url": "http://arxiv.org/abs/2612.34920v1"
+  },
+  "2612.34971v1": {
+    "authors": [
+      "Elijah Adejumo",
+      "Matteo Vaccargiu",
+      "Brittany Johnson"
+    ],
+    "category": "cs.SE",
+    "summary": "Kubernetes, which has become critical cloud infrastructure, ships three releases a year on a fixed calendar. Before each release, a code freeze stops new work, and the weeks until the release are used to test and stabilize the code. The deadline triggers a rush, as contributors try to merge their code in time for the coming release. Code merged late also reaches users sooner after merging, so it h",
+    "title": "The Code-Freeze Rush in Kubernetes",
+    "url": "http://arxiv.org/abs/2612.34971v1"
+  },
+  "2612.35005v1": {
+    "authors": [
+      "Roger de Souza Passos",
+      "Antonio Tadeu Azevedo Gomes"
+    ],
+    "category": "cs.DC",
+    "summary": "The Santos Dumont supercomputer (SDumont) is a strategic research infrastructure in Brazil. Despite its role in promoting cutting-edge research, there is still no quantitative assessment of its impact on the Brazilian scientific community. Public investments in large-scale research infrastructures such as SDumont demand credible evaluation methods to inform policymakers, funding agencies, and infr",
+    "title": "A sociotechnical analysis of the influence of the Santos Dumont supercomputer on Brazilian scientific production and collaboration",
+    "url": "http://arxiv.org/abs/2612.35005v1"
+  },
+  "2612.35034v1": {
+    "authors": [
+      "Siddhant Ray",
+      "Ganesh Ananthanarayanan",
+      "Xenofon Foukas",
+      "Sanjeev Mehrotra",
+      "Bozidar Radunovic"
+    ],
+    "category": "cs.DC",
+    "summary": "Physical AI applications increasingly rely on fleets of robots executing long-horizon tasks, which contain individual milestones with different computational requirements. Serving these tasks using a single generalist model is inefficient as expensive models waste compute on simpler milestones, while lightweight models compromise reliability on harder ones. While milestone-specific models can impr",
+    "title": "Mixture of Components (MoC): Composable Models and Efficient Serving for Long-Horizon Physical AI Inference",
+    "url": "http://arxiv.org/abs/2612.35034v1"
+  },
+  "2612.35107v1": {
+    "authors": [
+      "Shehroz Khan",
+      "Ashir Kulshreshtha",
+      "Tanwir Ahmad",
+      "Dragos Truscan"
+    ],
+    "category": "cs.SE",
+    "summary": "ARBB (Agentic Rest Black Box) is an automated black-box testing tool for REST APIs. It derives tests from the OpenAPI specification and aims to maximize API operation coverage and fault detection. It employs LLM-based agents and reward-driven test generation to explore API behavior, while metamorphic relations are used to detect faults beyond HTTP server errors. Agent reasoning is performed asynch",
+    "title": "ARBB: A Tool for Agentic Black-Box Testing of REST APIs with Metamorphic Oracles",
+    "url": "http://arxiv.org/abs/2612.35107v1"
+  },
+  "2612.35119v1": {
+    "authors": [
+      "Henry R. Ehrenberg",
+      "Vincent Sunn Chen",
+      "Austin W. Hanjie",
+      "Gabriel Orlanski",
+      "Devjeet Raj Roy"
+    ],
+    "category": "cs.SE",
+    "summary": "Coding agents are expected to perform like senior engineers: they are tasked with building features from underspecified requirements, investigating and fixing bugs from user-reported symptoms, and writing high-quality code that meets broader codebase standards. However, popular benchmarks evaluate agents like \"junior\" software engineers, with highly specified instructions and a focus on behavioral",
+    "title": "Senior SWE-bench: Evaluating Coding Agents as Senior Software Engineers",
+    "url": "http://arxiv.org/abs/2612.35119v1"
+  },
+  "2612.35176v1": {
+    "authors": [
+      "Sadegh AlMahdi Kazemi Zarkouei",
+      "Ali Shokri"
+    ],
+    "category": "cs.SE",
+    "summary": "Migrating legacy C code to Rust aims to improve software safety while preserving program behavior. This poses challenges for program comprehension, as transpilers need to correctly interpret source-program semantics and account for differences in memory management, pointer semantics, and error handling. However, it remains unclear whether the safety-oriented transformations of existing transpilers",
+    "title": "What Passing Tests Fail to Reveal About Automated C-to-Rust Translation",
+    "url": "http://arxiv.org/abs/2612.35176v1"
+  },
+  "2612.35218v1": {
+    "authors": [
+      "Sixing Lin",
+      "Jinqi Hua",
+      "Zhengyan Guo",
+      "Jialiang Huang",
+      "Linzhi Zheng"
+    ],
+    "category": "cs.DC",
+    "summary": "AI agents introduce a new class of cloud workloads that construct workflows at runtime, progressively modifying files, processes, and other environment state. Unlike conventional serverless workloads, agent environments must persist across operations with widely varying resource demands, forcing existing platforms to either retain underutilized resources or incur costly state transitions. Our char",
+    "title": "AgentENV: Scaling Execution Environments for AI Agents",
+    "url": "http://arxiv.org/abs/2612.35218v1"
+  },
+  "2612.35219v1": {
+    "authors": [
+      "Jhih-ci Chao",
+      "Win Moe",
+      "Aung San Khaing"
+    ],
+    "category": "cs.SE",
+    "summary": "Do the SQL checks in EnterpriseOps-Gym capture what enterprise users ask agents to do, and how do errors in those checks affect reported scores? We investigate all 649 public tasks through mechanical screening, human execution and review of recorded traces. We find contradictory assertions, checks that accept duplicate records and expected values that the available tools cannot produce. For each o",
+    "title": "Testing the Test Oracles of Enterprise Agents: An Execution-Grounded Audit of EnterpriseOps-Gym",
+    "url": "http://arxiv.org/abs/2612.35219v1"
+  },
+  "2612.35240v1": {
+    "authors": [
+      "Ziming Mao",
+      "Zhongjie Chen",
+      "Jiaxiang Yu",
+      "William X. Zheng",
+      "Yifan Qiao"
+    ],
+    "category": "cs.DC",
+    "summary": "Large scale-up domains (e.g. NVIDIA's NVL72, AMD's Helios) are increasingly deployed for inference workloads, typically hosting multiple model replicas. Unfortunately, existing inference engines are designed so that each replica independently handles requests with no awareness of other replicas, storing duplicated model weights and KV cache. They also lack communication management in the scale-up ",
+    "title": "StarInfer: Pooling Memory at Rack Scale for Inference in Large Scale-Up Domains",
+    "url": "http://arxiv.org/abs/2612.35240v1"
+  },
+  "2612.35255v1": {
+    "authors": [
+      "Ashraf Abdul-Muumin",
+      "Yuxin Zi",
+      "Kaushik Roy"
+    ],
+    "category": "cs.SE",
+    "summary": "Simulation question answering (QA) tests which properties of a simulated outcome an agent can predict from partial observations. Which computations should an agent prepare if it can acquire only a few tools before it sees the question? We study question imagination to anticipate demand for tools and tool imagination to extend what the agent can compute. The agent links each proposed tool to an ima",
+    "title": "From Imagining Questions to Imagining Tools: Building Executable World Models for Simulation Question Answering",
+    "url": "http://arxiv.org/abs/2612.35255v1"
+  },
+  "2612.35280v1": {
+    "authors": [
+      "Peyman Eftekhari",
+      "Seyyed Kasra Mortazavi",
+      "Reza Farahani",
+      "Robert Legenstein",
+      "Martin Gebser"
+    ],
+    "category": "cs.DC",
+    "summary": "Radio access network (RAN) slicing must preserve quality of service (QoS) under time-varying traffic and noisy telemetry, while online trial-and-error control can be unsafe. We study whether next-step QoS forecasting can provide useful advance information for conservative scheduling when telemetry is distributed across RAN clusters. The framework first trains a cluster-level federated PatchTST for",
+    "title": "Federated QoS Forecasting for QoS-Critical Offline RAN Slice Scheduling",
+    "url": "http://arxiv.org/abs/2612.35280v1"
+  },
+  "2612.35337v1": {
+    "authors": [
+      "Nhan Pham",
+      "Harikrishna Sivvala",
+      "Manisha Verma",
+      "Biswa Sengupta"
+    ],
+    "category": "cs.SE",
+    "summary": "Verifier-gated loops can repair errors or damage correct work in agentic workflows. We establish conditions under which locally non-harmful loops jointly preserve final accuracy relative to one-pass execution, under binary correctness and stated dependence assumptions. In chains with fixed conditional mechanisms and input-independent loop rates, isolated local non-harm checks suffice when downstre",
+    "title": "Verification Loops in Agentic Workflows: When They Help, When They Hurt, and Where to Place Them",
+    "url": "http://arxiv.org/abs/2612.35337v1"
+  },
+  "2612.35367v1": {
+    "authors": [
+      "José Guedes",
+      "Filipe F. Correia",
+      "Pavlína Wurzel Gonçalves"
+    ],
+    "category": "cs.SE",
+    "summary": "AI coding assistants have become ubiquitous in software development, yet concerns remain that they may compromise code security and developers' ability to assess it. We replicated and extended a previous experiment investigating the effect of AI assistance on code security. In our study, 53 participants completed five security-sensitive programming tasks under one of three conditions: no AI assist",
+    "title": "Prompt, Guide, Verify: Preventing Security Defects Through Security-Aware Developer-AI Interaction",
+    "url": "http://arxiv.org/abs/2612.35367v1"
+  },
+  "2612.35488v1": {
+    "authors": [
+      "Ming Chen",
+      "Chengrui Gao",
+      "Rong-Xi Tan",
+      "Peng Xie",
+      "Ruo-Tong Chen"
+    ],
+    "category": "cs.SE",
+    "summary": "In Electronic Design Automation (EDA), physical design largely determines a chip's power, performance, and area (PPA). While some AI-for-EDA approaches tune flow parameters, we ask whether Large Language Model (LLM) agents can design and implement placement and routing algorithms from scratch without existing EDA engines. To our knowledge, we are the first to show that the resulting tools can outp",
+    "title": "LLM Agents Can Beat Commercial EDA Tool from Scratch",
+    "url": "http://arxiv.org/abs/2612.35488v1"
+  }
+}
