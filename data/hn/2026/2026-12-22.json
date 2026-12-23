@@ -1,4 +1,18 @@
 {
+  "50991571": {
+    "author": "Eginn-33",
+    "comments": 1,
+    "points": 8,
+    "title": "Show HN: DuoInput – share one keyboard and mouse between Mac and Windows",
+    "url": "https://github.com/Eginn-33/DuoInput"
+  },
+  "50994869": {
+    "author": "ibobev",
+    "comments": 2,
+    "points": 13,
+    "title": "Curved-space VR rendering using flat-space game engines",
+    "url": "https://jcgt.org/published/0015/02/05/"
+  },
   "50995450": {
     "author": "prest",
     "comments": 0,
@@ -8,15 +22,15 @@
   },
   "50998293": {
     "author": "hn_acker",
-    "comments": 50,
-    "points": 241,
+    "comments": 66,
+    "points": 285,
     "title": "New York governor vetoes threat to the open web",
     "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web"
   },
   "51000559": {
     "author": "madars",
-    "comments": 39,
-    "points": 131,
+    "comments": 44,
+    "points": 145,
     "title": "Bike Around NYC",
     "url": "https://bikenyc.netlify.app/"
   },
@@ -29,50 +43,50 @@
   },
   "51002402": {
     "author": "HermanMartinus",
-    "comments": 2,
-    "points": 31,
+    "comments": 6,
+    "points": 45,
     "title": "Melbourne, One Tram Stop at a Time",
     "url": "https://teddyaryono.dev/melbourne-one-tram-stop-at-a-time/"
   },
   "51005157": {
     "author": "n03dic0de3",
-    "comments": 239,
-    "points": 453,
+    "comments": 245,
+    "points": 468,
     "title": "Bosch launches official heat pump APIs for local and remote access",
     "url": "https://developer.bosch-homecomfortgroup.com/"
   },
   "51006486": {
     "author": "jgoyvaerts",
-    "comments": 607,
-    "points": 712,
+    "comments": 630,
+    "points": 748,
     "title": "Linux on Apple Silicon M1-M6",
     "url": "https://aurorasilicon.org/"
   },
   "51006911": {
     "author": "Topfi",
-    "comments": 151,
-    "points": 477,
+    "comments": 164,
+    "points": 489,
     "title": "Endometriosis: A cancer-like phenomenon",
     "url": "https://www.intechopen.com/chapters/1241764"
   },
   "51008021": {
     "author": "Insanity",
-    "comments": 267,
-    "points": 171,
+    "comments": 327,
+    "points": 207,
     "title": "Ask HN: Best book you read in 2026?",
     "url": "https://news.ycombinator.com/item?id=51008021"
   },
   "51008586": {
     "author": "notfried",
-    "comments": 250,
-    "points": 1224,
+    "comments": 260,
+    "points": 1286,
     "title": "Mistral Discovery: Frontier AI in the hands of scientists",
     "url": "https://mistral.ai/news/mistral-discovery/"
   },
   "51008888": {
     "author": "surprisetalk",
-    "comments": 42,
-    "points": 351,
+    "comments": 53,
+    "points": 451,
     "title": "Tell HN: Upvote interesting stories on /newest",
     "url": "https://news.ycombinator.com/item?id=51008888"
   },
@@ -99,43 +113,43 @@
   },
   "51012156": {
     "author": "iamronaldo",
-    "comments": 478,
-    "points": 856,
+    "comments": 552,
+    "points": 975,
     "title": "Starship Caught",
     "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt"
   },
   "51012173": {
     "author": "xnx",
-    "comments": 67,
-    "points": 192,
+    "comments": 89,
+    "points": 238,
     "title": "Google got Gemini back to the frontier",
     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/"
   },
   "51012335": {
     "author": "madars",
-    "comments": 52,
-    "points": 134,
+    "comments": 62,
+    "points": 149,
     "title": "Anthropic's Crypto-Notes",
     "url": "https://github.com/anthropics/crypto-notes"
   },
   "51012902": {
     "author": "angry_octet",
-    "comments": 8,
-    "points": 69,
+    "comments": 10,
+    "points": 82,
     "title": "My challenge to everyone making TLA+ model checkers",
     "url": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/"
   },
   "51012951": {
     "author": "Seattle3503",
-    "comments": 117,
-    "points": 303,
+    "comments": 150,
+    "points": 332,
     "title": "OpenRouter Introduces \"Verified ZDR\"",
     "url": "https://openrouter.ai/blog/announcements/verified-zdr/"
   },
   "51013015": {
     "author": "closetheloopdev",
-    "comments": 129,
-    "points": 261,
+    "comments": 154,
+    "points": 309,
     "title": "The Blood programming language",
     "url": "https://github.com/anomalyco/blood"
   },
@@ -148,15 +162,15 @@
   },
   "51013783": {
     "author": "velmu",
-    "comments": 7,
-    "points": 44,
+    "comments": 9,
+    "points": 55,
     "title": "Making AI represent knowledge more accurately using less space",
     "url": "https://arxiv.org/abs/2612.32595"
   },
   "51014069": {
     "author": "tosh",
-    "comments": 32,
-    "points": 43,
+    "comments": 45,
+    "points": 57,
     "title": "BOOX Picco",
     "url": "https://shop.boox.com/products/picco"
   },
@@ -169,31 +183,38 @@
   },
   "51014479": {
     "author": "perks_12",
-    "comments": 14,
-    "points": 81,
+    "comments": 33,
+    "points": 138,
     "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
     "url": "https://mistral.ai/pricing/"
   },
   "51015022": {
     "author": "erulabs",
-    "comments": 2,
-    "points": 18,
+    "comments": 4,
+    "points": 36,
     "title": "Forgejo source repository compromised by disgruntled contributor",
     "url": "https://social.anoxinon.de/@Codeberg/117831508891479730"
   },
   "51015090": {
     "author": "Philpax",
-    "comments": 1,
-    "points": 27,
+    "comments": 10,
+    "points": 45,
     "title": "An update on OpenAI's approach to safety cases",
     "url": "https://openai.com/index/openai-safety-cases-update/"
   },
   "51015197": {
     "author": "ENadyr",
-    "comments": 9,
-    "points": 38,
+    "comments": 24,
+    "points": 68,
     "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
     "url": "https://tellviolet.com/"
+  },
+  "51015316": {
+    "author": "ingve",
+    "comments": 8,
+    "points": 30,
+    "title": "Web images leak private information",
+    "url": "https://johnaugust.com/2026/web-images-quietly-leak-private-information"
   },
   "51015455": {
     "author": "ingve",
@@ -204,9 +225,44 @@
   },
   "51015578": {
     "author": "asxndu",
-    "comments": 1,
-    "points": 12,
+    "comments": 10,
+    "points": 25,
     "title": "Insectothopter, a tiny robot from the 70s by the CIA",
     "url": "https://www.cia.gov/legacy/museum/artifact/insectothopter/"
+  },
+  "51016158": {
+    "author": "flimp",
+    "comments": 2,
+    "points": 20,
+    "title": "I love you, William Morris",
+    "url": "https://www.deadlanguagesociety.com/p/i-love-you-william-morris"
+  },
+  "51016173": {
+    "author": "unpredict",
+    "comments": 1,
+    "points": 42,
+    "title": "A woman who mapped the moon",
+    "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/"
+  },
+  "51016262": {
+    "author": "peter_d_sherman",
+    "comments": 10,
+    "points": 15,
+    "title": "What made Bell Labs special? (2012) [pdf]",
+    "url": "https://sites.stat.columbia.edu/gelman/research/published/bell.pdf"
+  },
+  "51016339": {
+    "author": "jaronp",
+    "comments": 25,
+    "points": 38,
+    "title": "letting go of an identity",
+    "url": "https://jaronpate.com/writing/2026/letting-go"
+  },
+  "51016411": {
+    "author": "brushfoot",
+    "comments": 6,
+    "points": 73,
+    "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+    "url": "https://news.ycombinator.com/item?id=51016411"
   }
 }
