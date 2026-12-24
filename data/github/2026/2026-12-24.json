@@ -1,0 +1,146 @@
+{
+  "C++": [
+    {
+      "created": "2026-12-21",
+      "description": "UIKit-style cross-platform C++20 UI framework with views, controls, navigation, gestures, spring animations, and glass materials for iOS, macOS, Android, and Web",
+      "name": "ktiays/UiUi",
+      "stars": 487,
+      "url": "https://github.com/ktiays/UiUi"
+    },
+    {
+      "created": "2026-12-19",
+      "description": "Killzone 2 running natively on Windows, Linux and Steam Deck, built from your own copy of the game. Not an emulator: the original PS3 code is translated to x86-64, with a Vulkan renderer. Full campaig",
+      "name": "dodoflump/K2XPC",
+      "stars": 384,
+      "url": "https://github.com/dodoflump/K2XPC"
+    },
+    {
+      "created": "2026-12-20",
+      "description": "Interactive cloth simulation in C++ and WebAssembly. Try freehand cutting, multilayer clothing, wind and inertia in your browser.",
+      "name": "ycwdjb599-hub/ThreadFit",
+      "stars": 361,
+      "url": "https://github.com/ycwdjb599-hub/ThreadFit"
+    },
+    {
+      "created": "2026-12-23",
+      "description": "Engines you can drive from your terminal. Every sound is simulated live in C++",
+      "name": "Meenic/firing-order",
+      "stars": 331,
+      "url": "https://github.com/Meenic/firing-order"
+    },
+    {
+      "created": "2026-12-20",
+      "description": "Independent NX2 emulator built from scratch for PS5. NOT a fork of Lichii or any Yuzu-derived project.",
+      "name": "mihawk-99/PS5_Mariachii",
+      "stars": 302,
+      "url": "https://github.com/mihawk-99/PS5_Mariachii"
+    },
+    {
+      "created": "2026-12-19",
+      "description": "Lightweight Windows C++20/D3D11/DirectComposition cursor overlay that smoothly morphs a Skydive-style arrow into a sleek comet trail when moving fast.",
+      "name": "lyfiiu/FluidCursor",
+      "stars": 250,
+      "url": "https://github.com/lyfiiu/FluidCursor"
+    },
+    {
+      "created": "2026-12-18",
+      "description": "Offline MoE + Engram C++ inference engine running 35B–57B models on 6–10 W edge CPUs (Intel N100) with zero swap.",
+      "name": "marcin-titkin/dynamic-engram-engine",
+      "stars": 174,
+      "url": "https://github.com/marcin-titkin/dynamic-engram-engine"
+    },
+    {
+      "created": "2026-12-18",
+      "description": "Zero-retraining runtime refusal-direction projection (--decensor) for llama.cpp and llamAmpere",
+      "name": "JakeATX/freeweights",
+      "stars": 147,
+      "url": "https://github.com/JakeATX/freeweights"
+    },
+    {
+      "created": "2026-12-19",
+      "description": "Native PC port of Enter the Matrix (original Xbox): ultrawide, frame generation, free camera, HD textures, DualSense support. Bring your own game.",
+      "name": "TheRealAfsan/Enter-the-Matrix-Remastered",
+      "stars": 121,
+      "url": "https://github.com/TheRealAfsan/Enter-the-Matrix-Remastered"
+    },
+    {
+      "created": "2026-12-18",
+      "description": "Hearth & Levy is a native multiplayer RTS about growing a town, trading with neighbours and raising a watch from the people who live there. Built in C++ with Vulkan and TreeGen.",
+      "name": "SamG-Coder/hearth-and-levy",
+      "stars": 119,
+      "url": "https://github.com/SamG-Coder/hearth-and-levy"
+    }
+  ],
+  "Rust": [
+    {
+      "created": "2026-12-20",
+      "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
+      "name": "qybaihe/skyphone",
+      "stars": 1086,
+      "url": "https://github.com/qybaihe/skyphone"
+    },
+    {
+      "created": "2026-12-20",
+      "description": "Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2",
+      "name": "Sujalx77/Rustyrar",
+      "stars": 815,
+      "url": "https://github.com/Sujalx77/Rustyrar"
+    },
+    {
+      "created": "2026-12-22",
+      "description": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+      "name": "erfanzar/inferrax",
+      "stars": 670,
+      "url": "https://github.com/erfanzar/inferrax"
+    },
+    {
+      "created": "2026-12-19",
+      "description": "A Rust virtual machine manager with a Craft interface, guided OS setup and native virtualization.",
+      "name": "storytold/boxcraft",
+      "stars": 429,
+      "url": "https://github.com/storytold/boxcraft"
+    },
+    {
+      "created": "2026-12-20",
+      "description": "Pure-Rust iMessage protocol client, CLI, and step-by-step protocol cookbook (ADI, NAC, GSA, MME, IDS, BAA, APNs, PQ3/Tetra, MMCS, CloudKit PCS, Key Transparency)",
+      "name": "ehmo/imsg",
+      "stars": 413,
+      "url": "https://github.com/ehmo/imsg"
+    },
+    {
+      "created": "2026-12-20",
+      "description": "Rust 5G NR phone (UE) for the ESP32-S3, an iteration on NoModem",
+      "name": "HeroesLament/newmodem",
+      "stars": 377,
+      "url": "https://github.com/HeroesLament/newmodem"
+    },
+    {
+      "created": "2026-12-22",
+      "description": "A native, minimal macOS spreadsheet app, inspired by Apple Notes.",
+      "name": "taylorotwell/tables",
+      "stars": 373,
+      "url": "https://github.com/taylorotwell/tables"
+    },
+    {
+      "created": "2026-12-19",
+      "description": "Lightweight native Rust replacements for Windows 11 Start Menu, Search, File Explorer, and Taskbar.",
+      "name": "Watchdogitsme/Win-lite",
+      "stars": 311,
+      "url": "https://github.com/Watchdogitsme/Win-lite"
+    },
+    {
+      "created": "2026-12-18",
+      "description": "Same drop, standalone & ultra-light — native Xiaomi HyperConnect file transfer (50-60 MB/s) & clipboard sync on Windows & Linux in pure Rust, zero official binaries (~22 MB RAM). ｜ 同样的互传，彻底独立更轻盈 — 纯 R",
+      "name": "Aurum807/mi-hyperconnect-lite",
+      "stars": 293,
+      "url": "https://github.com/Aurum807/mi-hyperconnect-lite"
+    },
+    {
+      "created": "2026-12-20",
+      "description": "Rustify is a music app written in Rust, making it fast and resource-efficient",
+      "name": "Davidonchik/rustify",
+      "stars": 282,
+      "url": "https://github.com/Davidonchik/rustify"
+    }
+  ]
+}
