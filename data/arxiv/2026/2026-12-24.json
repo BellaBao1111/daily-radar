@@ -1,0 +1,183 @@
+{
+  "2612.38310v1": {
+    "authors": [
+      "Sharifa Sultana",
+      "Navid B. Saleh"
+    ],
+    "category": "cs.HC",
+    "summary": "AI is entering real-world engineering, from water treatment and agriculture to infrastructure planning, and it is increasingly declared ready on the strength of accuracy, robustness, and data. These are verification criteria: they show that a system was built right, not that it is the right system for the people who will live with it. Engineering practice has no requirement type, validation step, ",
+    "title": "Verified but Not Validated: Community Recognition as an Engineering Requirement for AI in Real-World Systems",
+    "url": "http://arxiv.org/abs/2612.38310v1"
+  },
+  "2612.38316v1": {
+    "authors": [
+      "Michael Joseph Sack",
+      "Lili Mkrtchyan",
+      "Hee Rin Lee",
+      "Malte F. Jung",
+      "Angelique Taylor"
+    ],
+    "category": "cs.HC",
+    "summary": "Medical crash carts become prominent during emergency care, but their availability depends on work before and after bedside use. HRI studies of clinical teamwork, workplace integration, and robot maintenance establish the importance of supporting labor, largely around robots in use. We argue that a robot's task boundary tends to become the boundary of the system built around it, while the work tha",
+    "title": "Beyond the Bedside: Task Boundaries and Readiness Work in Hospital Robotics",
+    "url": "http://arxiv.org/abs/2612.38316v1"
+  },
+  "2612.38397v1": {
+    "authors": [
+      "Mingyue Tang",
+      "Chang Lu",
+      "Aiden Wefel",
+      "Joseph Torrellas",
+      "Elahe Soltanaghai"
+    ],
+    "category": "cs.HC",
+    "summary": "Gaze-based swipe typing offers a promising approach to silent, hands-free text entry in virtual reality, but conventional QWERTY layouts are poorly suited to imprecise, jittery gaze and lack a natural mechanism for signaling swipe boundaries. We present GazeSwipe, which jointly redesigns the keyboard and decoder for gaze interaction. GazeSwipe places 26 letters on 15 grouped keys arranged in a rin",
+    "title": "Circular Gaze Keyboard with LLM-Assisted Text Entry in Virtual Reality",
+    "url": "http://arxiv.org/abs/2612.38397v1"
+  },
+  "2612.38399v1": {
+    "authors": [
+      "Jieyi Zhang",
+      "Ye Duan",
+      "Liyang Zhang",
+      "Chiu Hung Ng",
+      "Kaihang Zhang"
+    ],
+    "category": "cs.HC",
+    "summary": "With the increasing adoption of algorithmic hiring systems, concerns about their fairness have grown. Efforts to enhance fairness largely take the decision-maker's perspective, designing and assessing algorithms at the system level against particular fairness metrics (e.g., statistical parity (SP) and equalized odds (EO)). Applicants, however, may perceive fairness differently. As decision subject",
+    "title": "Eliciting Applicants' Perceptions of Fairness in Algorithmic Hiring",
+    "url": "http://arxiv.org/abs/2612.38399v1"
+  },
+  "2612.38459v1": {
+    "authors": [
+      "Xinfang Tian",
+      "Zheng Ju",
+      "Yi Shan",
+      "Jun-Hsiang Yao",
+      "Yuheng Zhao"
+    ],
+    "category": "cs.HC",
+    "summary": "Travel itineraries continue to evolve as travelers discover new places and activities through social media and other online sources. Existing tools support place extraction and itinerary generation, but offer limited support for assessing and integrating new discoveries into evolving plans. A formative study identified three challenges: preserving source context and reasons for interest, assessing",
+    "title": "DRIFT: Supporting Progressive Integration of Social Media Discoveries into Evolving Travel Plans",
+    "url": "http://arxiv.org/abs/2612.38459v1"
+  },
+  "2612.38782v1": {
+    "authors": [
+      "Yuheng Liu",
+      "Weining Chen",
+      "Tong Sheng",
+      "Zhenhui Peng"
+    ],
+    "category": "cs.HC",
+    "summary": "Many people use photo collections to recall and reflect on personal events, a practice that can support emotional well-being. Conversational agents (CAs) can support this process via interactive guidance, yet little work has explored their design and user experience in photo-based memory recall and reflection. To fill this gap, we present MemoryMate, a non-clinical photo-recall and self-reflection",
+    "title": "MemoryMate: Exploring Conversational Guidance to Foster Photo-Based Memory Recall and Reflection",
+    "url": "http://arxiv.org/abs/2612.38782v1"
+  },
+  "2612.38835v1": {
+    "authors": [
+      "Chih-Hung Lee",
+      "Yu Zhang",
+      "Hewen Zhang",
+      "Qihan Zhao",
+      "Xiaowan Xu"
+    ],
+    "category": "cs.HC",
+    "summary": "Existing olfactory interfaces support selecting, combining, and generating scents, yet editing existing scents remains less explored. We present ScentRemix, an AI-assisted system for iterative, language-guided scent editing that keeps a scent base as a perceptual reference while adding adjustable scent materials. 6 modifiers were refined through consultation with 7 experts. A mixed-methods study w",
+    "title": "ScentRemix: Exploring Natural-Language Olfactory Editing of Existing Scents",
+    "url": "http://arxiv.org/abs/2612.38835v1"
+  },
+  "2612.38879v1": {
+    "authors": [
+      "Sieun Kim",
+      "Junho Myung",
+      "Sohyun Park",
+      "Soohyun Cho",
+      "Taewan Kim"
+    ],
+    "category": "cs.HC",
+    "summary": "AI character platforms allow youth to create and share characters with whom they and others can form relationships. Yet research has largely examined youth as users, leaving unclear how creating these relational artifacts shapes their experiences of self, relationships, and creative responsibility. We conducted four months of online community observation and interviews with ten creators aged 13-23",
+    "title": "From Another Me to Someone Else's Companion: How Youth Author Relationships Through AI Characters",
+    "url": "http://arxiv.org/abs/2612.38879v1"
+  },
+  "2612.39040v1": {
+    "authors": [
+      "Walther Neuper",
+      "Jørgen Villadsen"
+    ],
+    "category": "cs.HC",
+    "summary": "The 14th International Workshop on Theorem Proving Components for Educational Software (ThEdu'25) took place on 2 August 2025 at the 30th International Conference on Automated Deduction (CADE-30) in Stuttgart, Germany. Its successor (ThEdu'26) took place on 19 July 2026 at the Federated Logic Conference (FLoC'26) in Lisbon, Portugal. Both workshops attracted more than a dozen participants each; ho",
+    "title": "Proceedings 14th and 15th International Workshop on Theorem proving components for Educational software",
+    "url": "http://arxiv.org/abs/2612.39040v1"
+  },
+  "2612.39165v1": {
+    "authors": [
+      "Miguel Baidal",
+      "Erik Derner",
+      "Petr Kadera"
+    ],
+    "category": "cs.HC",
+    "summary": "N-of-1 trials compare an intervention with a control in the same person, and wearable devices can support them by recording digital biomarkers, such as pulse rate variability, over long periods and outside the clinic. The wearable can easily be treated as a fixed ruler, whose measurement error is the same in every period and cancels out when the periods are compared. We argue that, in an N-of-1 tr",
+    "title": "The wearable as part of the N-of-1 trial: measurement error, feedback and the role of agentic artificial intelligence",
+    "url": "http://arxiv.org/abs/2612.39165v1"
+  },
+  "2612.39227v1": {
+    "authors": [
+      "Vladislav Sukhorukov",
+      "Gang Li"
+    ],
+    "category": "cs.HC",
+    "summary": "Understanding and predicting human performance during complex multi-step tasks remains a challenge for human-computer interaction. Chess provides a contained environment for investigating multi-step cognition, supported by prior theories of expertise and pattern recognition. Using pre-move EEG data from 21 participants completing 23 chess puzzles, our research extends previous chess expertise clas",
+    "title": "Predicting Chess Puzzle Outcomes from Pre-Move EEG: Towards a Human Model of Multi-Step Problem Solving",
+    "url": "http://arxiv.org/abs/2612.39227v1"
+  },
+  "2612.39256v1": {
+    "authors": [
+      "Mingyuan Zhong",
+      "James Fogarty",
+      "Jacob O. Wobbrock"
+    ],
+    "category": "cs.HC",
+    "summary": "LLM personas are increasingly used in human-centered evaluation tasks, including user experience and accessibility evaluation, yet their effectiveness across tasks remains under-explored. There is especially strong concern when LLMs are used to represent people with different needs and lived experiences. We surveyed and analyzed 27 open datasets to investigate: (1) when to use persona-based prompt",
+    "title": "Guidelines for Using LLM-Based Personas in Automated Evaluation: Lessons from 27 Human-Centered Datasets",
+    "url": "http://arxiv.org/abs/2612.39256v1"
+  },
+  "2612.39371v1": {
+    "authors": [
+      "Jing He",
+      "Minghui Zhang",
+      "Tingting Li",
+      "Ruiyao Lu",
+      "Junyi Lin"
+    ],
+    "category": "cs.HC",
+    "summary": "Micro-expression recognition (MER) requires capturing subtle facial movements with low computational cost and providing interpretable decision evidence for edge deployment, yet existing deep models typically learn latent representations from facial images, incurring substantial resource overhead and offering limited process-level interpretability. In this paper, we propose M2E, a lightweight MER f",
+    "title": "M2E: Lightweight Motion-to-Emotion Inference for Edge-Oriented Micro-Expression Recognition",
+    "url": "http://arxiv.org/abs/2612.39371v1"
+  },
+  "2612.39477v1": {
+    "authors": [
+      "Chenyang Wang",
+      "Filippo Forte",
+      "Léane Wettstein",
+      "Steven P. Dow",
+      "Pierre Dillenbourg"
+    ],
+    "category": "cs.HC",
+    "summary": "Enabling students to argue a position can foster higher-order thinking skills such as critical thinking. However, educators often struggle to scale argumentation exercises, especially in large classes, due to limited class time, difficulties in matching suitable peers, and students' reluctance to genuinely disagree. We present ArgueSpark, an LLM-powered agent designed to support peer-argumentation",
+    "title": "Arguing with a Peer or an AI? Designing an LLM-driven Argumentation Agent to Foster Critical Thinking",
+    "url": "http://arxiv.org/abs/2612.39477v1"
+  },
+  "2612.39567v1": {
+    "authors": [
+      "Nam Huynh",
+      "Samiul Mushfik",
+      "Egawati Panjei",
+      "Sanjana Mudduluru",
+      "Jie Cao"
+    ],
+    "category": "cs.HC",
+    "summary": "Developers and artificial intelligence (AI) coding agents can edit the same code several times before a commit. Edits made between commits may never enter Git's history, and the prompts and decisions behind them can be lost. We present Vibe-It, a Visual Studio Code extension that keeps this history. Vibe-It automatically attributes an edit to an AI agent only when replaying a recorded agent operat",
+    "title": "Vibe-It: Tracking AI Code Contributions and Developer Decisions across Revisions",
+    "url": "http://arxiv.org/abs/2612.39567v1"
+  }
+}
