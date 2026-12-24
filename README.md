@@ -4,10 +4,11 @@ A small bot that keeps a daily log of what is happening in tech: the Hacker News
 front page, fast-rising new GitHub repositories, and fresh arXiv papers. Each run
 picks a random subset of sources, so coverage varies from day to day.
 
-**44** daily digests so far · snapshots: hn 34, github 34, arxiv 37
+**45** daily digests so far · snapshots: hn 34, github 34, arxiv 38
 
 ## Recent digests
 
+- [2026-12-24](digests/2026/2026-12-24.md)
 - [2026-12-23](digests/2026/2026-12-23.md)
 - [2026-12-22](digests/2026/2026-12-22.md)
 - [2026-12-21](digests/2026/2026-12-21.md)
@@ -21,7 +22,6 @@ picks a random subset of sources, so coverage varies from day to day.
 - [2026-12-13](digests/2026/2026-12-13.md)
 - [2026-12-12](digests/2026/2026-12-12.md)
 - [2026-12-11](digests/2026/2026-12-11.md)
-- [2026-12-10](digests/2026/2026-12-10.md)
 
 ## Trending on Hacker News this week
 
