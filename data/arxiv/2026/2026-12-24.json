@@ -167,6 +167,53 @@
     "title": "Arguing with a Peer or an AI? Designing an LLM-driven Argumentation Agent to Foster Critical Thinking",
     "url": "http://arxiv.org/abs/2612.39477v1"
   },
+  "2612.39524v1": {
+    "authors": [
+      "Johannes Hertrich",
+      "Erich Kobler",
+      "Lisa Krimbacher",
+      "Sebastian Neumayer"
+    ],
+    "category": "cs.CV",
+    "summary": "Recent reconstruction foundation models such as RAM solve many inverse problems with one feed-forward network, but their objective is implicit and tied to the training operators. Explicit learned regularizers work with any forward model but have lagged behind in performance. We close this gap by extending total deep variation (TDV) to a noise-conditioned smooth energy model and train it on denoisi",
+    "title": "Variational Imaging with Total Deep Variation: A Foundational Regularizer for Inverse Problems",
+    "url": "http://arxiv.org/abs/2612.39524v1"
+  },
+  "2612.39531v1": {
+    "authors": [
+      "Harish Santhanalakshmi Ganesan"
+    ],
+    "category": "cs.CV",
+    "summary": "Pure-neural models trained from scratch on ARC-AGI-1 and ARC-AGI-2 offer a compact alternative to frontier LLMs, yet single-grid task-token models hide hundreds of millions of per-puzzle embedding parameters and overfit few-shot demos, while generic Transformers lack geometric reflection priors, cross-pair color equivariance, and bidirectional verification. We introduce ChromaMirror-Hub + CycleARC",
+    "title": "ChromaMirrorHub and CycleARC: Geometric, Chromatic, and Forward-Inverse Inductive Biases for Pure-Scratch Visual Abstract Reasoning",
+    "url": "http://arxiv.org/abs/2612.39531v1"
+  },
+  "2612.39544v1": {
+    "authors": [
+      "Gabriel Y. Arteaga",
+      "Marius Aasan",
+      "Athinoulla Konstantinou",
+      "Martine Hjelkrem-Tan",
+      "Thalles Silva"
+    ],
+    "category": "cs.CV",
+    "summary": "Masked image modeling trains visual representations by predicting teacher features at hidden patch locations, but absolute position offers a shortcut that does not require visual content. We show that this shortcut shapes prototype assignments in state-of-the-art self-supervised learning paradigms and influences how the prototype vocabulary is learned. To address this, we introduce a training-time",
+    "title": "When Where Obscures What: Positional Shortcuts in Masked Image Modeling",
+    "url": "http://arxiv.org/abs/2612.39544v1"
+  },
+  "2612.39566v1": {
+    "authors": [
+      "Florian Hahlbohm",
+      "Linus Franke",
+      "Lukas Radl",
+      "Darius Rückert",
+      "Tim Weyrich"
+    ],
+    "category": "cs.CV",
+    "summary": "Densification decides where the primitives of a radiance field are spent, yet 3D Gaussian Splatting (3DGS) still places them by heuristics on existing primitives. Error maps show where a reconstruction is wrong, but not at what depth along the pixel rays. Computed tomography (CT) resolves the same ambiguity for X-ray projections by reconstructing a volume from many views. We introduce EViL, a dens",
+    "title": "EViL: Tomographic Error-Volume-in-the-Loop Densification for 3DGS",
+    "url": "http://arxiv.org/abs/2612.39566v1"
+  },
   "2612.39567v1": {
     "authors": [
       "Nam Huynh",
@@ -179,5 +226,145 @@
     "summary": "Developers and artificial intelligence (AI) coding agents can edit the same code several times before a commit. Edits made between commits may never enter Git's history, and the prompts and decisions behind them can be lost. We present Vibe-It, a Visual Studio Code extension that keeps this history. Vibe-It automatically attributes an edit to an AI agent only when replaying a recorded agent operat",
     "title": "Vibe-It: Tracking AI Code Contributions and Developer Decisions across Revisions",
     "url": "http://arxiv.org/abs/2612.39567v1"
+  },
+  "2612.39578v1": {
+    "authors": [
+      "Yuxue Yang",
+      "Chenjie Cao",
+      "Yisu Zhang",
+      "Xuhui Zuo",
+      "Yuyang Yin"
+    ],
+    "category": "cs.CV",
+    "summary": "Generative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes. View-based models synthesize separated views without guaranteeing trajectory smoothness, whereas trajectory-based video models waste computation on transition frames and weaken consistency across routes and revisits. We introduce WorldV",
+    "title": "WorldVerse: Any Views To Compose, One World To Traverse",
+    "url": "http://arxiv.org/abs/2612.39578v1"
+  },
+  "2612.39584v1": {
+    "authors": [
+      "Anastasia Agafina",
+      "Dmitry Ryabtsev",
+      "Hadi Saleh",
+      "Kamilla Gazizullina"
+    ],
+    "category": "cs.CV",
+    "summary": "Segmentation-then-classification is a common medical-imaging pipeline, justified in dermoscopy by a documented failure mode: classifiers latch onto background skin, rulers and ink marks instead of the lesion. A predicted mask should suppress those cues, yet the evidence is thin: few mechanisms, single runs, in-distribution data only. We compare twelve ResNet50 configurations: an image-only baselin",
+    "title": "When the Data Pipeline Decides the Architecture: A Controlled Study of Mask Conditioning for Dermoscopic Lesion Classification",
+    "url": "http://arxiv.org/abs/2612.39584v1"
+  },
+  "2612.39597v1": {
+    "authors": [
+      "Jiangcan Jia",
+      "Zihan Gu",
+      "Anran Ding",
+      "Lulu Zhao",
+      "Hua Zhang"
+    ],
+    "category": "cs.CV",
+    "summary": "No-reference image quality assessment relies on localized perceptual cues that recognition encoders discard. We study how intermediate quality representations reach a pretrained encoder's output and how quality supervision alters that transmission. Through counterfactual weight transplants between CLIP and its quality-adapted counterpart under a fixed output pipeline, we uncover a transfer reversa",
+    "title": "On the Transmission of Image Quality Cues in Vision Encoders",
+    "url": "http://arxiv.org/abs/2612.39597v1"
+  },
+  "2612.39604v1": {
+    "authors": [
+      "Zhengxuan Wei",
+      "Hanzhuo Huang",
+      "Xinghui Li",
+      "Xu Guo",
+      "Xunzhi Xiang"
+    ],
+    "category": "cs.CV",
+    "summary": "Instruction-guided video editing requires modifying target content while preserving unrelated structure and motion across time. Existing methods edit directly in pixel or latent space, packing 3D geometry, physical dynamics, and multi-step planning implicitly into neural weights. As a result, they struggle under viewpoint changes, physics-grounded edits, and multi-instruction edits, and leave erro",
+    "title": "Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs",
+    "url": "http://arxiv.org/abs/2612.39604v1"
+  },
+  "2612.39637v1": {
+    "authors": [
+      "Yuyang Liu",
+      "Meng Cao",
+      "Jian Zhang",
+      "Haoze Zhao"
+    ],
+    "category": "cs.CV",
+    "summary": "Vision--language models can be confidently wrong, and their confidence scales transfer poorly across architectures and tasks. We study fixed-focal selective prediction, where heterogeneous peers help decide whether to accept or abstain on the fixed answer of a designated model (the focal VLM). Common multi-VLM uncertainty scores compress this evidence into scalar agreement, even though the same me",
+    "title": "SPAR: Learning VLM Risk from Structured Peer Agreement",
+    "url": "http://arxiv.org/abs/2612.39637v1"
+  },
+  "2612.39658v1": {
+    "authors": [
+      "Sanjeev Manivannan",
+      "Vinay Chennamolla",
+      "Sharanya Gupta Shathavelli",
+      "Ashish Reddy Tummuri"
+    ],
+    "category": "cs.CV",
+    "summary": "A few photos of a room show only part of it, yet people readily guess what lies behind the sofa. Recent 3D foundation models rebuild the visible part of a scene well, but their training never asks about the rest. We study amortized completion: from k posed RGB frames, answer whether any 3D point is surface, including points no frame saw. We start with a small encoder that combines views using only",
+    "title": "Seeing Behind the Frames: Amortized Scene Completion from Sparse Posed Views with Depth-Distilled, Geometry-Prior Attention",
+    "url": "http://arxiv.org/abs/2612.39658v1"
+  },
+  "2612.39669v1": {
+    "authors": [
+      "Xinshun Wang",
+      "Yangting Lin",
+      "Jincheng Li",
+      "Zhichao Deng",
+      "Jingcai Guo"
+    ],
+    "category": "cs.CV",
+    "summary": "Autoregressive skeleton models unify 3-D pose estimation, forecasting and in-betweening through discrete code generation. We present TriCycleJEPA, which couples code commitment with a recurrent human state trained by tri-modal joint-embedding prediction. Frame-level transitions advance the state, and joint-level corrections incorporate selected codes. Two training-only cycles across motion, pose-i",
+    "title": "TriCycleJEPA: Committing Skeleton Tokens to a Recurrent Tri-Modal Human State",
+    "url": "http://arxiv.org/abs/2612.39669v1"
+  },
+  "2612.39734v1": {
+    "authors": [
+      "Qinfeng Xiao",
+      "Chenhan Jiang",
+      "Wenyi Li",
+      "Xinyuan Zhang",
+      "Bo Yang"
+    ],
+    "category": "cs.CV",
+    "summary": "Frontier MLLMs excel at structured mechanical CAD modeling, yet how well they transcribe arbitrary, in-the-wild 3D objects into artist-grade procedural code remains unclear. To bridge this gap, we introduce Code2Object across three core contributions. First, we construct Code2Object-Bench for wild-to-procedural 3D coding over 368 artist-authored assets across 11 categories, 40 subcategories, and d",
+    "title": "Code2Object : Benchmarking and Harnessing Agentic 3D Code Generation",
+    "url": "http://arxiv.org/abs/2612.39734v1"
+  },
+  "2612.39739v1": {
+    "authors": [
+      "Sihan Xu",
+      "Zilin Wang",
+      "Hui Shen",
+      "Zhengjie Xu",
+      "Weiyang Jin"
+    ],
+    "category": "cs.CV",
+    "summary": "Agents that act from pixels, whether they move a robot arm or operate desktop applications, are usually built around one model in one role: a trained action model maps observations to actions, or a foundation model is asked for every action. Trained models are skilled and fast but narrow; foundation models are general but slow, costly, and unsafe when every action waits on them. We present The Har",
+    "title": "The Harness: One Agent Harness for Anything that Acts",
+    "url": "http://arxiv.org/abs/2612.39739v1"
+  },
+  "2612.39740v1": {
+    "authors": [
+      "Huachen Gao",
+      "Xin Zhang",
+      "Youjia Zhang",
+      "Sibo Wu",
+      "Wending Zhou"
+    ],
+    "category": "cs.CV",
+    "summary": "We introduce ALBUM, a feed-forward model for instance-level geometric reconstruction from multi-view RGB images, point prompts, and an asset library. Each reconstructed object is represented by a library asset placed in a shared scene coordinate frame using predicted 7-DoF pose (translation, rotation, and scale). The network unifies asset retrieval and layout estimation in one model for instance-l",
+    "title": "ALBUM: Asset Localization By Unified Matching",
+    "url": "http://arxiv.org/abs/2612.39740v1"
+  },
+  "2612.39765v1": {
+    "authors": [
+      "Junchao Huang",
+      "Shengju Qian",
+      "Zixin Zhang",
+      "Zhuoran Zhao",
+      "Guian Fang"
+    ],
+    "category": "cs.CV",
+    "summary": "Interactive video world models are usually improved with more data and more training steps, and each new capability often requires re-running the full pipeline of bidirectional training, teacher-forced training, and DMD. We present SolarWM-Lite, a training framework, and SolarWM-H3-Lite, its 33B camera-controlled world model. For data, we curate 67k clips, under 5% of a 1.43M-clip corpus, balancin",
+    "title": "SolarWM-Lite: Less Is More for Interactive World Models",
+    "url": "http://arxiv.org/abs/2612.39765v1"
   }
 }
