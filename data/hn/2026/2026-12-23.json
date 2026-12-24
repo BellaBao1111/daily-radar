@@ -1,8 +1,8 @@
 {
   "50999769": {
     "author": "carnevalem",
-    "comments": 348,
-    "points": 263,
+    "comments": 880,
+    "points": 606,
     "title": "We are entering the software singularity",
     "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html"
   },
@@ -13,12 +13,40 @@
     "title": "C Appreciation: Curl",
     "url": "https://aartaka.me/curl.html"
   },
+  "51007596": {
+    "author": "kammerdiener",
+    "comments": 0,
+    "points": 10,
+    "title": "Coloring Call Stacks",
+    "url": "https://kammerdienerb.github.io/blog/12-21-2026-coloring-call-stacks/12-21-2026-coloring-call-stacks.html"
+  },
+  "51010247": {
+    "author": "rbanffy",
+    "comments": 61,
+    "points": 97,
+    "title": "The PalmPilot was a software wonderland–no app store required",
+    "url": "https://www.fastcompany.com/91648185/palmpilot-apps"
+  },
+  "51010937": {
+    "author": "dverlaeckt80",
+    "comments": 0,
+    "points": 19,
+    "title": "Unflattening a singleton array to one with (2^63-1)^2 elements",
+    "url": "https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html"
+  },
   "51011192": {
     "author": "manurueda",
     "comments": 21,
     "points": 59,
     "title": "Show HN: Dardo, a super fast open source Rust reimplementation of Skydive",
     "url": "https://github.com/manurueda/dardo"
+  },
+  "51016384": {
+    "author": "paulirish",
+    "comments": 4,
+    "points": 26,
+    "title": "ChromaType: Syntax Highlighting Baked into the Font",
+    "url": "https://paulirish.github.io/chromatype/"
   },
   "51016656": {
     "author": "peter_d_sherman",
@@ -29,15 +57,15 @@
   },
   "51019176": {
     "author": "ma2kx",
-    "comments": 157,
-    "points": 470,
+    "comments": 174,
+    "points": 505,
     "title": "Moonshot Kimi 3.2 Flash",
     "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart"
   },
   "51019482": {
     "author": "doppp",
-    "comments": 170,
-    "points": 324,
+    "comments": 176,
+    "points": 353,
     "title": "Baldur's Gate II",
     "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/"
   },
@@ -71,15 +99,15 @@
   },
   "51025260": {
     "author": "solaarphunk",
-    "comments": 113,
-    "points": 278,
+    "comments": 128,
+    "points": 338,
     "title": "Beating optimized CUDA with ordinary Rust",
     "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/"
   },
   "51025885": {
     "author": "samwho",
-    "comments": 125,
-    "points": 878,
+    "comments": 142,
+    "points": 1031,
     "title": "Shellvetica",
     "url": "https://eieio.games/shellvetica/"
   },
@@ -92,22 +120,22 @@
   },
   "51026332": {
     "author": "hubraumhugo",
-    "comments": 150,
-    "points": 308,
+    "comments": 191,
+    "points": 406,
     "title": "Show HN: Tracking HN sentiment on AI labs and their models",
     "url": "https://www.adriankrebs.ch/hn-lab-sentiment/"
   },
   "51026488": {
     "author": "todsacerdoti",
-    "comments": 33,
-    "points": 112,
+    "comments": 51,
+    "points": 157,
     "title": "What happened to SkyMall's IP addresses?",
     "url": "https://quin.fyi/posts/skymall.html"
   },
   "51027650": {
     "author": "magoghm",
-    "comments": 20,
-    "points": 61,
+    "comments": 40,
+    "points": 98,
     "title": "The Technobenedictine Way",
     "url": "https://longnow.org/ideas/digital-monasticism-benedict-john-last/"
   },
@@ -120,29 +148,29 @@
   },
   "51028083": {
     "author": "rtam07",
-    "comments": 51,
-    "points": 97,
+    "comments": 76,
+    "points": 154,
     "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
     "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes"
   },
   "51028154": {
     "author": "hasheddan",
-    "comments": 29,
-    "points": 117,
+    "comments": 41,
+    "points": 165,
     "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
     "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html"
   },
   "51028620": {
     "author": "gmays",
-    "comments": 15,
-    "points": 37,
+    "comments": 33,
+    "points": 70,
     "title": "Perplexity for Engineering",
     "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering"
   },
   "51028661": {
     "author": "csheehan10",
-    "comments": 6,
-    "points": 49,
+    "comments": 17,
+    "points": 96,
     "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
     "url": "https://hexagonmath.org/2612.06298v1"
   },
@@ -155,22 +183,22 @@
   },
   "51028780": {
     "author": "todsacerdoti",
-    "comments": 11,
-    "points": 111,
+    "comments": 14,
+    "points": 197,
     "title": "Paged Out Issue #10 [pdf]",
     "url": "https://pagedout.institute/download/PagedOut_010.pdf"
   },
   "51028871": {
     "author": "PaulHoule",
-    "comments": 22,
-    "points": 49,
-    "title": "Exercise does not cause Atrial Fibrillation in men",
+    "comments": 37,
+    "points": 113,
+    "title": "Exercise does not cause atrial fibrillation in men, new research suggests",
     "url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/"
   },
   "51029028": {
     "author": "pavel_lishin",
-    "comments": 20,
-    "points": 57,
+    "comments": 103,
+    "points": 179,
     "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
     "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e"
   },
@@ -183,8 +211,8 @@
   },
   "51029680": {
     "author": "Sean-Der",
-    "comments": 5,
-    "points": 18,
+    "comments": 41,
+    "points": 104,
     "title": "The Tragedy of WebRTC",
     "url": "https://pion.ly/blog/the-tragedy-of-webrtc/"
   },
@@ -197,16 +225,72 @@
   },
   "51030392": {
     "author": "adrianhon",
-    "comments": 3,
-    "points": 11,
+    "comments": 25,
+    "points": 55,
     "title": "Ono-Sendai Model 7",
     "url": "https://runbeyondreality.com/"
   },
+  "51030446": {
+    "author": "anigbrowl",
+    "comments": 152,
+    "points": 185,
+    "title": "I Stand with ASML",
+    "url": "https://lithowar.com/stand-with-asml/"
+  },
+  "51030561": {
+    "author": "ibobev",
+    "comments": 2,
+    "points": 28,
+    "title": "DOSember 2026: Super VGA and the Edge of Yesterday",
+    "url": "https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/"
+  },
   "51030851": {
     "author": "gmays",
-    "comments": 1,
-    "points": 4,
+    "comments": 87,
+    "points": 250,
     "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
     "url": "https://devin.ai/blog/neon-vs-opus"
+  },
+  "51030873": {
+    "author": "seizethecheese",
+    "comments": 203,
+    "points": 385,
+    "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+    "url": "https://micjm.com/blog/opus-5.6-most-condescending/"
+  },
+  "51031398": {
+    "author": "bryanrasmussen",
+    "comments": 6,
+    "points": 24,
+    "title": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
+    "url": "https://nissestyrelsen.dk/en/index.html"
+  },
+  "51031812": {
+    "author": "nojs",
+    "comments": 42,
+    "points": 108,
+    "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+    "url": "https://news.ycombinator.com/item?id=51031812"
+  },
+  "51032133": {
+    "author": "frabjoused",
+    "comments": 334,
+    "points": 324,
+    "title": "A sonnet for another machine",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+  },
+  "51033607": {
+    "author": "yawnxyz",
+    "comments": 31,
+    "points": 54,
+    "title": "Did OpenAI just ban Codex from composing music through code?",
+    "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/"
+  },
+  "51033885": {
+    "author": "thrtythreeforty",
+    "comments": 1,
+    "points": 21,
+    "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+    "url": "https://www.fermionresearch.com/research/neutrino-2/"
   }
 }
