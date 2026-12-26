@@ -25,7 +25,7 @@ picks a random subset of sources, so coverage varies from day to day.
 
 ## Trending on Hacker News this week
 
-`anthropic` ×12 · `one` ×11 · `tell` ×10 · `now` ×9 · `model` ×8 · `code` ×7 · `years` ×7 · `models` ×6 · `software` ×6 · `data` ×6 · `opus` ×6 · `web` ×6 · `fall` ×6 · `game` ×5 · `frontier` ×5
+`anthropic` ×14 · `one` ×11 · `tell` ×10 · `now` ×9 · `model` ×8 · `years` ×8 · `models` ×7 · `software` ×7 · `data` ×7 · `code` ×7 · `opus` ×7 · `linux` ×6 · `claude` ×6 · `language` ×6 · `web` ×6
 
 ## How it works
 
