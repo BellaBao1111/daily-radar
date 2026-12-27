@@ -1,0 +1,188 @@
+{
+  "2612.41394v1": {
+    "authors": [
+      "Sumit Chaturvedi",
+      "Suvrat Chaturvedi",
+      "Julie Dorsey"
+    ],
+    "category": "cs.CV",
+    "summary": "Progress in sign language translation has been driven by large corpora of subtitled continuous signing, most prominently for British Sign Language (BSL), where sign-spotting has further turned subtitles into sign-level annotations. Such co-articulated annotations, needed to train large-vocabulary sign recognition and shown to improve translation, do not exist for Indian Sign Language (ISL). We bui",
+    "title": "Every Sign Counts: Human-in-the-Loop Mining for Sign Spotting in News Videos",
+    "url": "http://arxiv.org/abs/2612.41394v1"
+  },
+  "2612.41405v1": {
+    "authors": [
+      "Om Govind Jha",
+      "Manoj Bamniya",
+      "Ayon Borthakur"
+    ],
+    "category": "cs.CV",
+    "summary": "We investigate whether a teacher-guided latent vector field can serve as a feature-space regularizer for discriminative visual representation learning. We introduce Discriminative Flow Matching (DFM), pairing a strongly augmented student representation with a weakly augmented exponential-moving-average (EMA) teacher representation. A conditional vector field is trained along linear interpolations ",
+    "title": "Discriminative Flow Matching: A Teacher-Guided Feature Regularize",
+    "url": "http://arxiv.org/abs/2612.41405v1"
+  },
+  "2612.41409v1": {
+    "authors": [
+      "Shengrong Gu",
+      "Peiyan Guan",
+      "Yequan Bie",
+      "Duo Li",
+      "Quande Liu"
+    ],
+    "category": "cs.CV",
+    "summary": "Video character replacement swaps people in a source video for reference identities while preserving motion, lighting, bystanders, and lip sync. Existing methods typically operate on short clips of 5-10 s and struggle to scale due to costly bidirectional attention, scarce paired long-video training data, and exposure bias in autoregressive generation. To address these challenges, we present DaCapo",
+    "title": "DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos",
+    "url": "http://arxiv.org/abs/2612.41409v1"
+  },
+  "2612.41410v1": {
+    "authors": [
+      "Zanming Huang",
+      "Zixun Huang",
+      "Cho-Ying Wu",
+      "Jinsu Yoo",
+      "Hengyuan Zhang"
+    ],
+    "category": "cs.CV",
+    "summary": "We propose GeoPlan, a simple approach that directly adapts the geometric foundation model (GFM) VGGT-$Ω$ into an effective end-to-end planner. By reusing the GFM's cross-frame processing and camera-pose prediction capabilities, GeoPlan generates future trajectories without an additional planning head. Specifically, we introduce learnable prompts as placeholders for future image frames, enabling th",
+    "title": "GeoPlan: Geometric Foundation Model as a Planner",
+    "url": "http://arxiv.org/abs/2612.41410v1"
+  },
+  "2612.41416v1": {
+    "authors": [
+      "Tafheem Ul Islam Malik",
+      "Iram Naseer",
+      "Tajamul Ashraf",
+      "Janibul Bashir"
+    ],
+    "category": "cs.CV",
+    "summary": "Video generation and editing models now take text, reference images, and source videos as input, yet benchmarks still judge each output in isolation. Many instructions instead define a relation: a no-op should change nothing, a repeated edit should add nothing, an undo should restore the start, and edits to different objects should commute. We introduce VideoGEAR, which tests six algebraic laws (I",
+    "title": "VideoGEAR: Do Video Generation and Editing Models Obey the Algebra of Their Instructions?",
+    "url": "http://arxiv.org/abs/2612.41416v1"
+  },
+  "2612.41439v1": {
+    "authors": [
+      "Jonguk Cheon",
+      "Jeonghwa Heo",
+      "Seokjin Park",
+      "Yeonsoo Park",
+      "Gyeongrak Choe"
+    ],
+    "category": "cs.CV",
+    "summary": "Robots that repeatedly operate in one place should become seasoned, learning how users' activities change object arrangements. Studying this ability requires long histories linking object states to the activities behind their changes. We introduce Seasoned Place, a real-world benchmark spanning two rooms, 180 chronologically ordered sessions, and 362 object instances. It provides RGB-D, LiDAR, and",
+    "title": "Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots",
+    "url": "http://arxiv.org/abs/2612.41439v1"
+  },
+  "2612.41441v1": {
+    "authors": [
+      "Wei Cao",
+      "Hao Zhang",
+      "Jiapeng Tang",
+      "Yuxuan Xue",
+      "Yulun Wu"
+    ],
+    "category": "cs.CV",
+    "summary": "Camera redirection aims to replay a monocular source video along a target trajectory. Recent video models generate plausible redirected videos, but evaluations miss clear failures. A generated video may ignore the trajectory, distort the moving subject, or misplace it in the target view. Reliable evaluation needs references along the trajectory, yet existing sources are limited. Synthetic data has",
+    "title": "Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?",
+    "url": "http://arxiv.org/abs/2612.41441v1"
+  },
+  "2612.41443v1": {
+    "authors": [
+      "Guian Fang",
+      "Dongyue Lu",
+      "Shengju Qian",
+      "Hanlin Chen",
+      "Dixuan Lin"
+    ],
+    "category": "cs.CV",
+    "summary": "Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and for controllability, since a reference can be anything from a precise depth map to a few coarse boxes. The 3D VAE in current renderers works against both: it slows down the input, tints the output with",
+    "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+    "url": "http://arxiv.org/abs/2612.41443v1"
+  },
+  "2612.41447v1": {
+    "authors": [
+      "Shengqu Cai",
+      "Jiuhai Chen",
+      "Zhiyang Xu",
+      "Hansheng Chen",
+      "Boyang Deng"
+    ],
+    "category": "cs.CV",
+    "summary": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a plan written once per clip. We define language centricity along two dimensions: language granularity, measured by text tokens per frame and text update frequency, and language inte",
+    "title": "Strongly Language-Centric Causal World Models",
+    "url": "http://arxiv.org/abs/2612.41447v1"
+  },
+  "2612.41449v1": {
+    "authors": [
+      "George Z. Wei",
+      "Michael Fischer",
+      "Krishna Kumar Singh",
+      "Jae Shin Yoon"
+    ],
+    "category": "cs.CV",
+    "summary": "Intrinsic properties such as depth, surface normals, albedo, and irradiance support a range of vision and graphics tasks, yet existing prediction models often produce low-resolution outputs. We address the problem of upsampling and restoring low-resolution intrinsic maps using high-resolution RGB images as guidance. A key challenge is that boundaries in RGB images do not necessarily correspond to ",
+    "title": "RGBX-SR: RGB-Guided Intrinsic Super-Resolution",
+    "url": "http://arxiv.org/abs/2612.41449v1"
+  },
+  "2612.41453v1": {
+    "authors": [
+      "You Qin",
+      "Bobo Li",
+      "Roger Zimmermann",
+      "Hao Fei"
+    ],
+    "category": "cs.CV",
+    "summary": "Streaming video assistants decide at every update whether to stay silent, record or reply, but replies are rare, so their cost is dominated by waiting. Common proactive designs call the answer generator for each waiting decision, and separate monitors for concurrent requests re-encode the same frames. We present StreamFork, a dual-system framework for parallel streaming video reasoning. A lightwei",
+    "title": "StreamFork: Ultra-Fast Parallel Streaming Video Reasoning",
+    "url": "http://arxiv.org/abs/2612.41453v1"
+  },
+  "2612.41454v1": {
+    "authors": [
+      "Ying Wu",
+      "Boxuan Dong",
+      "Heshuai Li",
+      "Xuanchen Liu",
+      "Yuanhao Guo"
+    ],
+    "category": "cs.CV",
+    "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B with its frozen 5.7B UMT5-XXL text encoder. We pair each backbone with an independently trained 638M-",
+    "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+    "url": "http://arxiv.org/abs/2612.41454v1"
+  },
+  "2612.41455v1": {
+    "authors": [
+      "Kiymet Akdemir",
+      "Yusuf Dalva",
+      "Pinar Yanardag"
+    ],
+    "category": "cs.CV",
+    "summary": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generated remains challenging. Existing approaches either require specialized training or rely on offline editing pipelines that di",
+    "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+    "url": "http://arxiv.org/abs/2612.41455v1"
+  },
+  "2612.41456v1": {
+    "authors": [
+      "Yiran Guan",
+      "Cheng Wang",
+      "Yuhan Liu",
+      "Pei Fu",
+      "Zhenbo Luo"
+    ],
+    "category": "cs.CV",
+    "summary": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or rely on a separate 3D module. We present Uspace, a native MLLM that unifies streamin",
+    "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+    "url": "http://arxiv.org/abs/2612.41456v1"
+  },
+  "2612.41457v1": {
+    "authors": [
+      "Shengqiong Wu",
+      "Michael Ying Yang",
+      "Long Chen",
+      "Angela Dai",
+      "Ranjay Krishna"
+    ],
+    "category": "cs.CV",
+    "summary": "Scene graphs were introduced to describe the objects in an image and the relations between them. Researchers have since extended them to environments observed from many viewpoints, to scenes that change over time, and to states over which embodied agents plan and act. Multimodal foundation models are trained to answer questions about objects, their attributes, and their relations without explicit ",
+    "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
+    "url": "http://arxiv.org/abs/2612.41457v1"
+  }
+}
