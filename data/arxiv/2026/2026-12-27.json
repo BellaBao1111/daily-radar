@@ -1,4 +1,158 @@
 {
+  "2612.40263v1": {
+    "authors": [
+      "Lei Zhang"
+    ],
+    "category": "cs.SE",
+    "summary": "Fault-tolerant quantum computers running Shor's algorithm threaten widely deployed RSA and elliptic-curve cryptography. Migrating affected software to post-quantum cryptography requires identifying which source occurrences need modification and which can be dismissed. We propose SOVA-Q, a neuro-symbolic triage method that separates semantic review from dismissal authority: heuristics and large lan",
+    "title": "Don't Trust, Certify: Neuro-Symbolic Triage of Quantum-Vulnerable Cryptography",
+    "url": "http://arxiv.org/abs/2612.40263v1"
+  },
+  "2612.40337v1": {
+    "authors": [
+      "Dongjae Lee",
+      "Kihong Heo"
+    ],
+    "category": "cs.SE",
+    "summary": "Specification-Driven Development (SDD) has emerged as a promising paradigm in software development. This trend is fueled by recent advances in large language models (LLMs) to generate code from user intents expressed in natural language. However, the reliance on natural language specifications introduces ambiguity and challenges in ensuring correctness. To address these problems, we present Expect",
+    "title": "Expecto: Extracting Formal Specifications from Natural Language Description for Trustworthy Oracles",
+    "url": "http://arxiv.org/abs/2612.40337v1"
+  },
+  "2612.40396v1": {
+    "authors": [
+      "Wei Ma"
+    ],
+    "category": "cs.SE",
+    "summary": "LLM agents act through tools, making them targets for indirect prompt injection: an attacker hides an instruction in content the agent reads, and the agent runs it. Measuring robustness faces a test-oracle problem: no automatic criterion says what the agent should do with an injected tool response, and the usual alternatives (ASR, an LLM judge, human labels) each add a per-case dependency. We relo",
+    "title": "Compare the Effects, Not the Run: Typed-Effect Metamorphic Testing for LLM-Agent Prompt Injection",
+    "url": "http://arxiv.org/abs/2612.40396v1"
+  },
+  "2612.40406v1": {
+    "authors": [
+      "Stephan M. Günther"
+    ],
+    "category": "cs.SE",
+    "summary": "Every emulator needs the firmware of the computer that it imitates. For modern PCs, open-source firmware exists. For old systems, users are left on their own: the firmware is still protected by copyright, so they usually have to find the ROM files themselves. For the Commodore 64, this concerns a BASIC interpreter, the operating system KERNAL, a character set, and the disk operating system (DOS) i",
+    "title": "An Emulator Without Proprietary ROMs: Rebuilding the Firmware of the Commodore 64",
+    "url": "http://arxiv.org/abs/2612.40406v1"
+  },
+  "2612.40448v1": {
+    "authors": [
+      "Genliang Zhu",
+      "Ziyuan Wang",
+      "Xiaobo Chen",
+      "Chu Wang"
+    ],
+    "category": "cs.SE",
+    "summary": "Can a software license that singles out one AI provider change what enterprises buy? We examine the MIT + NO CLAUDE License (MITNC-1.0) against standard MIT, public procurement and governance documents, nine earlier restrictive licenses, Anthropic's commercial terms, statutes and court decisions, and the routes through which Claude is offered. The license withholds a grant from a named provider wi",
+    "title": "The Impact of the MIT + NO CLAUDE License",
+    "url": "http://arxiv.org/abs/2612.40448v1"
+  },
+  "2612.40537v1": {
+    "authors": [
+      "Samra Mehboob",
+      "Yannic Noller"
+    ],
+    "category": "cs.SE",
+    "summary": "In spec-driven development (SDD), coding agents implement software from a specification of its intended behavior. In a recent study of SDD, practitioners report \"spec decay\": the code changes, but the specification does not. To our knowledge, no prior work has measured how often later changes contradict the specification. We study 257 OpenSpec repositories in Python, Java and TypeScript from the S",
+    "title": "Spec Decay in OpenSpec: An Empirical Study of Spec-Code Contradictions",
+    "url": "http://arxiv.org/abs/2612.40537v1"
+  },
+  "2612.40696v1": {
+    "authors": [
+      "Kaixuan Li",
+      "Yixiang Chen"
+    ],
+    "category": "cs.SE",
+    "summary": "False positives are the dominant barrier to the adoption of Static Application Security Testing (SAST). Most warning-confirmation methods judge the flagged code in isolation, which entangles two questions at different scopes: whether this warning is false, and whether its rule is well-designed. Disentangling them lets a method explain why a warning fires and surface the rule defects behind systema",
+    "title": "Triangulating SAST False Positives and Rule Defects through Semantic Consistency Checking",
+    "url": "http://arxiv.org/abs/2612.40696v1"
+  },
+  "2612.40769v1": {
+    "authors": [
+      "Yiwu Qiu"
+    ],
+    "category": "cs.SE",
+    "summary": "Multi-step LLM systems now research a market, generate product concepts, rank them and write the report with little supervision. Their builders add automated gates between steps, and a run in which every gate passes is easily read as a run whose conclusions hold. We examine that reading in a working engine for early-stage product innovation, using its logs, two of its finished reports and fault in",
+    "title": "All Gates Green: What Automated Checks Catch and Miss in an LLM Engine for Early-Stage Product Innovation",
+    "url": "http://arxiv.org/abs/2612.40769v1"
+  },
+  "2612.40978v1": {
+    "authors": [
+      "Pengwei Xing"
+    ],
+    "category": "cs.SE",
+    "summary": "Selecting a program from language-model samples can require thousands of program-test executions after generation has finished. We introduce Certified Partial Execution (CPE), a partition-based evaluator that can determine the same candidate and complete test record as exhaustive evaluation before all execution outcomes are known. CPE accepts a prescribed consensus score that is nondecreasing in p",
+    "title": "CPE: Certified Partial Execution for Consensus-Based Program Selection",
+    "url": "http://arxiv.org/abs/2612.40978v1"
+  },
+  "2612.41014v1": {
+    "authors": [
+      "Xiaoyu Li",
+      "Penghao Jiang",
+      "Bokang Zeng",
+      "Zheng Gao",
+      "Zhicheng Bao"
+    ],
+    "category": "cs.SE",
+    "summary": "A watermark is a signal embedded in a record to help verify its origin or integrity. A file read inserted to mark a coding agent's log also changes what the agent sees. Which successful repairs would have failed after the read? We show that two ways of pairing runs can preserve both policies and the joint law of test outcomes, yet assign losses to complementary sets of successful histories. Under ",
+    "title": "Which Repairs Would Have Failed? Partial Identification of Watermark Effects in Coding Agents",
+    "url": "http://arxiv.org/abs/2612.41014v1"
+  },
+  "2612.41096v1": {
+    "authors": [
+      "Adam Alami",
+      "Waleed Abdeen",
+      "Abhishek Tiwari"
+    ],
+    "category": "cs.SE",
+    "summary": "As more and more coding work is delegated to generative artificial intelligence (AI), the last line of code written by a human engineer may be closer than we think. For a profession whose contributions have long been made visible, and judged, through code, this is a fundamental shift. Research on this shift is growing but we still know little about how the software engineer's role is reconstituted",
+    "title": "The Last Line of Code! Reconstituting the Role of Software Engineers in Agentic Coding",
+    "url": "http://arxiv.org/abs/2612.41096v1"
+  },
+  "2612.41217v1": {
+    "authors": [
+      "Igor Santos-Grueiro"
+    ],
+    "category": "cs.SE",
+    "summary": "Running uncommitted code is not new. AI coding agents now do it themselves, on developers' machines and in continuous integration (CI), where an agent can run a script and submit only the script's edits. Before a maintainer sees the patch, the script can read the job's secrets and send data out. We call code ephemeral software if the agent writes or fetches it, runs it and leaves it out of what it",
+    "title": "What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents",
+    "url": "http://arxiv.org/abs/2612.41217v1"
+  },
+  "2612.41219v1": {
+    "authors": [
+      "Xuewei Chen",
+      "Gou Tan",
+      "Pengfei Chen"
+    ],
+    "category": "cs.SE",
+    "summary": "Fault diagnosis is important for timely recovery in big-data platforms. Existing multimodal methods combine metrics and logs for fault diagnosis. However, metrics collected within a monitoring window can provide limited information for distinguishing fault types. Existing studies mainly examine the effect of removing metrics and provide limited evidence about fault diagnosis under this condition. ",
+    "title": "MIF-Diag: LLM-based metric-log fusion for metrics-insufficient fault diagnosis in big-data platforms",
+    "url": "http://arxiv.org/abs/2612.41219v1"
+  },
+  "2612.41291v1": {
+    "authors": [
+      "Yuanhang Xiao",
+      "Weijia Zhang",
+      "Qiyi Wang",
+      "Dongming Zhang",
+      "Zetao Lian"
+    ],
+    "category": "cs.SE",
+    "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requ",
+    "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+    "url": "http://arxiv.org/abs/2612.41291v1"
+  },
+  "2612.41320v1": {
+    "authors": [
+      "Lang Hong Nguyet Anh",
+      "Ho Viet Duc Luong"
+    ],
+    "category": "cs.SE",
+    "summary": "Autonomous coding agents are typically evaluated by whether they ultimately produce a patch that resolves a software issue. Yet an agent may reach an intermediate state that is neither a complete failure nor a correct solution: its edit can fix the requested behavior while introducing regressions in functionality that previously worked. We study recovery from such states through Patch-Conditioned ",
+    "title": "Patch-Conditioned Regression Recovery from Partial Success in Coding Agents",
+    "url": "http://arxiv.org/abs/2612.41320v1"
+  },
   "2612.41394v1": {
     "authors": [
       "Sumit Chaturvedi",
