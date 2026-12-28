@@ -4,7 +4,7 @@ A small bot that keeps a daily log of what is happening in tech: the Hacker News
 front page, fast-rising new GitHub repositories, and fresh arXiv papers. Each run
 picks a random subset of sources, so coverage varies from day to day.
 
-**49** daily digests so far · snapshots: hn 36, github 38, arxiv 42
+**49** daily digests so far · snapshots: hn 37, github 38, arxiv 42
 
 ## Recent digests
 
@@ -25,7 +25,7 @@ picks a random subset of sources, so coverage varies from day to day.
 
 ## Trending on Hacker News this week
 
-`models` ×6 · `one` ×6 · `model` ×6 · `tell` ×6 · `frontier` ×5 · `christmas` ×5 · `software` ×5 · `opus` ×5 · `open` ×4 · `files` ×4 · `mexico` ×4 · `problem` ×4 · `built` ×4 · `now` ×4 · `metal` ×4
+`software` ×7 · `model` ×7 · `down` ×6 · `christmas` ×6 · `models` ×6 · `one` ×6 · `tell` ×6 · `windows` ×5 · `anthropic` ×5 · `frontier` ×5 · `opus` ×5 · `code` ×4 · `linux` ×4 · `game` ×4 · `open` ×4
 
 ## How it works
 
