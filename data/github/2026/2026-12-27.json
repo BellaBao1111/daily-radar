@@ -1,0 +1,146 @@
+{
+  "C++": [
+    {
+      "created": "2026-12-25",
+      "description": "FTLC is a C and C++ compiler",
+      "name": "rysana-os/ftlc",
+      "stars": 1645,
+      "url": "https://github.com/rysana-os/ftlc"
+    },
+    {
+      "created": "2026-12-26",
+      "description": "A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: no VM, no translation, no JIT.",
+      "name": "everettjf/PocketNT",
+      "stars": 1296,
+      "url": "https://github.com/everettjf/PocketNT"
+    },
+    {
+      "created": "2026-12-21",
+      "description": "UIKit-style cross-platform C++20 UI framework with views, controls, navigation, gestures, spring animations, and glass materials for iOS, macOS, Android, and Web",
+      "name": "ktiays/UiUi",
+      "stars": 525,
+      "url": "https://github.com/ktiays/UiUi"
+    },
+    {
+      "created": "2026-12-23",
+      "description": "Engines you can drive from your terminal. Every sound is simulated live in C++",
+      "name": "Meenic/firing-order",
+      "stars": 501,
+      "url": "https://github.com/Meenic/firing-order"
+    },
+    {
+      "created": "2026-12-23",
+      "description": "Free, open-source remote desktop for Windows, macOS and Linux. No account needed, encrypted end to end. Sharp text and quick response even on slow connections, with files, sound, SSH and a Teams serve",
+      "name": "Fluxdeskk/FluxDesk",
+      "stars": 310,
+      "url": "https://github.com/Fluxdeskk/FluxDesk"
+    },
+    {
+      "created": "2026-12-25",
+      "description": "猫猫光标 · macOS 菜单栏里的小猫。追着红点跑，点击时挥爪，拖动时推毛线球。",
+      "name": "SpaceX-Vision/CatCursor",
+      "stars": 227,
+      "url": "https://github.com/SpaceX-Vision/CatCursor"
+    },
+    {
+      "created": "2026-12-23",
+      "description": "Fallout 4 decompilation: source only, bring your own copy of the game",
+      "name": "momusdigital/f4_decomp",
+      "stars": 189,
+      "url": "https://github.com/momusdigital/f4_decomp"
+    },
+    {
+      "created": "2026-12-24",
+      "description": "Unofficial port of the RPCS3 PS3 emulator to a jailbroken PS5 (work in progress). Not affiliated with RPCS3 or Sony.",
+      "name": "Swordpdf/PS5SX3",
+      "stars": 186,
+      "url": "https://github.com/Swordpdf/PS5SX3"
+    },
+    {
+      "created": "2026-12-23",
+      "description": "",
+      "name": "XiaoMiku01/allplay-tesla",
+      "stars": 184,
+      "url": "https://github.com/XiaoMiku01/allplay-tesla"
+    },
+    {
+      "created": "2026-12-25",
+      "description": "A modern renderer for Heroes of Might and Magic III with Horn of the Abyss: the map, battles and all twelve towns in 3D, with real light, moving water, ray tracing and DLSS",
+      "name": "flamacore/heroes3-hd2d",
+      "stars": 171,
+      "url": "https://github.com/flamacore/heroes3-hd2d"
+    }
+  ],
+  "Kotlin": [
+    {
+      "created": "2026-12-21",
+      "description": "MonetSU · Android ADB / Root 完整开源授权管理器，采用超级莫奈 iOS27 液态玻璃控件，支持无线调试、电脑 ADB 和 Root 启动，提供应用授权、ADB 插件、应用冻结、超级外置工具、自动化接入、已连接的 WIFI 作为热点共享网络技术和终端工具，兼容 Shizuku 和 Dhizuku API",
+      "name": "monetcarlos2026/MonetSU",
+      "stars": 351,
+      "url": "https://github.com/monetcarlos2026/MonetSU"
+    },
+    {
+      "created": "2026-12-21",
+      "description": "Your Android phone's SIM on your iPhone, Apple Watch and Windows computer. Downloads, guides, transparency and feedback.",
+      "name": "SimLinkX/SimLinkX-App",
+      "stars": 219,
+      "url": "https://github.com/SimLinkX/SimLinkX-App"
+    },
+    {
+      "created": "2026-12-21",
+      "description": "A fast, modern VPN client for Android, powered by the Hiddify (x-ray, sing-box), Aether (WARP), Psiphon and Tor cores.",
+      "name": "frank-vpl/Veloce",
+      "stars": 142,
+      "url": "https://github.com/frank-vpl/Veloce"
+    },
+    {
+      "created": "2026-12-22",
+      "description": "小报告：免 root 看安卓预装组件上报了什么，一个开关拦住",
+      "name": "bufanche/xiaobaogao",
+      "stars": 105,
+      "url": "https://github.com/bufanche/xiaobaogao"
+    },
+    {
+      "created": "2026-12-25",
+      "description": "Ledgerly 报销可视化：拍照识别金额自动分类，月底一键导出。Android (Kotlin/Compose) + iOS (SwiftUI) 客户端开源",
+      "name": "laotomd/ledgerly",
+      "stars": 84,
+      "url": "https://github.com/laotomd/ledgerly"
+    },
+    {
+      "created": "2026-12-22",
+      "description": "定制温控独立 Android 客户端，面向小米和 Redmi 设备的 Root 温控管理工具。",
+      "name": "Asphyxia-QAQ/Eclipse-Thermal-Android",
+      "stars": 67,
+      "url": "https://github.com/Asphyxia-QAQ/Eclipse-Thermal-Android"
+    },
+    {
+      "created": "2026-12-24",
+      "description": "100% Free OpenStreetMap Turn-by-Turn Navigation & Full-Screen Offline Maps for ALL 28 Zepp OS 3.0+ Amazfit Watches (Balance, T-Rex, Cheetah, Active, GTR 4, GTS 4, Falcon, Bip) + Legacy RTOS Turn Alert",
+      "name": "just-era/amazfit-balance2-nav",
+      "stars": 57,
+      "url": "https://github.com/just-era/amazfit-balance2-nav"
+    },
+    {
+      "created": "2026-12-24",
+      "description": "Android weather app with a pixel-art scene that changes with your city, the weather and the hour. Drag across the day to see it move. Live wallpaper, two home screen widgets, rain alerts, 7-day foreca",
+      "name": "biplov13b/Skymere",
+      "stars": 48,
+      "url": "https://github.com/biplov13b/Skymere"
+    },
+    {
+      "created": "2026-12-22",
+      "description": "A living island around the front camera for Android. Material 3 Expressive, built for the Pixel 10.",
+      "name": "apollofredi26/Islet",
+      "stars": 48,
+      "url": "https://github.com/apollofredi26/Islet"
+    },
+    {
+      "created": "2026-12-22",
+      "description": "",
+      "name": "boxproxy/com.box.app",
+      "stars": 46,
+      "url": "https://github.com/boxproxy/com.box.app"
+    }
+  ]
+}
