@@ -1,0 +1,292 @@
+{
+  "2612.41211v1": {
+    "authors": [
+      "Zhiyang Niu",
+      "Shirong Cai",
+      "Weinan Zhang",
+      "Shuhan Qi",
+      "Jiajia Zhang"
+    ],
+    "category": "cs.CL",
+    "summary": "A summary can identify who confirmed a booking while leaving the reader unable to tell whether anyone declined. We study a writer that summarizes three suppliers' replies before seeing the reader's question. One supplier confirms, one makes a conditional offer and one declines. We change one reply so that a role repeats. In 176 of 180 simulated bookings, a learned three-bit code correctly identifi",
+    "title": "Who Promised What? Role Binding in Three-Bit Messages",
+    "url": "http://arxiv.org/abs/2612.41211v1"
+  },
+  "2612.41229v1": {
+    "authors": [
+      "Jie Ying"
+    ],
+    "category": "cs.CL",
+    "summary": "LLMs increasingly help both write and review scientific papers. This overlap raises a fairness question: do LLM reviewers favor LLM-rewritten manuscripts over human-written versions of the same work? Such a preference could disadvantage authors who do not use LLMs, even when the science is unchanged. A deeper concern is whether the response persists when a rewrite goes beyond the source evidence. ",
+    "title": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites",
+    "url": "http://arxiv.org/abs/2612.41229v1"
+  },
+  "2612.41238v1": {
+    "authors": [
+      "Ramnath Kumar",
+      "Cho-Jui Hsieh"
+    ],
+    "category": "cs.CL",
+    "summary": "Models that follow instructions in English often fail when a bilingual user mixes the same request with another language. A single score hides why. We present CS-IF, a benchmark of 5,977 conversations over ten language pairs, in which every code-switched (CS) conversation has an English twin with the same task and the same code-checked constraints. All 13 models we evaluate do worse under CS, by 2",
+    "title": "Drift Is Easy, Parsing Is Hard: Diagnosing and Fixing Instruction Following Under Code-Switching",
+    "url": "http://arxiv.org/abs/2612.41238v1"
+  },
+  "2612.41259v1": {
+    "authors": [
+      "Yuqi Chen",
+      "Sixuan Li",
+      "Qinglin He",
+      "Xueai Li",
+      "Henry Hengyuan Zhao"
+    ],
+    "category": "cs.CL",
+    "summary": "Must a large language model (LLM) reason about every individual to simulate a society accurately? We find that learning to predict individual actions can improve collective forecasts, yet accurate social simulation does not require reasoning about every individual. We introduce SocietyFold, which preserves individual interactions while adapting the scale of prediction. We train a unified social wo",
+    "title": "SocietyFold: Adaptive Multi-Scale Simulation with a Social World Model",
+    "url": "http://arxiv.org/abs/2612.41259v1"
+  },
+  "2612.41301v1": {
+    "authors": [
+      "Kefei Yan",
+      "Ziyi Yang",
+      "Hanlong Liu"
+    ],
+    "category": "cs.CL",
+    "summary": "Can an agent solve the same logic puzzle from a floor plan and from a written description of it? MurdokuBench pairs these views on 1,000 puzzles and includes 60 larger text puzzles. Agents can inspect and edit the board and run code. They must place every person correctly and identify the culprit. Three models solved 98.1-98.7% of the paired puzzles in a text interface and 47.3-71.0% in a screensh",
+    "title": "MurdokuBench: Interactive Multimodal Reasoning with Verifiable Solutions",
+    "url": "http://arxiv.org/abs/2612.41301v1"
+  },
+  "2612.41320v1": {
+    "authors": [
+      "Lang Hong Nguyet Anh",
+      "Ho Viet Duc Luong"
+    ],
+    "category": "cs.CL",
+    "summary": "Autonomous coding agents are typically evaluated by whether they ultimately produce a patch that resolves a software issue. Yet an agent may reach an intermediate state that is neither a complete failure nor a correct solution: its edit can fix the requested behavior while introducing regressions in functionality that previously worked. We study recovery from such states through Patch-Conditioned ",
+    "title": "Patch-Conditioned Regression Recovery from Partial Success in Coding Agents",
+    "url": "http://arxiv.org/abs/2612.41320v1"
+  },
+  "2612.41323v1": {
+    "authors": [
+      "Pietro Ferrazzi",
+      "Martina Calderaro",
+      "Pedro Gabriel Campana",
+      "Felice Catania",
+      "Lisa Fontana"
+    ],
+    "category": "cs.CL",
+    "summary": "While clinical notes serve as a backbone for several research fields, access to large-scale real-world clinical text remains limited by privacy, governance, and data-quality challenges. We present eCREAM-medCorpus-v1.1, a large-scale dataset of de-identified emergency department clinical notes collected from five Italia hospitals, composed by 9.3 million free-text clinical notes and 293.6 million ",
+    "title": "eCREAM-medCorpus-v1.1, a freely accessible dataset of 9.3 million clinical notes from emergency departments of five Italian hospitals",
+    "url": "http://arxiv.org/abs/2612.41323v1"
+  },
+  "2612.41332v1": {
+    "authors": [
+      "Yuchi Wang",
+      "Xinyu Fang",
+      "Rongyao Fang",
+      "Tiancheng Gu",
+      "Weihao Yu"
+    ],
+    "category": "cs.CL",
+    "summary": "Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows traditionally carried out by human experts. We study this question through computer-aided design (CAD), a representative productivity domain that demands visual-spatial reasoning and long-h",
+    "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
+    "url": "http://arxiv.org/abs/2612.41332v1"
+  },
+  "2612.41344v1": {
+    "authors": [
+      "Tyler Morris",
+      "Carter Whitworth",
+      "Jennifer Martindale-Adams",
+      "Linda O. Nichols",
+      "Sharon Bowland"
+    ],
+    "category": "cs.AI",
+    "summary": "Informal caregivers of persons with Alzheimer's disease and related dementias often need timely, practical, and emotionally supportive guidance, yet existing large language model (LLM) evaluations for healthcare primarily emphasize clinical correctness, retrieval faithfulness, or general text quality. These criteria are necessary but insufficient for dementia caregiver support, where a response ma",
+    "title": "DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support",
+    "url": "http://arxiv.org/abs/2612.41344v1"
+  },
+  "2612.41368v1": {
+    "authors": [
+      "Yingxin Li",
+      "Mingqiao Liu",
+      "Kaiyu Jiang",
+      "Yiyang Fan",
+      "Muxi Diao"
+    ],
+    "category": "cs.AI",
+    "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agents), a recursive self-improvement framework unifying three coupled stages. First, Evolve pins invari",
+    "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+    "url": "http://arxiv.org/abs/2612.41368v1"
+  },
+  "2612.41391v1": {
+    "authors": [
+      "Jørgen Villadsen"
+    ],
+    "category": "cs.AI",
+    "summary": "We present a tool for teaching classical propositional logic using the sequent calculus. The tool is a concise formalization in the Isabelle proof assistant. The formalization shows that the proof system is sound and complete. The tool has been used for several years as a gentle introduction to propositional logic and automated reasoning in courses for computer science students.",
+    "title": "CoreCalc: A Core Sequent Calculus Tool",
+    "url": "http://arxiv.org/abs/2612.41391v1"
+  },
+  "2612.41392v1": {
+    "authors": [
+      "Dick Arends",
+      "Pim Otte",
+      "Mikołaj Pujanek",
+      "Jim Portegies"
+    ],
+    "category": "cs.AI",
+    "summary": "We introduce Waterproof River: An LLM-based tutor that augments the educational software Waterproof. In Waterproof, students can write proofs in controlled natural language. Waterproof River gives additional support with writing proofs in this form. We give an overview of its features, such as helping with syntax, asking for a hint, translating a free-form natural language proof to Waterproof synt",
+    "title": "Waterproof River: An AI Tutor for Waterproof",
+    "url": "http://arxiv.org/abs/2612.41392v1"
+  },
+  "2612.41397v1": {
+    "authors": [
+      "Muchan Deng",
+      "Xiaoyu Zhang",
+      "Shuai Wang",
+      "Chao Shen"
+    ],
+    "category": "cs.AI",
+    "summary": "A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP tools. Prior work has proposed defenses for such components, but most apply to a single carrier. In this paper, we reveal cross-carrier composition attacks, a new class of threats in which two modified components from different carriers each pass their own secu",
+    "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+    "url": "http://arxiv.org/abs/2612.41397v1"
+  },
+  "2612.41406v1": {
+    "authors": [
+      "Mehmet Iscan"
+    ],
+    "category": "cs.AI",
+    "summary": "Large language model (LLM) coding agents retrieve records of earlier issues as memory. An unsuitable record can make an agent fail tasks it would solve alone. For agents with memory, known guarantees hold in expectation or with high probability, not in every run. In this study, a last-place memory rule with a prepaid loss account is developed. The LLM first works without memory. Only when all its ",
+    "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+    "url": "http://arxiv.org/abs/2612.41406v1"
+  },
+  "2612.41408v1": {
+    "authors": [
+      "Hazel Mak"
+    ],
+    "category": "cs.AI",
+    "summary": "We show that, up to isomorphism, the automorphism tower $\\mathrm{Aut}^n(G)$ of a finite group $G$ cannot be periodic unless it is constant. This answers a question of Simon Thomas in the negative. In other words, if the $n$-fold iterated automorphism group $\\mathrm{Aut}^n(G)$ is isomorphic to $G$ for some $n\\ge 1$, then already $\\mathrm{Aut}(G)\\cong G$. The core of the proof is a pair of inequalit",
+    "title": "Finite Groups have no Nontrivial Periodic Automorphism Towers",
+    "url": "http://arxiv.org/abs/2612.41408v1"
+  },
+  "2612.41423v1": {
+    "authors": [
+      "Mika Littor",
+      "Aakanksha Naik",
+      "Eric Horvitz",
+      "Tom Hope"
+    ],
+    "category": "cs.AI",
+    "summary": "Every year, physicians publish thousands of case reports documenting clinical anomalies that extend current understandings of disease, diagnosis, and therapy. These community-curated signals about atypical patients could be used to improve AI systems' ability to detect unusual cases, anticipate severe outcomes, and generate insights. We build EdgeCase-EHR, a knowledge base of case reports reformul",
+    "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
+    "url": "http://arxiv.org/abs/2612.41423v1"
+  },
+  "2612.41428v1": {
+    "authors": [
+      "Shabnam Hassani",
+      "Amin Nikanjam",
+      "Soroosh Shahtalebi"
+    ],
+    "category": "cs.AI",
+    "summary": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection to diagnose failures and propose prompt mutations. However, practical optimization often involves competing objectives, such as maximizing task accuracy while minimizing inference cost. We propose Mul",
+    "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+    "url": "http://arxiv.org/abs/2612.41428v1"
+  },
+  "2612.41429v1": {
+    "authors": [
+      "Wanqiong Deng",
+      "Zixiang Xu",
+      "Yue Zhao"
+    ],
+    "category": "cs.CL",
+    "summary": "Recent decision models, or System One models, are LLMs trained to judge, which return each option's probability directly. Systems act when a probability crosses a threshold, so a cue that moves it changes the outcome. Generative LLM judges favor an answer for its position, a majority, an authority, or self-authorship; decision models are trained from such LLMs, their backbones. Do they carry these",
+    "title": "Auditing LLM-as-a-Judge Biases in Decision Models",
+    "url": "http://arxiv.org/abs/2612.41429v1"
+  },
+  "2612.41432v1": {
+    "authors": [
+      "Abdelrahman Elsayed",
+      "Ahmed Heakl",
+      "Abdelrahman Shaker",
+      "Fahad Khan",
+      "Salman Khan"
+    ],
+    "category": "cs.AI",
+    "summary": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the te",
+    "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+    "url": "http://arxiv.org/abs/2612.41432v1"
+  },
+  "2612.41435v1": {
+    "authors": [
+      "Guanlin Mo",
+      "Kangke Cheng",
+      "Hu Ding"
+    ],
+    "category": "cs.AI",
+    "summary": "Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only when the question is closed. Agents built on large language models can now prove research-level theorems, but one agent covers only a short part of such a line: its judgment degrades over a long session, and its work ends with the session. Here we pre",
+    "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+    "url": "http://arxiv.org/abs/2612.41435v1"
+  },
+  "2612.41437v1": {
+    "authors": [
+      "Zhexuan Xu",
+      "Yuchen Yan",
+      "Zuojun Li",
+      "Ke Cheng",
+      "Changwei Peng"
+    ],
+    "category": "cs.AI",
+    "summary": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator still shares one physical model; training across simulators introduces variations in appearance, dynamics, and embodiment that complicate exploration and training, but can improve",
+    "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+    "url": "http://arxiv.org/abs/2612.41437v1"
+  },
+  "2612.41447v1": {
+    "authors": [
+      "Shengqu Cai",
+      "Jiuhai Chen",
+      "Zhiyang Xu",
+      "Hansheng Chen",
+      "Boyang Deng"
+    ],
+    "category": "cs.AI",
+    "summary": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a plan written once per clip. We define language centricity along two dimensions: language granularity, measured by text tokens per frame and text update frequency, and language inte",
+    "title": "Strongly Language-Centric Causal World Models",
+    "url": "http://arxiv.org/abs/2612.41447v1"
+  },
+  "2612.41450v1": {
+    "authors": [
+      "Yuxuan Zhang",
+      "Haoxiang Cao",
+      "Weicheng Gu",
+      "Weichu Xie",
+      "Hao Zhang"
+    ],
+    "category": "cs.CL",
+    "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? ",
+    "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+    "url": "http://arxiv.org/abs/2612.41450v1"
+  },
+  "2612.41454v1": {
+    "authors": [
+      "Ying Wu",
+      "Boxuan Dong",
+      "Heshuai Li",
+      "Xuanchen Liu",
+      "Yuanhao Guo"
+    ],
+    "category": "cs.AI",
+    "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B with its frozen 5.7B UMT5-XXL text encoder. We pair each backbone with an independently trained 638M-",
+    "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+    "url": "http://arxiv.org/abs/2612.41454v1"
+  },
+  "2612.41455v1": {
+    "authors": [
+      "Kiymet Akdemir",
+      "Yusuf Dalva",
+      "Pinar Yanardag"
+    ],
+    "category": "cs.AI",
+    "summary": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generated remains challenging. Existing approaches either require specialized training or rely on offline editing pipelines that di",
+    "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+    "url": "http://arxiv.org/abs/2612.41455v1"
+  }
+}
