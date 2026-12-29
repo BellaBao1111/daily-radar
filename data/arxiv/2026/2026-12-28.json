@@ -288,5 +288,361 @@
     "summary": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generated remains challenging. Existing approaches either require specialized training or rely on offline editing pipelines that di",
     "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
     "url": "http://arxiv.org/abs/2612.41455v1"
+  },
+  "2612.43374v1": {
+    "authors": [
+      "Yang Hong",
+      "A. T. M Mizanur Rahman",
+      "Zepei Li",
+      "Ricky Kim",
+      "Miss Rokeya Akter"
+    ],
+    "category": "cs.HC",
+    "summary": "Farmers decide what to plant, when to harvest, where to sell, whether to store, and which assistance programs to use, and each choice constrains the others. The support available to them is split across separate tools, services, and advisors. We report the first two phases of a study of AI-mediated decision support for rural Illinois farmers. We first analyzed HCI and agricultural decision-support",
+    "title": "AcreWise: AI-Mediated Decision Support for Illinois Farmers",
+    "url": "http://arxiv.org/abs/2612.43374v1"
+  },
+  "2612.43380v1": {
+    "authors": [
+      "Roy Urbach",
+      "Roy Segal",
+      "Tehila Pelled",
+      "Tomer Fekete"
+    ],
+    "category": "cs.HC",
+    "summary": "Large language models (LLMs) can communicate with remarkable sophistication, yet have limited direct access to how their communication is experienced. Advances in physiological sensing, representation learning and human preference learning offer an opportunity to make them more sensitive to individuals. The challenge is not simply to infer a user's mental state, but to learn how to respond in ligh",
+    "title": "PhysAdapt: A Framework for Physiologically Adaptive Language Models",
+    "url": "http://arxiv.org/abs/2612.43380v1"
+  },
+  "2612.43393v1": {
+    "authors": [
+      "Brennan Jones",
+      "Erick Purwanto",
+      "Teng Ma"
+    ],
+    "category": "cs.HC",
+    "summary": "University students occasionally struggle to ask questions in class. While AI can support learning, little is known about how it can support in-class question asking. We developed an AI system that generates questions in real time from lecture content and a mobile interface that allows students to view, vote on, and submit their own questions alongside AI-generated ones. We deployed this system in",
+    "title": "QGen: Dynamic AI Question Generation During Live Classroom Lectures",
+    "url": "http://arxiv.org/abs/2612.43393v1"
+  },
+  "2612.43418v1": {
+    "authors": [
+      "Katherine Ognyanova",
+      "Jianing Li",
+      "Eunbin Ha"
+    ],
+    "category": "cs.HC",
+    "summary": "As artificial intelligence becomes part of daily life, research can benefit from understanding the distribution and structure of public knowledge about it. Here, we introduce the AI Knowledge Inventory (AIKI-12). This short scale designed for general population surveys includes 12 true/false statements about AI capabilities, mechanisms of work, and consequences. Items were selected in a pretest (N",
+    "title": "Familiarity is not verification: Validating a balanced AI knowledge scale (AIKI-12)",
+    "url": "http://arxiv.org/abs/2612.43418v1"
+  },
+  "2612.43451v1": {
+    "authors": [
+      "Haoyang Chen",
+      "Thanh Vinh Vo",
+      "Tze Yun Leong",
+      "Brian Y Lim"
+    ],
+    "category": "cs.HC",
+    "summary": "Explainable AI (XAI) aids understanding of AI, yet current methods target discriminative tasks (e.g., recognition) and are misaligned with agentic systems that perform rational decision-making. Inspired by operations research, we adopt an aligned Markov decision tree representation. Instead of splitting by features, it branches a decision over actions, examining their consequent values based on pr",
+    "title": "Editable XRL: Toward Bidirectional Human-Agent Alignment of Rational Decision-Making with Markov Tree Explanations",
+    "url": "http://arxiv.org/abs/2612.43451v1"
+  },
+  "2612.43663v1": {
+    "authors": [
+      "Matthew J. Vowels",
+      "Apoorv Jha",
+      "Shivali Sharma",
+      "Laura M. Vowels"
+    ],
+    "category": "cs.HC",
+    "summary": "Patient simulators are important for benchmarking and safety evaluation of conversational AI. GPT-4o has shown promise in this role, but its scheduled retirement means that we need alternatives which balance patient realism against cost. Our reference comprises 55 voice conversations between adults seeking support and Amanda, a GPT-4o chatbot. We compare 22 model configurations from Google, Anthro",
+    "title": "Who Plays the Patient? Benchmarking LLMs for Patient Simulation",
+    "url": "http://arxiv.org/abs/2612.43663v1"
+  },
+  "2612.43932v1": {
+    "authors": [
+      "Lev Tankelevitch",
+      "Siân Lindley"
+    ],
+    "category": "cs.HC",
+    "summary": "Scientific work increasingly incorporates AI agents acting directly on project files, code, and domain tools, yet little is known about how research teams integrate them into collaborative practice. We present a qualitative case study of an interdisciplinary empirical science team adopting AI agents across its workflows, combining interviews, observed collaborative working sessions, and human-AI c",
+    "title": "Reconfiguring Scientific Work with AI Agents: A Team Case Study",
+    "url": "http://arxiv.org/abs/2612.43932v1"
+  },
+  "2612.44179v1": {
+    "authors": [
+      "Xianjun Sam Zheng",
+      "Shijie Peng",
+      "Liang Luo"
+    ],
+    "category": "cs.HC",
+    "summary": "Large language models (LLMs) talk fluently about psychology but seldom show which study supports a claim, whom it tested, or how large the effect was. We contribute a method for turning published articles into verifiable psychological findings, and PsyLib, a library built with it. LLMs record each finding as a card stating who was studied, what they did, what resulted, and what the authors claimed",
+    "title": "PsyLib: A Formalized Library of Verifiable Psychological Findings for Large Language Models",
+    "url": "http://arxiv.org/abs/2612.44179v1"
+  },
+  "2612.44212v1": {
+    "authors": [
+      "Changhyeon Park",
+      "Jiwan Kim",
+      "Ian Oakley",
+      "Cheng Zhang",
+      "Sang Ho Yoon"
+    ],
+    "category": "cs.HC",
+    "summary": "Ultrasonic Mid-Air Haptics (UMH) provide non-contact tactile sensations, enabling immersive interactions without restricting user movement. Still, conventional UMH systems rely on additional external optical sensing devices for hand localization, which introduces system complexity and raises privacy concerns. We propose UltraHapSense, a novel system that enables simultaneous mid-air haptic feedbac",
+    "title": "UltraHapSense: Simultaneous Ultrasonic Mid-Air Haptics and Hand Localization with Ultrasonic Transducer Array",
+    "url": "http://arxiv.org/abs/2612.44212v1"
+  },
+  "2612.44303v1": {
+    "authors": [
+      "Michael F. Xu",
+      "Bengisu Çağıltay",
+      "Bilge Mutlu"
+    ],
+    "category": "cs.HC",
+    "summary": "Entering robotics has traditionally required deep technical expertise and access to expensive physical hardware. Open-source consumer robots offer alternative pathways through shared resources, affordability, and community support. To understand how consumers begin and sustain their involvement, we conducted seven months of online community observation and 18 semi-structured interviews with Reachy",
+    "title": "Breaking into Robotics: Rethinking Pathways and Recursive Participation in an Open-Source Consumer Robot Ecosystem",
+    "url": "http://arxiv.org/abs/2612.44303v1"
+  },
+  "2612.44419v1": {
+    "authors": [
+      "ATM Mizanur Rahman",
+      "Arpita Dhar",
+      "Sadia Tasnim",
+      "Farihan Israq",
+      "Sharifa Sultana"
+    ],
+    "category": "cs.HC",
+    "summary": "Sellers in informal e-markets increasingly use generative AI to create advertisements for their small businesses at a lower cost and in less time. However, they often struggle to develop meaningful stories, convey believable emotions, and represent local cultural practices. Through interviews with 34 participants in Bangladesh, we found that buyers often interpreted advertisements differently from",
+    "title": "'Deshi Ad Studio': A Participatory AI Tool for Culturally Grounded Advertisement Making",
+    "url": "http://arxiv.org/abs/2612.44419v1"
+  },
+  "2612.44426v1": {
+    "authors": [
+      "Lili Dudas",
+      "Abigale Stangl",
+      "Tanusree Sharma"
+    ],
+    "category": "cs.HC",
+    "summary": "With the rising prominence of AI generated content present on online information ecosystems, labeling content origin and provenance have been increasing crucial. Yet existing disclosure mechanisms including, AI label, indicators, provenance systems largely begin with designer-defined communication model, leaving unclear whether their visual vocabulary aligns with users mental models. We investigat",
+    "title": "Human, AI, or Both? Visual Vocabulary and Mental Models of Content Origin",
+    "url": "http://arxiv.org/abs/2612.44426v1"
+  },
+  "2612.44473v1": {
+    "authors": [
+      "Junti Zhang",
+      "Yugin Tan",
+      "Renwen Zhang",
+      "Yitian Yang",
+      "Yi-Chieh Lee"
+    ],
+    "category": "cs.HC",
+    "summary": "The drive toward frictionless AI systems promises efficiency but risks fostering mindless AI reliance, eroding the critical engagement and user control essential to meaningful human-AI collaboration. To counter this, researchers have proposed design friction, which strategically constrains AI outputs to disrupt heuristic acceptance and prompt analytical thinking. However, existing frictional desig",
+    "title": "Contextual Design Friction to Foster Mindful Interaction in Human-AI Collaboration",
+    "url": "http://arxiv.org/abs/2612.44473v1"
+  },
+  "2612.44541v1": {
+    "authors": [
+      "Qiliang Jiang",
+      "Yitian Zhou",
+      "Shiyi Zhao",
+      "Mengxiang Liu",
+      "Ruilong Deng"
+    ],
+    "category": "cs.AI",
+    "summary": "The rising penetration of converter-interfaced renewables and deepening cyber-physical coupling make power system operations increasingly complex and costly. Recent advances in large language models (LLMs) offer promising opportunities to automate these operational workflows. However, existing LLM tools mainly act as passive generators or translators of static and predefined models, rather than en",
+    "title": "GridOPA: A Large Language Model Agent for Cyber-Physical Power System Operations",
+    "url": "http://arxiv.org/abs/2612.44541v1"
+  },
+  "2612.44547v1": {
+    "authors": [
+      "Junichiro Niimi"
+    ],
+    "category": "cs.AI",
+    "summary": "World models aim to simulate \"what if\" futures under interventions, yet standard benchmarks grade only factual trajectories -- missing models that forecast realized paths accurately while misjudging unforeseen exogenous interventions. We introduce a checkpoint-forked Rung-2 CATE audit for model-in-the-loop agents: freezing a pretrained agent's environment state, internal state, observation context",
+    "title": "When Do World Models Get \"What If\" Right? Auditing Self-Imagined Interventions via Checkpoint-Forked Rung-2 CATE",
+    "url": "http://arxiv.org/abs/2612.44547v1"
+  },
+  "2612.44558v1": {
+    "authors": [
+      "Honggang Jiang",
+      "Wen Tian",
+      "Zhihao Xu",
+      "Wenzhuo Xue",
+      "Hongru Hua"
+    ],
+    "category": "cs.AI",
+    "summary": "Agents in which a large language model (LLM) writes Python against a robot API are the strongest pure-API entries on the RoboDojo bimanual manipulation benchmark. Much of their reported progress, however, came from task-specific notes, per-task programs and knowledge of the scoring code. The benchmark's Agent Track Rules of November 2026 no longer allow these: the only task-dependent input is the ",
+    "title": "ActBridge Agent: Task-Agnostic Code-as-Action for Bimanual Manipulation",
+    "url": "http://arxiv.org/abs/2612.44558v1"
+  },
+  "2612.44590v1": {
+    "authors": [
+      "Viet Anh Nguyen",
+      "Tue Minh Truong",
+      "Gia Nam Vu",
+      "Thi Ha Nguyen",
+      "Vu Tuan Dat Pham"
+    ],
+    "category": "cs.AI",
+    "summary": "Large language model (LLM) agents increasingly rely on agentic workflows to coordinate reasoning, tool use, and multi-step execution. Automatically improving these workflows remains challenging: aggregate task scores provide limited guidance about what should be changed, quality improvements may incur substantial inference cost, and stochastic execution can make small observed gains unreliable. We",
+    "title": "AFORTS: Reflective Tree Search with Pareto Guidance for Agentic Workflow Optimization",
+    "url": "http://arxiv.org/abs/2612.44590v1"
+  },
+  "2612.44591v1": {
+    "authors": [
+      "Mingyu Gao",
+      "Yijun Liu",
+      "Changhong Cai",
+      "Youxin Jiang",
+      "Yilin Wang"
+    ],
+    "category": "cs.AI",
+    "summary": "A small singular value of a stochastic gradient can reflect either a weak, persistent learning signal or minibatch noise -- two cases calling for opposite updates. Because raw singular energy multiplies cross-batch persistence by directional scale, large-scale noise can outrank weak steady signals and damping raw momentum suppresses the wrong modes. AdaPolar follows one principle: equalize gradien",
+    "title": "AdaPolar: Noise-Aware Polar Optimization for Deep Learning",
+    "url": "http://arxiv.org/abs/2612.44591v1"
+  },
+  "2612.44595v1": {
+    "authors": [
+      "Jiacheng Sui",
+      "Zhongxu Sun",
+      "Zhicheng Liu",
+      "Wenlin Liu",
+      "Ting-Bing Xu"
+    ],
+    "category": "cs.AI",
+    "summary": "Real-time visual control requires balancing deliberate reasoning against strict reaction budgets. Existing vision-language-action (VLA) policies face a sharp trade-off: autoregressive controllers suffer serial decoding bottlenecks, whereas fixed-depth parallel policies spend uniform compute regardless of ambiguity. We present GameLoop, a 1B recurrent VLA controller pairing a weight-shared Loop Tra",
+    "title": "GameLoop: Recurrent Decision Model for Real-Time Visual Game Control",
+    "url": "http://arxiv.org/abs/2612.44595v1"
+  },
+  "2612.44610v1": {
+    "authors": [
+      "Alisa Rieger",
+      "Ardelia Christina",
+      "Vitalii Hirak",
+      "Stefan Dietze",
+      "Ran Yu"
+    ],
+    "category": "cs.HC",
+    "summary": "The evolution of search engine interfaces and functions, especially the increasing integration of Large Language Models (LLMs), reshapes how users access, engage with, and make sense of information. This study investigates how interactions with news-related information are affected, where shifts in information behavior can have substantial downstream effects on public discourse and democratic proc",
+    "title": "Zero-Click News: How Evolving Search Interfaces Shape News Seeking",
+    "url": "http://arxiv.org/abs/2612.44610v1"
+  },
+  "2612.44616v1": {
+    "authors": [
+      "Peng Ying",
+      "Zhongnian Li",
+      "Xinzheng Xu",
+      "Zhixiao Wang"
+    ],
+    "category": "cs.AI",
+    "summary": "When LLM agents combine specialized skills, intermediate outputs may contain both the findings needed for subsequent decisions and sensitive records. Cross-skill authorization ambiguity arises when users authorize each step of a workflow without specifying which parts of these outputs the agent may share with a given recipient. This ambiguity can lead to privacy leakage even when the agent deliver",
+    "title": "PrivRepair: Defending LLM Agents against Privacy Leakage in Multi-Skill Workflows via Task-Aware Bidirectional Tracing and Repair",
+    "url": "http://arxiv.org/abs/2612.44616v1"
+  },
+  "2612.44619v1": {
+    "authors": [
+      "Lihong Lin",
+      "Kaining Ying",
+      "Guanglu Wan",
+      "Jie Hu",
+      "Henghui Ding"
+    ],
+    "category": "cs.AI",
+    "summary": "World Action Models (WAMs) unify visual prediction and robotic control by jointly modeling future observations and actions. However, accurate forward prediction can rely on statistical patterns in demonstrations that are sufficient to reproduce familiar trajectories without capturing the physical processes underlying the observed changes. We introduce Inverse Forcing (IF), a simple and broadly app",
+    "title": "Inverse Forcing for World Action Modeling",
+    "url": "http://arxiv.org/abs/2612.44619v1"
+  },
+  "2612.44623v1": {
+    "authors": [
+      "Jincheng Wang",
+      "Min Zheng"
+    ],
+    "category": "cs.AI",
+    "summary": "Path-directed testing for large language model (LLM) agents is an essential yet unmet need. Enterprises govern agent workflows with natural-language directives (e.g., skills, system prompts, and standard operating procedures), yet verifying specific conditional paths remains hard because directives are unstructured and traces require auditing for both path adherence and rule compliance. We present",
+    "title": "Where Should This Agent Go? Path-Directed Testing for LLM Agent Execution",
+    "url": "http://arxiv.org/abs/2612.44623v1"
+  },
+  "2612.44628v1": {
+    "authors": [
+      "Jianlei Chang",
+      "Weiyu Guo",
+      "Xiangyu Xu"
+    ],
+    "category": "cs.AI",
+    "summary": "Robot-use agents (RUAs) leverage the reasoning and coding capabilities of vision-language models to perform robotic manipulation through closed-loop interactions. While online reinforcement learning (RL) has shown promise in improving RUAs, low learning efficiency and limited generalization remain key challenges. Under binary terminal rewards, group relative policy optimization (GRPO) suffers from",
+    "title": "GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents",
+    "url": "http://arxiv.org/abs/2612.44628v1"
+  },
+  "2612.44629v1": {
+    "authors": [
+      "Peng Cui",
+      "Xiaotian Lin",
+      "Hongcheng Gao",
+      "Luqing Wang",
+      "Yuyu Luo"
+    ],
+    "category": "cs.AI",
+    "summary": "Large language model unlearning seeks to remove unwanted knowledge without costly retraining. Prevailing unlearning methods typically rely on suppression-based approaches that lower the probability of specific responses. However, our diagnostic analysis across five baselines reveals that much of the suppressed probability mass consistently flows toward the model's original top-$k$ preferences, whi",
+    "title": "Suppression or Relocation? Safe-Anchored Relocation for LLM Unlearning",
+    "url": "http://arxiv.org/abs/2612.44629v1"
+  },
+  "2612.44630v1": {
+    "authors": [
+      "Michikuni Eguchi",
+      "Yuichi Hiroi",
+      "Norihisa Miki",
+      "Takefumi Hiraki"
+    ],
+    "category": "cs.HC",
+    "summary": "For robots to handle everyday objects as people expect, they need to know how people rate properties of those objects such as hardness and roughness. Human haptic attribute estimation provides this knowledge by predicting human ratings on haptic adjectives from an object's image and haptic signals. However, prior estimators learn how objects feel only from one of the few small rating datasets; the",
+    "title": "HapCap: Correcting the Haptic Knowledge of a Vision-Language Model with a Few Human Haptic Attribute Ratings",
+    "url": "http://arxiv.org/abs/2612.44630v1"
+  },
+  "2612.44651v1": {
+    "authors": [
+      "Jiaqing Xie",
+      "Ziheng Chi",
+      "Shifan Zhao"
+    ],
+    "category": "cs.AI",
+    "summary": "Multimodal models are increasingly expected to act on what they see, but reading a scene, choosing an action from it and updating it after the action are different skills that one success rate mixes together. We introduce Go-MLLM-Bench, which pairs images, exact board matrices and move histories for 300 positions from distinct games of $19\\times 19$ Go. We score board reading and move prediction o",
+    "title": "Go-MLLM-Bench: Perception, Decisions, and State Updates in $19\\times 19$ Go",
+    "url": "http://arxiv.org/abs/2612.44651v1"
+  },
+  "2612.44671v1": {
+    "authors": [
+      "Ziheng Peng",
+      "Yan Hong",
+      "Jun Lan",
+      "Huijia Zhu",
+      "Weiqiang Wang"
+    ],
+    "category": "cs.AI",
+    "summary": "Model merging combines fine-tuned experts into a single model without joint retraining. However, existing merging methods still fall well short of the experts they combine and remain less competitive than training-based integration such as multi-teacher on-policy distillation (MOPD). We find that the composition of modules within each decoder layer is critical: resetting one projection of an exper",
+    "title": "ModuleFit: Preserving Module Composition in Model Merge",
+    "url": "http://arxiv.org/abs/2612.44671v1"
+  },
+  "2612.44678v1": {
+    "authors": [
+      "Bruno De Filippo",
+      "Carla Amatetti",
+      "Alessandro Vanelli-Coralli"
+    ],
+    "category": "cs.AI",
+    "summary": "Sixth-generation (6G) non-terrestrial networks promise ubiquitous coverage but operate under link-budget-limited spectral efficiency. Channel prediction emerges as a key technique to reduce pilot overhead at the 6G air interface, allowing the transmission of pilot-free slots by tracking slot-wise channel variations through artificial intelligence algorithms. However, the spectral efficiency gains ",
+    "title": "Reduced DM-RS Overhead in 6G NTNs with EP2D Channel Prediction",
+    "url": "http://arxiv.org/abs/2612.44678v1"
+  },
+  "2612.44684v1": {
+    "authors": [
+      "Raoul Raftopoulos",
+      "Giacomo Morabito"
+    ],
+    "category": "cs.AI",
+    "summary": "Current infrastructures for autonomous AI systems organize collaboration around agents. Accordingly, significant research efforts are being devoted to enabling agent interconnection, coordination, and cooperation within emerging frameworks referred to as the Internet of AI Agents. Users, however, are ultimately interested in the artifacts they seek to obtain rather than in the instruments, i.e., t",
+    "title": "Internet of Artifacts: An Artifact-Centric Paradigm for Networked Autonomous AI Systems",
+    "url": "http://arxiv.org/abs/2612.44684v1"
   }
 }
