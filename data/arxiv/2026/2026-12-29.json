@@ -1,0 +1,185 @@
+{
+  "2612.45206v1": {
+    "authors": [
+      "Yanfeng Liu",
+      "Xingyu Chen",
+      "Pinhan Fu",
+      "Yanlun Peng",
+      "Xianda Guo"
+    ],
+    "category": "cs.CV",
+    "summary": "Recently, the research community has introduced RGB-Thermal (RGB-T) visual grounding to extend language-based referring expression comprehension across visible and thermal imagery. By combining complementary appearance and thermal cues, this task supports language-guided perception under challenging illumination and environmental conditions. Advances in multimodal large language models (MLLMs) hav",
+    "title": "Benchmarking Zero-Shot RGB-Thermal Visual Grounding with Multimodal Large Language Models",
+    "url": "http://arxiv.org/abs/2612.45206v1"
+  },
+  "2612.45223v1": {
+    "authors": [
+      "Jongwoo Kim",
+      "Willmer Rafell Quiñones Robles",
+      "Jaejun Yoo",
+      "Hyunji Kim",
+      "Mun Yong Yi"
+    ],
+    "category": "cs.CV",
+    "summary": "Multi-scale multiple instance learning (MS-MIL) combines local tissue morphology with broader spatial context for whole-slide image classification. When a high-magnification patch and its surrounding low-magnification region contain different tissue, feature fusion and graph models can let the region override the patch, so that normal tissue at a lesion border is predicted as lesion. We call this ",
+    "title": "Bounding Regional Context in Multi-Scale Whole-Slide Classification",
+    "url": "http://arxiv.org/abs/2612.45223v1"
+  },
+  "2612.45225v1": {
+    "authors": [
+      "Parikshit Singh Rathore",
+      "Simone Mora",
+      "Punit Rathore"
+    ],
+    "category": "cs.CV",
+    "summary": "The Normalized Difference Vegetation Index (NDVI) is widely used to assess vegetation density and health, often in combination with environmental parameters such as ambient temperature and air quality. However, developing scalable, ground-based NDVI sensing systems remains challenging due to the integration of multispectral cameras and visual AI pipelines on resource-constrained hardware. This pap",
+    "title": "GreenEdge: A Modular Platform for Environmental Data Collection and NDVI Edge Inferencing",
+    "url": "http://arxiv.org/abs/2612.45225v1"
+  },
+  "2612.45252v1": {
+    "authors": [
+      "Saifelden Mohamed Ismail"
+    ],
+    "category": "cs.CV",
+    "summary": "Calcium and voltage imaging recordings are costly to store, and lossy files can be much smaller but may change which cells an analysis finds. Here we present a benchmark of 48 public recordings from 12 labs and a fair rule, which accepts a decoded movie when Suite2p and CaImAn find it no further from the original than a simulated second recording of the same activity. A lossy store that keeps ever",
+    "title": "Secondtake: 20-fold compression of calcium and voltage imaging, judged against a second recording of the same activity",
+    "url": "http://arxiv.org/abs/2612.45252v1"
+  },
+  "2612.45283v1": {
+    "authors": [
+      "Christian Mabasa Pestano",
+      "E. Wes Bethel",
+      "Jan Balewski",
+      "Talita Perciano"
+    ],
+    "category": "cs.CV",
+    "summary": "We present MonSobel, a quantum-assisted approach to edge detection that implements the Sobel operator with angle-encoded quantum circuits. This operator uses a smoothed finite difference to estimate the first-order spatial gradients of the image intensity in two orthogonal directions, and MonSobel computes either gradient for all pixels in an image region in parallel within a single circuit. The p",
+    "title": "MonSobel: Quantum-Assisted Sobel Edge Detection on NISQ Hardware",
+    "url": "http://arxiv.org/abs/2612.45283v1"
+  },
+  "2612.45295v1": {
+    "authors": [
+      "Kirimamuni Supuni Kaveendya",
+      "Lina Maria Amaya-Mejia",
+      "Miguel Olivares-Mendez",
+      "Carol Martinez"
+    ],
+    "category": "cs.CV",
+    "summary": "The Launch Adapter Ring (LAR) is a structural landmark that serves as a grasping interface and a distinct visual feature. Accurate and real-time detection of LAR is crucial for a successful robotic on-orbit servicing (OOS) mission. This paper conducts a comparative analysis of a classical computer vision (CV) approach vs a deep learning (DL)-based approach for LAR detection under varying lighting ",
+    "title": "Comparative Performance Analysis of Classical and AI-Based Launch Adapter Ring Detection for Robotic On-Orbit Servicing",
+    "url": "http://arxiv.org/abs/2612.45295v1"
+  },
+  "2612.45329v1": {
+    "authors": [
+      "Hadi Alsibassi",
+      "Nawaf Ahmed",
+      "Hassan Ismail"
+    ],
+    "category": "cs.CV",
+    "summary": "Vision foundation models adapted using parameter-efficient fine-tuning (PEFT) have been reported to outperform conventional full fine-tuning (FFT) baselines on low-data benchmarks such as VTAB-1K. This has been attributed to overfitting caused by tuning all parameters of a model on limited data, a problem thought to be avoided by PEFT's restriction on trainable parameters acting as an implicit reg",
+    "title": "Low-Data Visual Adaptation with Strong Full Fine-Tuning and Ensembling Baselines",
+    "url": "http://arxiv.org/abs/2612.45329v1"
+  },
+  "2612.45335v1": {
+    "authors": [
+      "Maxwell Nickell",
+      "Zhi Tu",
+      "Jimson Huang",
+      "Tianyi Zhang"
+    ],
+    "category": "cs.CV",
+    "summary": "Training-free compositional methods answer visual questions by chaining pretrained vision and language models to collect intermediate evidence and compose answers. Methods that execute a program to answer a question make hard decisions on each perception, discarding its uncertainty, while methods that keep perceptions uncertain follow a fixed evidence collection strategy. We introduce PROVE (Proba",
+    "title": "Probabilistic Reasoning Over Visual Evidence for Compositional VQA",
+    "url": "http://arxiv.org/abs/2612.45335v1"
+  },
+  "2612.45341v1": {
+    "authors": [
+      "Vinayak Gupta",
+      "Dae Yeol Lee",
+      "Ashish Tiwari",
+      "Guan-Ming Su",
+      "Jia-Bin Huang"
+    ],
+    "category": "cs.CV",
+    "summary": "We present VAMANA4D, a feed-forward 4D Gaussian splatting method that converts an unposed casual video into a compact representation averaging 4.3MB (16Mbps). Existing methods face a trade-off. Per-scene optimization produces high-quality results but takes several minutes to hours, while feed-forward methods are fast but produce large representations that are difficult to store and stream. To brid",
+    "title": "VAMANA4D: Compact 4D Gaussian Splatting from Casual Videos",
+    "url": "http://arxiv.org/abs/2612.45341v1"
+  },
+  "2612.45350v1": {
+    "authors": [
+      "Alex Saraev",
+      "John K. Delaney",
+      "Martin C. Fischer",
+      "Shira Faigenbaum-Golovin"
+    ],
+    "category": "cs.CV",
+    "summary": "We address the problem of registering infrared image tiles to a high-resolution color image, without known tile positions or lens distortion. Infrared reflectography, widely used in cultural heritage imaging, reveals artists' preparatory sketches through reduced absorption and scattering of paint in the near and shortwave infrared. Comparing the underdrawing with the painted surface requires preci",
+    "title": "Piece by Piece: Automatic Multimodal Registration of Unplaced Image Tiles",
+    "url": "http://arxiv.org/abs/2612.45350v1"
+  },
+  "2612.45369v1": {
+    "authors": [
+      "John K. Tsotsos",
+      "Markus D. Solbach",
+      "Tiffany Wu",
+      "Paria Mehrani",
+      "Mohit Goyal"
+    ],
+    "category": "cs.CV",
+    "summary": "What do you actually look at when admiring artwork, locating a misplaced pen, or finding the correct matching repair part? In 1967 Yarbus detailed eye movements that humans make when viewing paintings to answer different questions about them and concluded that eye movements reflect human thought processes. He did not go so far as to characterizing their nature. We took up the challenge of explorin",
+    "title": "Inferring Purpose from Visual Gaze",
+    "url": "http://arxiv.org/abs/2612.45369v1"
+  },
+  "2612.45386v1": {
+    "authors": [
+      "Chengqi Duan",
+      "Kaiyue Sun",
+      "Rongyao Fang",
+      "Ke Wang",
+      "Zhekai Chen"
+    ],
+    "category": "cs.CV",
+    "summary": "Mathematical reasoning often requires visual constructions, such as auxiliary lines or function plots. Text-only reasoning cannot directly inspect these constructions, while generating images in pixel space offers limited control over geometric relationships. We present CodePlot-CoT-R1, a framework that interleaves mathematical reasoning with executable plotting code. The model observes each rende",
+    "title": "CodePlot-CoT-R1: Reinforced Mathematical Visual Reasoning By Thinking with Code-Driven Images",
+    "url": "http://arxiv.org/abs/2612.45386v1"
+  },
+  "2612.45387v1": {
+    "authors": [
+      "Yu-Yang Sheng",
+      "Chang-Hsun Wu",
+      "Kuei-Chun Wang",
+      "Hung-Kai Chung",
+      "Sheng-Yu Huang"
+    ],
+    "category": "cs.CV",
+    "summary": "Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and centralized policies that model team interactions but tightly couple coordination with joint action generation. In this pape",
+    "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+    "url": "http://arxiv.org/abs/2612.45387v1"
+  },
+  "2612.45388v1": {
+    "authors": [
+      "Ashley Leung",
+      "Jerred Chen",
+      "Jacob Lin",
+      "Simon Weber",
+      "Ronald Clark"
+    ],
+    "category": "cs.CV",
+    "summary": "Vision foundation models provide powerful representations for a wide range of visual tasks. Recent multiview approaches improve their cross-view consistency by enforcing feature invariance across viewpoints. However, this suppresses view-dependent geometric information. In this work, we propose typed multiview representations that explicitly separate invariant and equivariant features. Building on",
+    "title": "Beyond Invariance: Learning Typed Multiview Representations",
+    "url": "http://arxiv.org/abs/2612.45388v1"
+  },
+  "2612.45392v1": {
+    "authors": [
+      "Shangzhe Di",
+      "Zeren Jiang",
+      "Junyu Xie",
+      "Dima Damen",
+      "Andrew Zisserman"
+    ],
+    "category": "cs.CV",
+    "summary": "Camera-controlled video generators simulate only what a camera sees. Once objects or ongoing actions leave the view, off-screen dynamics stall, breaking consistency across time and cameras. We trace this failure to state representation: these models passively cache past observations rather than modeling an underlying world, so unseen dynamics cannot progress coherently. We present Evo4D, an agenti",
+    "title": "Evo4D: Agentic Evolution of Seen & Unseen 4D Worlds for Video Generation",
+    "url": "http://arxiv.org/abs/2612.45392v1"
+  }
+}
