@@ -1,0 +1,212 @@
+{
+  "51098273": {
+    "author": "todsacerdoti",
+    "comments": 5,
+    "points": 76,
+    "title": "Using Merkle trees as a final line of defense and a challenge",
+    "url": "https://blog.magnolia-ca.eu/signer/"
+  },
+  "51098506": {
+    "author": "titusblair",
+    "comments": 11,
+    "points": 80,
+    "title": "A £6 radar motion sensor that detects people through a closed door",
+    "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/"
+  },
+  "51098743": {
+    "author": "santiagovela",
+    "comments": 3,
+    "points": 26,
+    "title": "Scientists turned fish cells into lasers",
+    "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/"
+  },
+  "51099219": {
+    "author": "imshuhao",
+    "comments": 33,
+    "points": 74,
+    "title": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
+    "url": "https://melb.now/"
+  },
+  "51099258": {
+    "author": "long____cat",
+    "comments": 10,
+    "points": 106,
+    "title": "EWM – Emacs Wayland Manager",
+    "url": "https://codeberg.org/ezemtsov/ewm"
+  },
+  "51100388": {
+    "author": "chantepierre",
+    "comments": 2,
+    "points": 33,
+    "title": "Building a joyful and extensive font-testing machine",
+    "url": "https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/"
+  },
+  "51102137": {
+    "author": "champike",
+    "comments": 5,
+    "points": 65,
+    "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+    "url": "https://github.com/colombo-77/trapman"
+  },
+  "51102346": {
+    "author": "Purplestein",
+    "comments": 55,
+    "points": 126,
+    "title": "Terry A. Davis",
+    "url": "https://en.wikipedia.org/wiki/Terry_A._Davis"
+  },
+  "51102377": {
+    "author": "eab-",
+    "comments": 203,
+    "points": 296,
+    "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+    "url": "https://github.com/constantterm/gln"
+  },
+  "51104011": {
+    "author": "acossta",
+    "comments": 768,
+    "points": 1541,
+    "title": "Unauthorized exfiltration from a testing environment",
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+  },
+  "51104263": {
+    "author": "cainxinth",
+    "comments": 118,
+    "points": 366,
+    "title": "1700 rave tapes uploaded to the Internet Archive",
+    "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html"
+  },
+  "51104864": {
+    "author": "JohnLeitch",
+    "comments": 31,
+    "points": 67,
+    "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+    "url": "https://john-leitch.github.io/win31.html"
+  },
+  "51105149": {
+    "author": "theanonymousone",
+    "comments": 47,
+    "points": 110,
+    "title": "The next wave of software innovation will come from removing layers",
+    "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers"
+  },
+  "51105330": {
+    "author": "CostasSarantino",
+    "comments": 115,
+    "points": 456,
+    "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+    "url": "https://github.com/simeronAI/marlin"
+  },
+  "51106023": {
+    "author": "freelaptops",
+    "comments": 26,
+    "points": 242,
+    "title": "Small, quirky, needy: building language models from scratch [video]",
+    "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch"
+  },
+  "51106419": {
+    "author": "plurby",
+    "comments": 241,
+    "points": 592,
+    "title": "Europe's Electricity, Live",
+    "url": "https://380kv.eu/"
+  },
+  "51106581": {
+    "author": "giuliomagnifico",
+    "comments": 18,
+    "points": 169,
+    "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+    "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c"
+  },
+  "51106701": {
+    "author": "behnamoh",
+    "comments": 9,
+    "points": 62,
+    "title": "TexFont: A font that typesets LaTeX",
+    "url": "https://theblazehen.github.io/texfont/"
+  },
+  "51108351": {
+    "author": "usdogu",
+    "comments": 41,
+    "points": 113,
+    "title": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
+    "url": "https://pentester.ca/blog/troomi"
+  },
+  "51108394": {
+    "author": "layer8",
+    "comments": 74,
+    "points": 151,
+    "title": "We have forgotten that privacy is a means, not a goal [video]",
+    "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal"
+  },
+  "51109070": {
+    "author": "MrFinch",
+    "comments": 288,
+    "points": 749,
+    "title": "A 26-year-old glibc bug that gives you root without a password",
+    "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
+  },
+  "51109261": {
+    "author": "marklit",
+    "comments": 32,
+    "points": 80,
+    "title": "5.4M Solar Panels",
+    "url": "https://tech.marksblogg.com/american-solar-farms-v3.html"
+  },
+  "51109285": {
+    "author": "craigkerstiens",
+    "comments": 9,
+    "points": 38,
+    "title": "How Postgres Gets Developed",
+    "url": "https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/"
+  },
+  "51109304": {
+    "author": "agusnicco",
+    "comments": 25,
+    "points": 159,
+    "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9"
+  },
+  "51109767": {
+    "author": "ex-aws-dude",
+    "comments": 235,
+    "points": 302,
+    "title": "Ask HN: Best short but information dense books?",
+    "url": "https://news.ycombinator.com/item?id=51109767"
+  },
+  "51110347": {
+    "author": "BoppreH",
+    "comments": 35,
+    "points": 84,
+    "title": "String operations are evil",
+    "url": "https://boppreh.com/strings"
+  },
+  "51110905": {
+    "author": "chungusman",
+    "comments": 216,
+    "points": 294,
+    "title": "Why is everyone making the same game?",
+    "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/"
+  },
+  "51111927": {
+    "author": "notfried",
+    "comments": 6,
+    "points": 116,
+    "title": "Happy 17th Birthday to Krebsonsecurity.com",
+    "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/"
+  },
+  "51112272": {
+    "author": "ndmrs",
+    "comments": 5,
+    "points": 18,
+    "title": "Oooops they did it again",
+    "url": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6"
+  },
+  "51112813": {
+    "author": "ykgoon",
+    "comments": 10,
+    "points": 26,
+    "title": "ChatGPT is not your friend",
+    "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html"
+  }
+}
