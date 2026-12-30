@@ -1,0 +1,182 @@
+{
+  "2612.45946v1": {
+    "authors": [
+      "Gangtae Park",
+      "Juyoung Lee",
+      "Hyunyoung Han",
+      "Jieun Han",
+      "Ian Oakley"
+    ],
+    "category": "cs.HC",
+    "summary": "Head-mounted displays (HMDs) continuously sense users' gaze, head, hands, and surroundings, yet object-centric interaction in Mixed Reality (MR) still largely relies on object-anchored GUIs and voice commands. We propose EmbleMR, a gaze-gesture multimodal interaction technique that uses gaze to select a target object and hand gestures to specify an action. Through a gesture elicitation study, we d",
+    "title": "EmbleMR: Gaze-Gesture Multimodal Interaction with Real-World Objects in Mixed Reality",
+    "url": "http://arxiv.org/abs/2612.45946v1"
+  },
+  "2612.45972v1": {
+    "authors": [
+      "Neeley Pate",
+      "Adiba Mahbub Proma",
+      "Kushal Gangaraju",
+      "Nicolas-Raul Nita",
+      "William Hager"
+    ],
+    "category": "cs.HC",
+    "summary": "In this paper, we consider the challenging problem of characterizing reasoning patterns of argumentation within extended, multi-user communications. Our work draws from classical psychology understandings of \"motivated reasoning\" to classify reasoning patterns in conversation, a critical dimension for determining whether arguments are persuasive. We first create a schema for distinguishing between",
+    "title": "Classifying Reasoning Motivations in Conversational Settings",
+    "url": "http://arxiv.org/abs/2612.45972v1"
+  },
+  "2612.46096v1": {
+    "authors": [
+      "Yuxuan Liu",
+      "Haoran Zhang",
+      "Patricia D. Flores",
+      "Emily E. Grammer",
+      "Macy E. Stahl"
+    ],
+    "category": "cs.HC",
+    "summary": "Continuous volume of oxygen (O$_2$) consumed (VO$_2$) monitoring is important for both medicine and exercise physiology. It reflects both metabolic status in clinical care and aerobic capacity during exercise. However, many studies and consumer-level devices focus on episodic estimates of maximal VO$_2$, providing limited insight into continuous metabolic dynamics. To enable continuous wearable VO",
+    "title": "VO$_2$ptic: Continuous VO$_2$ Monitoring via Wearable Multispectral Optical Sensing",
+    "url": "http://arxiv.org/abs/2612.46096v1"
+  },
+  "2612.46263v1": {
+    "authors": [
+      "Eishin Morishita",
+      "Yutaro Hirao",
+      "Hiroki Ota",
+      "Monica Perusquia-Hernandez",
+      "Hideaki Uchiyama"
+    ],
+    "category": "cs.HC",
+    "summary": "Conventional pseudo-haptic techniques often simulate resistance by reducing cursor displacement relative to the user's input, introducing a positional mismatch that can impair interaction. To address this limitation, we propose a method that elicits pseudo-haptic resistance through four-stroke apparent motion (4SAM) within the cursor while preserving the baseline input--position mapping. 4SAM comb",
+    "title": "Pseudo-Haptics Without Positional Mismatch: Resistance through Four-Stroke Apparent Motion",
+    "url": "http://arxiv.org/abs/2612.46263v1"
+  },
+  "2612.46305v1": {
+    "authors": [
+      "Junghyun Lee",
+      "Hwiseo Kim",
+      "Yeonhee Kim",
+      "Minjeong Kim",
+      "Junhyug Noh"
+    ],
+    "category": "cs.HC",
+    "summary": "Confidence-based clarification can identify uncertain sign-language predictions, but a selected error may still be impossible to correct through the interface. We retrospectively audit these repair opportunities in Conversational Repair Loop (CRL), a prototype for reviewing continuous Korean Sign Language (KSL) recognition. On 56 clips, confidence-based selection captures 23.0% of erroneous predic",
+    "title": "Finding Errors Is Not Enough: Auditing Repair Opportunities in Continuous Korean Sign Language Interfaces",
+    "url": "http://arxiv.org/abs/2612.46305v1"
+  },
+  "2612.46309v1": {
+    "authors": [
+      "Chenchao Yu",
+      "Yanbo Meng",
+      "Zhouyang Xu",
+      "Yulong Liu",
+      "Yonghao Song"
+    ],
+    "category": "cs.HC",
+    "summary": "Downstream adaptation of electroencephalography (EEG) foundation models typically relies on final-layer representations, whereas directly fusing hierarchical features may introduce redundant or task-irrelevant information. To address this limitation, this study proposes cross-layer adaptive residual enhancement (CLARE), which extracts candidate complementary information through cross-layer predict",
+    "title": "Task-Oriented Cross-Layer Adaptive Residual Enhancement for EEG Foundation Models",
+    "url": "http://arxiv.org/abs/2612.46309v1"
+  },
+  "2612.46433v1": {
+    "authors": [
+      "Yuchen Wu",
+      "Yumeng Wang",
+      "Yi Evie Zhang",
+      "Ge Wang"
+    ],
+    "category": "cs.HC",
+    "summary": "Large language models (LLMs) exhibit sycophancy, prioritizing agreement with users over accurate or critical engagement. While prior work has identified diverse sycophancy subtypes and shown that user reception varies, how users differentially evaluate distinct subtypes and what factors shape their divergent judgments remain understudied. We address these gaps by synthesizing ML, NLP, and HCI rese",
+    "title": "From Suppression to Navigation: Understanding and Designing for Situated LLM Sycophancy",
+    "url": "http://arxiv.org/abs/2612.46433v1"
+  },
+  "2612.46487v1": {
+    "authors": [
+      "Xuan-Quy Dao",
+      "Ngoc-Bich Le"
+    ],
+    "category": "cs.HC",
+    "summary": "Electromagnetics asks undergraduates to reason about three-dimensional, time-varying vector fields that they cannot see. Interactive visualization and active learning are known to help, and a flipped classroom makes room for both, but the videos and readings that students often study before class cannot be manipulated and give no feedback. We address this gap with the HTML page as the unit of stud",
+    "title": "Seeing the Fields: Interactive HTML Modules for Self-Study and a Flipped Electromagnetics Course",
+    "url": "http://arxiv.org/abs/2612.46487v1"
+  },
+  "2612.46748v1": {
+    "authors": [
+      "Tao Yu",
+      "Kaito Morita",
+      "Kei Sakaguchi",
+      "Firooz B. Saghezchi",
+      "Haris Gacanin"
+    ],
+    "category": "cs.HC",
+    "summary": "At a blind intersection, pedestrians need warnings that locate hidden vehicles and track them as roadside coverage changes. This paper presents a hierarchical digital-twin (DT) framework for augmented reality (AR) glasses. The serving roadside unit (RSU) detects occluded hazards and predicts their motion. The wide-area DT uses pedestrian heading to anticipate the next RSU. The glasses use observat",
+    "title": "A Field-Validated Framework Integrating Digital Twins and Augmented Reality for Pedestrian Blind-Spot Safety Assistance",
+    "url": "http://arxiv.org/abs/2612.46748v1"
+  },
+  "2612.46803v1": {
+    "authors": [
+      "Yicheng Shi",
+      "Zhe Wu",
+      "Shiyuan Dong",
+      "Jianrong Cai",
+      "Yirun Sun"
+    ],
+    "category": "cs.HC",
+    "summary": "Recent robot agents react quickly once a person has spoken, but when the person speaks, and whether they speak at all, is taken as given. We let the robot change both with one sentence, because people can only object to a step that they know about. DuoRUA is a full-duplex robot-use agent that says its next step as soon as it is known, hears the answer while it talks and moves, and changes only the",
+    "title": "DuoRUA: Full-Duplex Human-Robot Interaction While Acting",
+    "url": "http://arxiv.org/abs/2612.46803v1"
+  },
+  "2612.46809v1": {
+    "authors": [
+      "Shuo Feng",
+      "Saleh Kalantari",
+      "Jenny Sabin"
+    ],
+    "category": "cs.HC",
+    "summary": "The features of the built environment can affect many aspects of human health and well-being, including emotional and mental health. This paper presents a novel approach to applying emerging, interactive technologies in the design of interior surfaces with the goal of assisting building users in the modulation of their emotional states. Using a biofeedback approach based on real-time neurological ",
+    "title": "Emotive Room: A BCI Interactive Architectural Interface",
+    "url": "http://arxiv.org/abs/2612.46809v1"
+  },
+  "2612.46877v1": {
+    "authors": [
+      "Hiroki Ishizuka",
+      "Chiaki Ishiguro"
+    ],
+    "category": "cs.HC",
+    "summary": "Embodied AI agents must decide when and how to touch people. An explicit request for touch expresses a person's preference but does not make every form of touch appropriate. We investigated whether large language models (LLMs) adjust their social touch judgments in response to such requests in the same way humans do. We compared judgments from 400 Japanese-speaking adults and eight LLMs across 40 ",
+    "title": "Aligned by Default, Divergent on Request:Human LLM Judgments of Social Touch for Embodied AI",
+    "url": "http://arxiv.org/abs/2612.46877v1"
+  },
+  "2612.46978v1": {
+    "authors": [
+      "Marco Falda"
+    ],
+    "category": "cs.HC",
+    "summary": "Problem: The ideas of a scientific article form a network of logical dependencies and looser relations, whereas the finished text is strictly linear. As the text is drafted and rearranged, conventional editors do nothing to ensure that its linear order respects those dependencies. Program: LogicalCompose is a LaTeX editor in which the author represents this network as a directed graph and writes t",
+    "title": "LogicalCompose: From a Graph of Ideas to an Article",
+    "url": "http://arxiv.org/abs/2612.46978v1"
+  },
+  "2612.47024v1": {
+    "authors": [
+      "Lan Luo",
+      "Yuqi Liang",
+      "Shiyi Wang",
+      "Jie Cai",
+      "Chun Yu"
+    ],
+    "category": "cs.HC",
+    "summary": "Deliberate decision making often involves conflict among competing perspectives, criteria, and values. While prior HCI work has examined collaborative decision making, less is known about how individuals can navigate conflict in the process. This gap is increasingly important as LLMs become everyday decision support. To address it, we present DtDTree, a human in the loop decision support framework",
+    "title": "DtDTree: From Debate to Decision through Interactive Conflict-Centered LLM Debate Trees",
+    "url": "http://arxiv.org/abs/2612.47024v1"
+  },
+  "2612.47068v1": {
+    "authors": [
+      "Huang Oliver",
+      "Kazemitabaar Majeed",
+      "Wang April"
+    ],
+    "category": "cs.HC",
+    "summary": "Information seeking requires choosing what to look for and which sources to use. LLM-infused search now makes these choices for users, out of their sight. On controversial topics where no single answer is correct, these choices depend heavily on how users word their questions. Prior work has found that LLM-infused search widens the gap between people with different views more than traditional sear",
+    "title": "Toward Calibrating Mental Models of LLM-Infused Search through Onboarding",
+    "url": "http://arxiv.org/abs/2612.47068v1"
+  }
+}
