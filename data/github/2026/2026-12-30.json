@@ -1,0 +1,74 @@
+{
+  "Kotlin": [
+    {
+      "created": "2026-12-28",
+      "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+      "name": "NarYuki/Droidmony",
+      "stars": 2641,
+      "url": "https://github.com/NarYuki/Droidmony"
+    },
+    {
+      "created": "2026-12-26",
+      "description": "1-wave 2.0.22 Premium: all your music in one app, without ads and without an account, by Aakash Sharma. Android, Android TV, Windows and Linux, with lossless files, USB DAC output and downloads.",
+      "name": "xskysharma/1-wave",
+      "stars": 381,
+      "url": "https://github.com/xskysharma/1-wave"
+    },
+    {
+      "created": "2026-12-25",
+      "description": "Lightweight embodied AI for a spare Android phone. Meet Spark, a desk pet that can see and talk. Add an ESP32 robot body for motion and an optional LLM for planning.",
+      "name": "AYproject/XIAO-Robot-Lab",
+      "stars": 170,
+      "url": "https://github.com/AYproject/XIAO-Robot-Lab"
+    },
+    {
+      "created": "2026-12-28",
+      "description": "使用 Compose 完全重写的 Xiaomi HyperOS 系统桌面",
+      "name": "NEORUAA/OpenMiuiHome",
+      "stars": 146,
+      "url": "https://github.com/NEORUAA/OpenMiuiHome"
+    },
+    {
+      "created": "2026-12-25",
+      "description": "Ledgerly 报销可视化：拍照识别金额自动分类，月底一键导出。Android (Kotlin/Compose) + iOS (SwiftUI) 客户端开源",
+      "name": "laotomd/ledgerly",
+      "stars": 111,
+      "url": "https://github.com/laotomd/ledgerly"
+    },
+    {
+      "created": "2026-12-24",
+      "description": "One fast Android app for every download. Up to 32 connections per file · Torrents you can watch while they download · Video downloader for 1800+ sites · Browser that blocks ads and popups · Material 3",
+      "name": "Boostryx/getter",
+      "stars": 106,
+      "url": "https://github.com/Boostryx/getter"
+    },
+    {
+      "created": "2026-12-28",
+      "description": "Preview de MihuraPDF para Android. El mejor lector de PDF de la historia.",
+      "name": "XMihura/MihuraPDF-Android",
+      "stars": 96,
+      "url": "https://github.com/XMihura/MihuraPDF-Android"
+    },
+    {
+      "created": "2026-12-24",
+      "description": "Android weather app with a pixel-art scene that changes with your city, the weather and the hour. Drag across the day to see it move. Live wallpaper, two home screen widgets, rain alerts, 7-day foreca",
+      "name": "biplov13b/Skymere",
+      "stars": 75,
+      "url": "https://github.com/biplov13b/Skymere"
+    },
+    {
+      "created": "2026-12-29",
+      "description": "Droidmony-NEXT: Run HarmonyOS 7 on Android (Snapdragon Adreno & MediaTek Dimensity Mali/Immortalis CSF via PanVK) without root or VM",
+      "name": "willingkun/Droidmony-NEXT",
+      "stars": 75,
+      "url": "https://github.com/willingkun/Droidmony-NEXT"
+    },
+    {
+      "created": "2026-12-27",
+      "description": "Agent skills for building Miuix UIs",
+      "name": "compose-miuix-ui/miuix-skills",
+      "stars": 65,
+      "url": "https://github.com/compose-miuix-ui/miuix-skills"
+    }
+  ]
+}
