@@ -1,0 +1,146 @@
+{
+  "Python": [
+    {
+      "created": "2026-12-23",
+      "description": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
+      "name": "cihataykas/talktofit-3d-exercises",
+      "stars": 1609,
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises"
+    },
+    {
+      "created": "2026-12-24",
+      "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+      "name": "adaptyteam/paywall-expert",
+      "stars": 1271,
+      "url": "https://github.com/adaptyteam/paywall-expert"
+    },
+    {
+      "created": "2026-12-25",
+      "description": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
+      "name": "Symbolia-Assurance/hybrid-cls-v2",
+      "stars": 1132,
+      "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2"
+    },
+    {
+      "created": "2026-12-23",
+      "description": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
+      "name": "zeeekh35k/deepseek-pojia",
+      "stars": 964,
+      "url": "https://github.com/zeeekh35k/deepseek-pojia"
+    },
+    {
+      "created": "2026-12-26",
+      "description": "HorizonKV",
+      "name": "ashhart/HKV",
+      "stars": 812,
+      "url": "https://github.com/ashhart/HKV"
+    },
+    {
+      "created": "2026-12-25",
+      "description": "Hear satellites with a $6 ESP32-C6 and a sticker antenna on a window. Receive-only firmware built on ESP-SDR, decoders for Starlink Direct to Cell, LTE and 5G NR, a live 3D sky page, and opt-in public",
+      "name": "Keven-Crick/esp32-space-observatory",
+      "stars": 706,
+      "url": "https://github.com/Keven-Crick/esp32-space-observatory"
+    },
+    {
+      "created": "2026-12-28",
+      "description": "Inference code for MAGI-2, an open-weight audio-video generation model (T2V, I2V, R2V)",
+      "name": "SandAI-org/MAGI-2",
+      "stars": 682,
+      "url": "https://github.com/SandAI-org/MAGI-2"
+    },
+    {
+      "created": "2026-12-24",
+      "description": "A local Python web scraper for your terminal or AI assistant. Extract JSON and CSV from websites, APIs and documents, trace product fields and resume interrupted collections.",
+      "name": "Abomination81/magic-scraper",
+      "stars": 626,
+      "url": "https://github.com/Abomination81/magic-scraper"
+    },
+    {
+      "created": "2026-12-23",
+      "description": "GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。",
+      "name": "hawerjamon/gpt-pojia",
+      "stars": 582,
+      "url": "https://github.com/hawerjamon/gpt-pojia"
+    },
+    {
+      "created": "2026-12-23",
+      "description": "Think and act simultaneously — asynchronous continuous-time rolling denoising for reactive VLA policies.",
+      "name": "houlong-xiong/Harmonic-Reasoning",
+      "stars": 553,
+      "url": "https://github.com/houlong-xiong/Harmonic-Reasoning"
+    }
+  ],
+  "Zig": [
+    {
+      "created": "2026-12-27",
+      "description": "A realistic 3D head that runs live in your browser. Turn him around, change his expression, talk with him. Zig, WebAssembly and WebGPU, from scratch.",
+      "name": "ddalcu/super-real",
+      "stars": 56,
+      "url": "https://github.com/ddalcu/super-real"
+    },
+    {
+      "created": "2026-12-27",
+      "description": "Metasearch command for people and AI agents. One ranking from many search engines, written in Zig.",
+      "name": "iiinno/zigxng",
+      "stars": 44,
+      "url": "https://github.com/iiinno/zigxng"
+    },
+    {
+      "created": "2026-12-27",
+      "description": "Turns a URL into Markdown, plain text or JSON. Starts Chrome only when it has to. Written in Zig.",
+      "name": "iiinno/zrawl",
+      "stars": 37,
+      "url": "https://github.com/iiinno/zrawl"
+    },
+    {
+      "created": "2026-12-25",
+      "description": "A fast local inference engine for Qwen4-35B-A3B on Apple Silicon, in Zig and Metal",
+      "name": "0xbyt4/permalloy",
+      "stars": 9,
+      "url": "https://github.com/0xbyt4/permalloy"
+    },
+    {
+      "created": "2026-12-23",
+      "description": "Tiny, embeddable, native coding agent written in Zig 0.16",
+      "name": "linze0721/reirin",
+      "stars": 9,
+      "url": "https://github.com/linze0721/reirin"
+    },
+    {
+      "created": "2026-12-29",
+      "description": "A fast inference engine specialized for zenz-v3.2/3.5 (a neural language model for Japanese IMEs)",
+      "name": "nuskey8/ZenzInfer",
+      "stars": 7,
+      "url": "https://github.com/nuskey8/ZenzInfer"
+    },
+    {
+      "created": "2026-12-23",
+      "description": "Zig-native package manager companion for Zig 0.17+",
+      "name": "getzig/rig",
+      "stars": 7,
+      "url": "https://github.com/getzig/rig"
+    },
+    {
+      "created": "2026-12-23",
+      "description": "Build native installers from build.zig",
+      "name": "kentaro-tools/zkomp",
+      "stars": 5,
+      "url": "https://github.com/kentaro-tools/zkomp"
+    },
+    {
+      "created": "2026-12-24",
+      "description": "",
+      "name": "b1ank1108/zenith-browser",
+      "stars": 4,
+      "url": "https://github.com/b1ank1108/zenith-browser"
+    },
+    {
+      "created": "2026-12-25",
+      "description": "Build desktop apps with a web frontend and a backend in any language, using the webview your system already gives you. Written in Zig.",
+      "name": "nxkern/vetro",
+      "stars": 4,
+      "url": "https://github.com/nxkern/vetro"
+    }
+  ]
+}
