@@ -4,10 +4,11 @@ A small bot that keeps a daily log of what is happening in tech: the Hacker News
 front page, fast-rising new GitHub repositories, and fresh arXiv papers. Each run
 picks a random subset of sources, so coverage varies from day to day.
 
-**50** daily digests so far · snapshots: hn 38, github 39, arxiv 43
+**51** daily digests so far · snapshots: hn 39, github 40, arxiv 44
 
 ## Recent digests
 
+- [2026-12-30](digests/2026/2026-12-30.md)
 - [2026-12-29](digests/2026/2026-12-29.md)
 - [2026-12-28](digests/2026/2026-12-28.md)
 - [2026-12-27](digests/2026/2026-12-27.md)
@@ -21,11 +22,10 @@ picks a random subset of sources, so coverage varies from day to day.
 - [2026-12-19](digests/2026/2026-12-19.md)
 - [2026-12-18](digests/2026/2026-12-18.md)
 - [2026-12-17](digests/2026/2026-12-17.md)
-- [2026-12-16](digests/2026/2026-12-16.md)
 
 ## Trending on Hacker News this week
 
-`software` ×8 · `models` ×7 · `model` ×6 · `down` ×6 · `christmas` ×6 · `code` ×5 · `tell` ×5 · `opus` ×5 · `live` ×4 · `windows` ×4 · `linux` ×4 · `game` ×4 · `files` ×4 · `mexico` ×4 · `one` ×4
+`now` ×6 · `windows` ×6 · `software` ×6 · `full` ×5 · `files` ×5 · `code` ×5 · `down` ×5 · `christmas` ×5 · `compiler` ×4 · `video` ×4 · `anthropic` ×4 · `live` ×4 · `model` ×4 · `models` ×4 · `linux` ×4
 
 ## How it works
 
