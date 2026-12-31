@@ -1,4 +1,148 @@
 {
+  "C++": [
+    {
+      "created": "2026-12-26",
+      "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+      "name": "everettjf/PocketNT",
+      "stars": 3336,
+      "url": "https://github.com/everettjf/PocketNT"
+    },
+    {
+      "created": "2026-12-25",
+      "description": "FTLC is a C and C++ compiler",
+      "name": "rysana-os/ftlc",
+      "stars": 2142,
+      "url": "https://github.com/rysana-os/ftlc"
+    },
+    {
+      "created": "2026-12-28",
+      "description": "Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine.",
+      "name": "WindySha/WinDroid",
+      "stars": 1049,
+      "url": "https://github.com/WindySha/WinDroid"
+    },
+    {
+      "created": "2026-12-26",
+      "description": "Ampere-first LLM inference engine.",
+      "name": "alesha-pro/Tundra",
+      "stars": 454,
+      "url": "https://github.com/alesha-pro/Tundra"
+    },
+    {
+      "created": "2026-12-26",
+      "description": "Project to take Fallout 4's recompiled source code, add an RHI layer for dx12 calls, and implement the various enhancements that come with it",
+      "name": "theSchizz92/Fallout4-RT",
+      "stars": 337,
+      "url": "https://github.com/theSchizz92/Fallout4-RT"
+    },
+    {
+      "created": "2026-12-28",
+      "description": "Fan project that recompiles the Metal Slug games into native PC programs, with widescreen, 60fps, HDR and training tools in one launcher. No ROMs included.",
+      "name": "deaconblue5/GunRun",
+      "stars": 336,
+      "url": "https://github.com/deaconblue5/GunRun"
+    },
+    {
+      "created": "2026-12-25",
+      "description": "A modern renderer for Heroes of Might and Magic III with Horn of the Abyss: the map, battles and all twelve towns in 3D, with real light, moving water, ray tracing and DLSS",
+      "name": "flamacore/heroes3-hd2d",
+      "stars": 265,
+      "url": "https://github.com/flamacore/heroes3-hd2d"
+    },
+    {
+      "created": "2026-12-24",
+      "description": "Unofficial port of the RPCS3 PS3 emulator to a jailbroken PS5 (work in progress). Not affiliated with RPCS3 or Sony.",
+      "name": "Swordpdf/PS5SX3",
+      "stars": 262,
+      "url": "https://github.com/Swordpdf/PS5SX3"
+    },
+    {
+      "created": "2026-12-28",
+      "description": "Killzone 3 running natively on Windows, built from your own copy of the game. Not an emulator: the original PS3 code is translated to x86-64, with a Vulkan renderer. Full campaign, split-screen co-op ",
+      "name": "dodoflump/K3XPC",
+      "stars": 256,
+      "url": "https://github.com/dodoflump/K3XPC"
+    },
+    {
+      "created": "2026-12-29",
+      "description": "VMProtect devirtualizer: turns virtualized functions of x64 programs back into native code and writes a working exe. Tested on VMProtect 3.8.1.",
+      "name": "w1lliam1338/devmp",
+      "stars": 202,
+      "url": "https://github.com/w1lliam1338/devmp"
+    }
+  ],
+  "Go": [
+    {
+      "created": "2026-12-24",
+      "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "name": "yetone/alma",
+      "stars": 8264,
+      "url": "https://github.com/yetone/alma"
+    },
+    {
+      "created": "2026-12-24",
+      "description": "The Ombrine web browser",
+      "name": "ombrine/ombrine",
+      "stars": 148,
+      "url": "https://github.com/ombrine/ombrine"
+    },
+    {
+      "created": "2026-12-24",
+      "description": "A command-line tool that decrypts licensed ipa app packages. Educational research only.",
+      "name": "majd/hermes",
+      "stars": 123,
+      "url": "https://github.com/majd/hermes"
+    },
+    {
+      "created": "2026-12-28",
+      "description": "Autonomous Red Team and Penetration Testing Platform",
+      "name": "JoasASantos/NeuroArtex",
+      "stars": 119,
+      "url": "https://github.com/JoasASantos/NeuroArtex"
+    },
+    {
+      "created": "2026-12-26",
+      "description": "100 KB personal cloud · <1 MiB RAM · zero Docker · 64 MiB VPS · Linux / Windows / Android",
+      "name": "bi-box/nano-os",
+      "stars": 115,
+      "url": "https://github.com/bi-box/nano-os"
+    },
+    {
+      "created": "2026-12-24",
+      "description": "Crimson Desert Visual Redux ReShade is a custom post-processing preset crafted for Crimson Desert that refines color grading, sharpens textures, balances HDR lighting, and enhances atmospheric contras",
+      "name": "darklight4806/crimson-desert-visual-redux-reshade",
+      "stars": 113,
+      "url": "https://github.com/darklight4806/crimson-desert-visual-redux-reshade"
+    },
+    {
+      "created": "2026-12-29",
+      "description": "1:1 Supabase clone written in Go. High performance, one program, PostgreSQL plus SQLite support.",
+      "name": "boracomet/goatbase",
+      "stars": 108,
+      "url": "https://github.com/boracomet/goatbase"
+    },
+    {
+      "created": "2026-12-24",
+      "description": "Pure-Go, zero-CGO iOS App Store CLI and offline FairPlay IPA decryption toolkit",
+      "name": "zhaoboy9692/iosstore-cli-go",
+      "stars": 92,
+      "url": "https://github.com/zhaoboy9692/iosstore-cli-go"
+    },
+    {
+      "created": "2026-12-28",
+      "description": "Independent, lightweight Kubernetes certification simulator (CKA/CKAD/CKS/KCNA/KCSA) with k3s, xterm.js, noVNC Firefox docs, seeded randomized tasks, and zero external Go deps.",
+      "name": "WhoisMonesh/kube-forge",
+      "stars": 87,
+      "url": "https://github.com/WhoisMonesh/kube-forge"
+    },
+    {
+      "created": "2026-12-29",
+      "description": "GTA 6 Vodka PC is an unofficial, satirical mod or community concept package associated with Grand Theft Auto VI on PC that introduces themed visual skins, props, or parody humor. Players exploring fan",
+      "name": "ChampionTyrant/gta-6-vodka-pc",
+      "stars": 85,
+      "url": "https://github.com/ChampionTyrant/gta-6-vodka-pc"
+    }
+  ],
   "Kotlin": [
     {
       "created": "2026-12-28",
@@ -69,6 +213,78 @@
       "name": "compose-miuix-ui/miuix-skills",
       "stars": 65,
       "url": "https://github.com/compose-miuix-ui/miuix-skills"
+    }
+  ],
+  "TypeScript": [
+    {
+      "created": "2026-12-29",
+      "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+      "name": "andrew-babo/gflow4ai",
+      "stars": 2125,
+      "url": "https://github.com/andrew-babo/gflow4ai"
+    },
+    {
+      "created": "2026-12-26",
+      "description": "An anime character built from code in Clay Engine",
+      "name": "andrewtdiz/anime-pilot",
+      "stars": 1249,
+      "url": "https://github.com/andrewtdiz/anime-pilot"
+    },
+    {
+      "created": "2026-12-27",
+      "description": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.",
+      "name": "EddizEge/nobody",
+      "stars": 1140,
+      "url": "https://github.com/EddizEge/nobody"
+    },
+    {
+      "created": "2026-12-25",
+      "description": "A small Clawd on Claude Code's message box who acts out what Claude is doing",
+      "name": "samyin999/busy-clawd",
+      "stars": 717,
+      "url": "https://github.com/samyin999/busy-clawd"
+    },
+    {
+      "created": "2026-12-24",
+      "description": "Build native iOS and Android apps in Blood with Expo. Up to 13× faster than React Native.",
+      "name": "erkamyaman/blood-native",
+      "stars": 662,
+      "url": "https://github.com/erkamyaman/blood-native"
+    },
+    {
+      "created": "2026-12-28",
+      "description": "The PostHog alternative that's 10x cheaper, 10x easier to self-host, and 100% open source.",
+      "name": "every-app/openhawk",
+      "stars": 621,
+      "url": "https://github.com/every-app/openhawk"
+    },
+    {
+      "created": "2026-12-25",
+      "description": "DSH-Grind：DeepSeek Harness 的白板导师。没懂的地方圈住就能问，听完换你讲一遍。",
+      "name": "SenmuuuuW/dsh-Grind",
+      "stars": 605,
+      "url": "https://github.com/SenmuuuuW/dsh-Grind"
+    },
+    {
+      "created": "2026-12-28",
+      "description": "A free, open-source code editor and GUI for Claude Code on Mac, Windows and Linux: see each step, check every change, run several agents at once",
+      "name": "HHAKOBIAN/claudus",
+      "stars": 330,
+      "url": "https://github.com/HHAKOBIAN/claudus"
+    },
+    {
+      "created": "2026-12-25",
+      "description": "75+ free React components, for everyone who can't afford premium but deserves quality. 400+ pro ones  on cue",
+      "name": "madewithcue/cuedesign",
+      "stars": 314,
+      "url": "https://github.com/madewithcue/cuedesign"
+    },
+    {
+      "created": "2026-12-26",
+      "description": "Bookworm is a privacy-first, offline-first 3D reader for PDF/EPUB/FB2/TXT/CBZ with page turns, handwritten notes, local OCR for scans, and a browser-local library.",
+      "name": "resarytrew/bookworm",
+      "stars": 269,
+      "url": "https://github.com/resarytrew/bookworm"
     }
   ]
 }
