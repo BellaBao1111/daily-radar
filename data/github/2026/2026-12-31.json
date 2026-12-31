@@ -1,0 +1,218 @@
+{
+  "C++": [
+    {
+      "created": "2026-12-26",
+      "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+      "name": "everettjf/PocketNT",
+      "stars": 3861,
+      "url": "https://github.com/everettjf/PocketNT"
+    },
+    {
+      "created": "2026-12-25",
+      "description": "FTLC is a C and C++ compiler",
+      "name": "rysana-os/ftlc",
+      "stars": 2218,
+      "url": "https://github.com/rysana-os/ftlc"
+    },
+    {
+      "created": "2026-12-28",
+      "description": "Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine.",
+      "name": "WindySha/WinDroid",
+      "stars": 1189,
+      "url": "https://github.com/WindySha/WinDroid"
+    },
+    {
+      "created": "2026-12-26",
+      "description": "Ampere-first LLM inference engine.",
+      "name": "alesha-pro/Tundra",
+      "stars": 460,
+      "url": "https://github.com/alesha-pro/Tundra"
+    },
+    {
+      "created": "2026-12-28",
+      "description": "Fan project that recompiles the Metal Slug games into native PC programs, with widescreen, 60fps, HDR and training tools in one launcher. No ROMs included.",
+      "name": "deaconblue5/GunRun",
+      "stars": 371,
+      "url": "https://github.com/deaconblue5/GunRun"
+    },
+    {
+      "created": "2026-12-26",
+      "description": "Project to take Fallout 4's recompiled source code, add an RHI layer for dx12 calls, and implement the various enhancements that come with it",
+      "name": "theSchizz92/Fallout4-RT",
+      "stars": 362,
+      "url": "https://github.com/theSchizz92/Fallout4-RT"
+    },
+    {
+      "created": "2026-12-25",
+      "description": "A modern renderer for Heroes of Might and Magic III with Horn of the Abyss: the map, battles and all twelve towns in 3D, with real light, moving water, ray tracing and DLSS",
+      "name": "flamacore/heroes3-hd2d",
+      "stars": 277,
+      "url": "https://github.com/flamacore/heroes3-hd2d"
+    },
+    {
+      "created": "2026-12-28",
+      "description": "Killzone 3 running natively on Windows, built from your own copy of the game. Not an emulator: the original PS3 code is translated to x86-64, with a Vulkan renderer. Full campaign, split-screen co-op ",
+      "name": "dodoflump/K3XPC",
+      "stars": 274,
+      "url": "https://github.com/dodoflump/K3XPC"
+    },
+    {
+      "created": "2026-12-29",
+      "description": "GTA6-UltraFix — The definitive bugfix and FPS boost mod for GTA 6, Any GPU Can Play It Now",
+      "name": "kjktokto/GTA6-UltraFix",
+      "stars": 265,
+      "url": "https://github.com/kjktokto/GTA6-UltraFix"
+    },
+    {
+      "created": "2026-12-29",
+      "description": "VMProtect devirtualizer: turns virtualized functions of x64 programs back into native code and writes a working exe. Works on VMProtect 3.8 - 3.10.",
+      "name": "w1lliam1338/devmp",
+      "stars": 224,
+      "url": "https://github.com/w1lliam1338/devmp"
+    }
+  ],
+  "Swift": [
+    {
+      "created": "2026-12-25",
+      "description": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
+      "name": "brocketdesign/cat-cursor",
+      "stars": 1794,
+      "url": "https://github.com/brocketdesign/cat-cursor"
+    },
+    {
+      "created": "2026-12-30",
+      "description": "Kaban: Browser & Workspace — a Mac browser on WebKit where every window is a separate profile with its own cookies, proxy and passwords. Documents, spreadsheets, notes and mail included.",
+      "name": "AffPapa/Kaban",
+      "stars": 980,
+      "url": "https://github.com/AffPapa/Kaban"
+    },
+    {
+      "created": "2026-12-30",
+      "description": "Film simulation and single-photo lens bokeh for iPhone",
+      "name": "shibten/SOLBE",
+      "stars": 540,
+      "url": "https://github.com/shibten/SOLBE"
+    },
+    {
+      "created": "2026-12-27",
+      "description": "iOS app for controlling your fleet.",
+      "name": "ashhart/Orbit",
+      "stars": 468,
+      "url": "https://github.com/ashhart/Orbit"
+    },
+    {
+      "created": "2026-12-25",
+      "description": "猫猫光标 · macOS 菜单栏里的小猫。追着红点跑，点击时挥爪，拖动时推毛线球。",
+      "name": "SpaceX-Vision/CatCursor",
+      "stars": 309,
+      "url": "https://github.com/SpaceX-Vision/CatCursor"
+    },
+    {
+      "created": "2026-12-27",
+      "description": "第三方抖音客户端，适配 iPhone Duo 与普通 iPhone",
+      "name": "huami1314/Awe",
+      "stars": 206,
+      "url": "https://github.com/huami1314/Awe"
+    },
+    {
+      "created": "2026-12-28",
+      "description": "Turn a DJI Mic into a one-button remote for voice coding and everyday dictation. Dictate, send and undo across apps. Native macOS app today, Windows on the community roadmap.",
+      "name": "Misakago/dji-vibe-mic",
+      "stars": 199,
+      "url": "https://github.com/Misakago/dji-vibe-mic"
+    },
+    {
+      "created": "2026-12-28",
+      "description": "On-set VFX & CGI capture camera for iPhone — synced video, LiDAR, TrueDepth, IMU, spatial audio, and HDRI.",
+      "name": "anomalyco/witness",
+      "stars": 187,
+      "url": "https://github.com/anomalyco/witness"
+    },
+    {
+      "created": "2026-12-27",
+      "description": "26 native macOS flagship studios in one ~47 MB Swift + Rust app. Replaces $1,227/yr of paid utilities (Logi Options+, BetterDisplay, Rectangle, Paste, CleanMyMac). 0-Byte uninstall, GPL-3.0.",
+      "name": "ezBuilder/modiv",
+      "stars": 142,
+      "url": "https://github.com/ezBuilder/modiv"
+    },
+    {
+      "created": "2026-12-31",
+      "description": "开源版 Skydive：动口不动手操控 Mac。不用 ChatGPT 会员，接上 OpenRouter 就能用，连着使唤一小时约一块五；会开口回话，教过的词记得住。The open take on OpenAI's Skydive: run your Mac by voice, no ChatGPT plan needed.",
+      "name": "KinGao294/voicedive",
+      "stars": 122,
+      "url": "https://github.com/KinGao294/voicedive"
+    }
+  ],
+  "TypeScript": [
+    {
+      "created": "2026-12-29",
+      "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+      "name": "andrew-babo/gflow4ai",
+      "stars": 2143,
+      "url": "https://github.com/andrew-babo/gflow4ai"
+    },
+    {
+      "created": "2026-12-26",
+      "description": "An anime character built from code in Clay Engine",
+      "name": "andrewtdiz/anime-pilot",
+      "stars": 1319,
+      "url": "https://github.com/andrewtdiz/anime-pilot"
+    },
+    {
+      "created": "2026-12-27",
+      "description": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.",
+      "name": "EddizEge/nobody",
+      "stars": 1207,
+      "url": "https://github.com/EddizEge/nobody"
+    },
+    {
+      "created": "2026-12-25",
+      "description": "DSH-Grind：DeepSeek Harness 的白板导师。没懂的地方圈住就能问，听完换你讲一遍。",
+      "name": "SenmuuuuW/dsh-Grind",
+      "stars": 774,
+      "url": "https://github.com/SenmuuuuW/dsh-Grind"
+    },
+    {
+      "created": "2026-12-25",
+      "description": "A small Clawd on Claude Code's message box who acts out what Claude is doing",
+      "name": "samyin999/busy-clawd",
+      "stars": 721,
+      "url": "https://github.com/samyin999/busy-clawd"
+    },
+    {
+      "created": "2026-12-28",
+      "description": "The PostHog alternative that's 10x cheaper, 10x easier to self-host, and 100% open source.",
+      "name": "every-app/openhawk",
+      "stars": 641,
+      "url": "https://github.com/every-app/openhawk"
+    },
+    {
+      "created": "2026-12-28",
+      "description": "A free, open-source code editor and GUI for Claude Code on Mac, Windows and Linux: see each step, check every change, run several agents at once",
+      "name": "HHAKOBIAN/claudus",
+      "stars": 341,
+      "url": "https://github.com/HHAKOBIAN/claudus"
+    },
+    {
+      "created": "2026-12-28",
+      "description": "An anime-style landscape built entirely from code in Clay Engine: grass, trees, rocks, sky, light and sound",
+      "name": "andrewtdiz/anime-meadow",
+      "stars": 329,
+      "url": "https://github.com/andrewtdiz/anime-meadow"
+    },
+    {
+      "created": "2026-12-25",
+      "description": "75+ free React components, for everyone who can't afford premium but deserves quality. 400+ pro ones  on cue",
+      "name": "madewithcue/cuedesign",
+      "stars": 315,
+      "url": "https://github.com/madewithcue/cuedesign"
+    },
+    {
+      "created": "2026-12-26",
+      "description": "Bookworm is a privacy-first, offline-first 3D reader for PDF/EPUB/FB2/TXT/CBZ with page turns, handwritten notes, local OCR for scans, and a browser-local library.",
+      "name": "resarytrew/bookworm",
+      "stars": 274,
+      "url": "https://github.com/resarytrew/bookworm"
+    }
+  ]
+}
