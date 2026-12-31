@@ -25,7 +25,7 @@ picks a random subset of sources, so coverage varies from day to day.
 
 ## Trending on Hacker News this week
 
-`now` ×6 · `windows` ×6 · `software` ×6 · `full` ×5 · `files` ×5 · `code` ×5 · `down` ×5 · `christmas` ×5 · `compiler` ×4 · `video` ×4 · `anthropic` ×4 · `live` ×4 · `model` ×4 · `models` ×4 · `linux` ×4
+`now` ×6 · `windows` ×6 · `software` ×6 · `full` ×5 · `video` ×5 · `files` ×5 · `code` ×5 · `down` ×5 · `linux` ×5 · `model` ×5 · `christmas` ×5 · `compiler` ×4 · `anthropic` ×4 · `problem` ×4 · `live` ×4
 
 ## How it works
 
