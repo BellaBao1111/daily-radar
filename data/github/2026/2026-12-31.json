@@ -71,6 +71,78 @@
       "url": "https://github.com/kjktokto/GTA6-UltraFix"
     }
   ],
+  "Go": [
+    {
+      "created": "2026-12-29",
+      "description": "GTA 6 Vodka PC is an unofficial, satirical mod or community concept package associated with Grand Theft Auto VI on PC that introduces themed visual skins, props, or parody humor. Players exploring fan",
+      "name": "ChampionTyrant/gta-6-vodka-pc",
+      "stars": 142,
+      "url": "https://github.com/ChampionTyrant/gta-6-vodka-pc"
+    },
+    {
+      "created": "2026-12-31",
+      "description": "Fast, concurrent HTTP/HTTPS endpoint health & latency CLI monitor written in pure Go.",
+      "name": "martinezehw992/kping",
+      "stars": 139,
+      "url": "https://github.com/martinezehw992/kping"
+    },
+    {
+      "created": "2026-12-31",
+      "description": "⚡ Fast, cross-platform CLI to inspect and kill processes hogging local ports.",
+      "name": "kelterkum/port-kestrel",
+      "stars": 132,
+      "url": "https://github.com/kelterkum/port-kestrel"
+    },
+    {
+      "created": "2026-12-28",
+      "description": "Autonomous Red Team and Penetration Testing Platform",
+      "name": "JoasASantos/NeuroArtex",
+      "stars": 129,
+      "url": "https://github.com/JoasASantos/NeuroArtex"
+    },
+    {
+      "created": "2026-12-31",
+      "description": "⚡ Zero-dependency CLI tool to validate .env files against .env.example before your build breaks.",
+      "name": "kelterkum/env-kestrel",
+      "stars": 125,
+      "url": "https://github.com/kelterkum/env-kestrel"
+    },
+    {
+      "created": "2026-12-29",
+      "description": "1:1 Supabase clone written in Go. High performance, one program, PostgreSQL plus SQLite support.",
+      "name": "boracomet/goatbase",
+      "stars": 125,
+      "url": "https://github.com/boracomet/goatbase"
+    },
+    {
+      "created": "2026-12-26",
+      "description": "A single router for multi-VPN MacOS setups - merges Wireguard, Tailscale, and Openconnect (Cisco, GlobalProtect, Fortinet, etc.) into one native app.",
+      "name": "JosTheDude/tailguard",
+      "stars": 124,
+      "url": "https://github.com/JosTheDude/tailguard"
+    },
+    {
+      "created": "2026-12-26",
+      "description": "100 KB personal cloud · <1 MiB RAM · zero Docker · 64 MiB VPS · Linux / Windows / Android",
+      "name": "bi-box/nano-os",
+      "stars": 116,
+      "url": "https://github.com/bi-box/nano-os"
+    },
+    {
+      "created": "2026-12-29",
+      "description": "Local proxy without VPS, base on circumvention research. Maybe another useless AI slop",
+      "name": "boostguy/edgeway",
+      "stars": 87,
+      "url": "https://github.com/boostguy/edgeway"
+    },
+    {
+      "created": "2026-12-28",
+      "description": "Self-hosted App Store keyword discovery, rank tracking and app research for macOS and Docker. Includes local MCP support for Claude and Codex.",
+      "name": "feyzilim/FindASO",
+      "stars": 77,
+      "url": "https://github.com/feyzilim/FindASO"
+    }
+  ],
   "Swift": [
     {
       "created": "2026-12-25",
@@ -148,49 +220,49 @@
       "created": "2026-12-29",
       "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
       "name": "andrew-babo/gflow4ai",
-      "stars": 2158,
+      "stars": 2159,
       "url": "https://github.com/andrew-babo/gflow4ai"
     },
     {
       "created": "2026-12-26",
       "description": "An anime character built from code in Clay Engine",
       "name": "andrewtdiz/anime-pilot",
-      "stars": 1361,
+      "stars": 1368,
       "url": "https://github.com/andrewtdiz/anime-pilot"
     },
     {
       "created": "2026-12-27",
       "description": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.",
       "name": "EddizEge/nobody",
-      "stars": 1248,
+      "stars": 1252,
       "url": "https://github.com/EddizEge/nobody"
     },
     {
       "created": "2026-12-25",
       "description": "DSH-Grind：DeepSeek Harness 的白板导师。没懂的地方圈住就能问，听完换你讲一遍。",
       "name": "SenmuuuuW/dsh-Grind",
-      "stars": 819,
+      "stars": 838,
       "url": "https://github.com/SenmuuuuW/dsh-Grind"
     },
     {
       "created": "2026-12-25",
       "description": "A small Clawd on Claude Code's message box who acts out what Claude is doing",
       "name": "samyin999/busy-clawd",
-      "stars": 722,
+      "stars": 724,
       "url": "https://github.com/samyin999/busy-clawd"
     },
     {
       "created": "2026-12-28",
       "description": "The PostHog alternative that's 10x cheaper, 10x easier to self-host, and 100% open source.",
       "name": "every-app/openhawk",
-      "stars": 671,
+      "stars": 674,
       "url": "https://github.com/every-app/openhawk"
     },
     {
       "created": "2026-12-28",
       "description": "An anime-style landscape built entirely from code in Clay Engine: grass, trees, rocks, sky, light and sound",
       "name": "andrewtdiz/anime-meadow",
-      "stars": 350,
+      "stars": 352,
       "url": "https://github.com/andrewtdiz/anime-meadow"
     },
     {
@@ -204,7 +276,7 @@
       "created": "2026-12-30",
       "description": "Painel local para acompanhar personas de UGC e aquecer contas do TikTok e do Instagram, com o Codex operando um iPhone real.",
       "name": "gabrielbuzziv/social-farm",
-      "stars": 317,
+      "stars": 319,
       "url": "https://github.com/gabrielbuzziv/social-farm"
     },
     {
