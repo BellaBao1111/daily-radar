@@ -1,4 +1,111 @@
 {
+  "2612.48137v1": {
+    "authors": [
+      "Di Hu",
+      "Yige Xue",
+      "Shan Yang",
+      "Xinwei Zheng"
+    ],
+    "category": "cs.DC",
+    "summary": "LLM agents run long append-only trajectories that add a few hundred tokens to an unchanged prefix each turn, yet the serving boundary treats every turn as an independent request: harnesses resend the growing transcript, gateways re-render and re-tokenize it, and engines reuse KV prefixes without a session-level contract for deltas, lifetime, admission, or safe resynchronization. We present AgentSe",
+    "title": "AgentSession: A Session Protocol for Low-Overhead LLM Agent Serving",
+    "url": "http://arxiv.org/abs/2612.48137v1"
+  },
+  "2612.48284v1": {
+    "authors": [
+      "Debo Shi",
+      "Hongyu Yang",
+      "Hailong Li",
+      "Xiaotian Yu",
+      "Aijun Li"
+    ],
+    "category": "cs.DC",
+    "summary": "In low-precision video generation, preparing sparse attention inputs and rearranging intermediate results can offset the gains from faster matrix multiplication. \\mbox{SLA-IF} targets modern GPUs with native MXFP8 support. It reduces data movement by jointly optimizing Sparse-Linear Attention (SLA) and the surrounding linear layers. Its sparse kernel assigns two 64-row query slices to a single thr",
+    "title": "SLA-IF: Low-Precision Sparse-Linear Attention for Video Generation",
+    "url": "http://arxiv.org/abs/2612.48284v1"
+  },
+  "2612.48300v1": {
+    "authors": [
+      "Lifeng Wang",
+      "Yujin Yuan",
+      "Yicheng Yang",
+      "Yifei Zhu",
+      "Jingjing Zhang"
+    ],
+    "category": "cs.DC",
+    "summary": "Fully digital split learning (SL) can impose a heavy computational burden and considerable energy consumption on users, because users have to perform matrix-vector multiplication (MVM) operations in the digital domain and repeatedly exchange activations and gradients with the edge server in every training batch. To address this issue, we propose analog-computing-empowered SL (ACE-SL), an SL traini",
+    "title": "ACE-SL: Analog Computing Empowered Split Learning For Wireless Edge Intelligence",
+    "url": "http://arxiv.org/abs/2612.48300v1"
+  },
+  "2612.48590v1": {
+    "authors": [
+      "Sylvain Boussier",
+      "Michel Vasquez",
+      "Eric SanJuan"
+    ],
+    "category": "cs.DC",
+    "summary": "The OR-Library contains thirty instances of the 0-1 Multidimensional Knapsack Problem with 30 constraints and 250 variables. Seven of them were solved in 2010; the other twenty-three had been open since 1998. We prove all thirty optimal, twenty-three of them for the first time. A proof takes from four minutes to 34 hours of 64-core servers and a few hundred megabytes of memory; twenty-eight proofs",
+    "title": "Closing the OR-Library instances of the 0-1 Multidimensional Knapsack Problem with 30 constraints and 250 variables by parallel resolution search",
+    "url": "http://arxiv.org/abs/2612.48590v1"
+  },
+  "2612.48596v1": {
+    "authors": [
+      "Jinwoo Park",
+      "Hyunjoon Cho",
+      "Eunjin Baek",
+      "Giseong Kim",
+      "Gwangin Kim"
+    ],
+    "category": "cs.DC",
+    "summary": "Agents now run long tasks in turns, one LLM reply after another, and every turn adds frontier-model tokens to the cost of a task. The frontier model alone solves the most tasks at the highest cost, and a small model alone is cheap but solves fewer of them. Our insight is that the two models should scale in opposite directions within each turn, the frontier model down and the small model up. We pre",
+    "title": "Token Arbitrage: Asymmetric Test-Time Scaling for an Efficient Agentic Serving System",
+    "url": "http://arxiv.org/abs/2612.48596v1"
+  },
+  "2612.48624v1": {
+    "authors": [
+      "Leo Nguyen",
+      "Francisco Ferreira Ruiz",
+      "Anand Subramoney"
+    ],
+    "category": "cs.DC",
+    "summary": "Conventional Spiking Neural Network (SNN) simulators use a globally synchronised, time-stepped execution model: neuron states advance in discrete time steps, after which spikes generated during the step are communicated to all connected neurons before subsequent steps proceed. This synchronous approach does not fully exploit the sparse and localised connectivity commonly found in SNNs. A globally ",
+    "title": "Fully asynchronous simulation of sparse spiking networks",
+    "url": "http://arxiv.org/abs/2612.48624v1"
+  },
+  "2612.48625v1": {
+    "authors": [
+      "Sida He"
+    ],
+    "category": "cs.DC",
+    "summary": "How fast can GPU simulators generate training data for robot policies and physical world models? We measure seconds of validated trajectories committed to disk per GPU-hour. Across rigid, soft-body, and cloth workloads on eight NVIDIA A800 GPUs, we find that tuned cloth simulation outpaces storage and that cloning parallel environments masks this bottleneck. Randomizing initial poses reduces lossl",
+    "title": "Beyond Raw Simulation FPS: Durable Multi-Solver Physics-State Production on Multi-GPU Nodes",
+    "url": "http://arxiv.org/abs/2612.48625v1"
+  },
+  "2612.48724v1": {
+    "authors": [
+      "Ziji Chen",
+      "Ondrej Bajgar",
+      "Timothy Fist",
+      "Maike Osborne",
+      "Noa Zilberman"
+    ],
+    "category": "cs.DC",
+    "summary": "Recent artificial intelligence regulations increasingly set legal obligations on governance-relevant properties of machine learning workloads. Determining these properties is particularly challenging in cloud and high-performance computing infrastructures, where virtual machines and containers conceal workload semantics from the host. To address this challenge, we propose AIGENT, a non-invasive, o",
+    "title": "AIGENT: AI Governance Enforcement via Non-Invasive Classification of Machine Learning Workloads",
+    "url": "http://arxiv.org/abs/2612.48724v1"
+  },
+  "2612.48743v1": {
+    "authors": [
+      "Chi Liu",
+      "Xin Chen",
+      "Yuchuan Weng",
+      "Srinivasan Manoharan"
+    ],
+    "category": "cs.DC",
+    "summary": "Quantized GGUF checkpoints are widely used to deploy open-weight large language models (LLMs), yet single-stream autoregressive decoding remains memory-bandwidth-bound by per-token weight reads. Speculative decoding amortizes this cost across candidate blocks, but on modern hybrid architectures, parallel multi-row verification can alter floating-point reductions and corrupt in-place recurrent stat",
+    "title": "GGUFlash: An Inference Engine for Fast, Lossless Speculative Decoding of Quantized GGUF LLMs",
+    "url": "http://arxiv.org/abs/2612.48743v1"
+  },
   "2612.48948v1": {
     "authors": [
       "Yiming Liu",
@@ -138,6 +245,15 @@
     "title": "Cooked Data, Clean Report: Language Models Vouch for Fabricated Research Results",
     "url": "http://arxiv.org/abs/2612.49090v1"
   },
+  "2612.49098v1": {
+    "authors": [
+      "Huanyu Zhang"
+    ],
+    "category": "cs.DC",
+    "summary": "Dense linear algebra on Intel Xeon processors has long relied on AVX-512 for double-precision (FP64) arithmetic. A dual-socket server with two 32-core Xeon Gold 6548Y+ processors peaks at 5.12 TFLOPS at the base clock, of which oneMKL sustains 4.05 TFLOPS at order 16k. Since Sapphire Rapids, each core also carries Intel Advanced Matrix Extensions (AMX), which run INT8 products at 64x the FP64 rate",
+    "title": "Boosting FP64 Linear Algebra on Intel Xeon with AMX via the Ozaki-II Scheme",
+    "url": "http://arxiv.org/abs/2612.49098v1"
+  },
   "2612.49102v1": {
     "authors": [
       "Weibo Li",
@@ -168,5 +284,235 @@
     "summary": "Editing a fact in a language model, or steering its hidden states, can disturb answers that should stay the same. We limit this with a few stored points in the model's representation space, called prototypes. To edit a fact, we store points for its subject and a vector that brings out the new answer. A vector is added only where a text's representation comes close to a stored point, and it is the ",
     "title": "Steering and certified editing with nearest prototypes",
     "url": "http://arxiv.org/abs/2612.49148v1"
+  },
+  "2612.49167v1": {
+    "authors": [
+      "Adarsh Dubey"
+    ],
+    "category": "cs.DC",
+    "summary": "Sliding-window attention and attention sinks have become standard in open-weight language models, and every major inference engine has had to retrofit them into its kernels, key-value caches and speculative decoding paths. We report what is, to our knowledge, the first empirical study of the defects this has produced. From 3,171 GitHub issues and pull requests across seven inference stacks (vLLM, ",
+    "title": "Beyond the Kernel: An Empirical Study of Sliding-Window Attention Defects in LLM Inference Engines",
+    "url": "http://arxiv.org/abs/2612.49167v1"
+  },
+  "2612.49391v1": {
+    "authors": [
+      "Shichang Wang",
+      "Yesenia Ruiz",
+      "Moayed Daneshyari"
+    ],
+    "category": "cs.AI",
+    "summary": "Research has shown that diffusion models make strong behavior-cloning policies because they keep the variety of human behavior. We re-implement their method in a new domain, human mouse movement, using the SapiMouse dataset and closed-loop point-and-click play. Our reproduction confirms their finding: a 20-step diffusion policy reaches 98.7 percent of targets with a human-like speed profile, while",
+    "title": "Imitating Human Mouse Movement with Diffusion Models, Action Chunking and Noise Control",
+    "url": "http://arxiv.org/abs/2612.49391v1"
+  },
+  "2612.49403v1": {
+    "authors": [
+      "Koustav Kumar Mondal",
+      "Rajkumar Buyya"
+    ],
+    "category": "cs.DC",
+    "summary": "Quantum processing units (QPUs) of different architectures are offered as cloud services, quantum networks link them, error correction protects their workloads and quantum key distribution (QKD) secures links. Each existing simulator covers one part: iQuantum, a CloudSim-based toolkit for quantum clouds, describes every QPU by a few attributes and models neither networks nor failures, while networ",
+    "title": "iQuantum2: An Integrated Toolkit with Multi-Architecture, Networking and Fault-Tolerance for Next-Generation Quantum Computing",
+    "url": "http://arxiv.org/abs/2612.49403v1"
+  },
+  "2612.49404v1": {
+    "authors": [
+      "Jiaheng Lu",
+      "Xian Wang",
+      "Chuyue Wang",
+      "Shrishti Roy",
+      "Colin Zhao"
+    ],
+    "category": "cs.AI",
+    "summary": "Existing browser-use benchmarks largely assume a classical, static web architecture. In contrast, today's web relies heavily on dynamic, stateful, and temporal behaviors driven by asynchronous requests, persistent server communications, and real-time user interactions. Consequently, current agents struggle to handle the non-deterministic, partially observable nature of modern web applications. Thi",
+    "title": "FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments",
+    "url": "http://arxiv.org/abs/2612.49404v1"
+  },
+  "2612.49412v1": {
+    "authors": [
+      "Phuc Truong Loc Nguyen",
+      "Truong Thanh Hung Nguyen",
+      "Nguyen Truong Toan To",
+      "Hung Cao"
+    ],
+    "category": "cs.AI",
+    "summary": "Artificial intelligence (AI) plans maintenance and inspects infrastructure, yet engineering organizations cannot reliably audit AI systems after every change. Agents built on large language models (LLMs) could close this gap, but convincing findings are easily accepted, and missed faults stay invisible. We propose qualification-based AI auditing: as in non-destructive testing, an auditor earns aut",
+    "title": "Qualified to audit: A multi-aspect human--agent framework for trustworthy artificial intelligence in engineering systems",
+    "url": "http://arxiv.org/abs/2612.49412v1"
+  },
+  "2612.49421v1": {
+    "authors": [
+      "Yihong Zhou",
+      "Dylan Cope",
+      "Hongtai Zeng",
+      "Abhishek Dasgupta",
+      "James Briant"
+    ],
+    "category": "cs.AI",
+    "summary": "To accommodate growing variable renewable generation and electrical demand without time-consuming and capital-intense network reinforcement, it is important to coordinate the millions of flexible grid-edge devices being added to power grids. This must be done under high uncertainty and nonlinear, nonconvex alternating current (AC) power flow constraints. Multi-agent learning allows scalable online",
+    "title": "SAGEflex: A Platform for Scalable Agent-based Grid-Edge Flexibility",
+    "url": "http://arxiv.org/abs/2612.49421v1"
+  },
+  "2612.49431v1": {
+    "authors": [
+      "Giuliano Lorenzoni",
+      "Paulo Alencar",
+      "Donald Cowan"
+    ],
+    "category": "cs.AI",
+    "summary": "Large Language Models (LLMs) can generate different reasoning traces under repeated stochastic inference, while prompting strategies can reshape their structure. Yet prompting evaluations typically focus on output-level metrics such as accuracy or F1, revealing little about prompt-induced uncertainty in generated reasoning structure. We propose an empirical Markovian abstraction to characterize st",
+    "title": "Quantifying Prompt-Induced Structural Uncertainty in LLM Reasoning with Markov Models: A Case Study in Clinical Depression Detection",
+    "url": "http://arxiv.org/abs/2612.49431v1"
+  },
+  "2612.49480v1": {
+    "authors": [
+      "Haoran Ni",
+      "Yunjia Zheng",
+      "Tingfeng Lan",
+      "Zirui Wang",
+      "Zhaoyuan Su"
+    ],
+    "category": "cs.DC",
+    "summary": "Machine learning (ML) artifact hubs have become essential infrastructure for sharing models and datasets, but their rapid growth presents significant challenges for efficient storage, access, and processing. We conduct a longitudinal characterization of over 4 million model and dataset repositories on Hugging Face spanning four years. Our analysis reveals several surprising findings: (1) ML artifa",
+    "title": "Characterizing a Petabyte-Scale ML Artifact Hub: Storage, Access, and Lineage on Hugging Face",
+    "url": "http://arxiv.org/abs/2612.49480v1"
+  },
+  "2612.49496v1": {
+    "authors": [
+      "Sixue Xing",
+      "Haoyu He",
+      "Haibo Tong",
+      "Yipin Guo",
+      "Ching-Hao Chiu"
+    ],
+    "category": "cs.AI",
+    "summary": "LLM agents are evaluated and trained in environments that turn their attempts into verdicts, and building these environments is increasingly shared with agents. A generated environment may run without error yet reward behavior that its authors never intended, and this is rarely checked. We ask how faithful environment generation is. We take the maintained version of each benchmark as the reference",
+    "title": "How Faithful Is Environment Generation? Shared Drift in LLM-Built Benchmarks",
+    "url": "http://arxiv.org/abs/2612.49496v1"
+  },
+  "2612.49521v1": {
+    "authors": [
+      "Xianyue Peng",
+      "Shenyang Chen",
+      "Michael Zhang"
+    ],
+    "category": "cs.AI",
+    "summary": "Autonomous vehicles may stall at traffic disruptions such as crashes, work zones, and temporary traffic control. Large language models (LLMs) can interpret these disruptions and propose recovery strategies, but existing LLM agents typically need another model call to re-examine an interpretation as the scene evolves. We present the Hypothesis-Evidence-Decision (HED) harness, which separates interp",
+    "title": "Reasoning in Motion: A Hypothesis-Evidence-Decision Harness for LLM-Guided Recovery from Driving Disruptions",
+    "url": "http://arxiv.org/abs/2612.49521v1"
+  },
+  "2612.49532v1": {
+    "authors": [
+      "Suhaas Garre",
+      "Sushant Mehta",
+      "Edwin Chen"
+    ],
+    "category": "cs.AI",
+    "summary": "We introduce Newtonometry, a benchmark of 41 applied-science tasks, from engineering and chemistry to economics, written by practicing scientists and engineers. Each task pairs a request with a folder of files such as data, drawings, code, and emails, and in most of the folders something is wrong or misleading. An agentic judge checks the finished work against the author's rubric, and an attempt p",
+    "title": "Newtonometry: Benchmarking AI Agents on Applied Science",
+    "url": "http://arxiv.org/abs/2612.49532v1"
+  },
+  "2612.49550v1": {
+    "authors": [
+      "Jun Rekimoto"
+    ],
+    "category": "cs.AI",
+    "summary": "As AI interfaces shift from text to spoken conversation, they often give both parties the same single channel of alternating voices. We argue that this underuses machines' strengths. We propose asymmetric multimodal grounding: humans speak and point, while the AI combines speech with a persistent, shared discussion map. Noemia renders concepts, key points, and retrieved references, with visual upd",
+    "title": "Noemia: A Shared Thought Space for Asymmetric Multimodal Grounding in Human--AI Voice Dialogue",
+    "url": "http://arxiv.org/abs/2612.49550v1"
+  },
+  "2612.49614v1": {
+    "authors": [
+      "Tianqi Zhang",
+      "Jason Kong",
+      "Ryan Baum",
+      "Benjamin Scott",
+      "Yuyang Wang"
+    ],
+    "category": "cs.AI",
+    "summary": "Agentic large language model (LLM) serving requires growing capacity for model weights and persistent session state while maintaining low response latency. Meeting these demands requires both a larger integration footprint and efficient communication across it. We propose PanAgretti, a heterogeneous architecture that integrates compute and memory resources on a $600~\\mathrm{mm} \\times 600~\\mathrm{",
+    "title": "PanAgretti: A Panel-Scale Computing Substrate for Agentic AI Serving",
+    "url": "http://arxiv.org/abs/2612.49614v1"
+  },
+  "2612.49615v1": {
+    "authors": [
+      "Yunhua Fang",
+      "Rui Xie",
+      "Asad Ul Haq",
+      "Linsen Ma",
+      "Kaoutar El Maghraoui"
+    ],
+    "category": "cs.DC",
+    "summary": "Data-intensive AI workloads increasingly access data on NVMe SSDs, yet the per-I/O cost of NVMe queue processing can exhaust CPU cycles before next-generation SSDs reach their throughput limit. We propose IAU, an I/O Assistant Uncore that integrates NVMe queue execution into the CPU's cache-coherent domain. IAU retains request state on chip, generates NVMe commands and their data pointers on deman",
+    "title": "IAU: Assisting the CPU for Next-Generation Multi-Million-IOPS NVMe SSDs",
+    "url": "http://arxiv.org/abs/2612.49615v1"
+  },
+  "2612.49620v1": {
+    "authors": [
+      "Kezhuo Yang",
+      "Xiaobing Ma",
+      "Guangyou Wang",
+      "Junqi Yang"
+    ],
+    "category": "cs.AI",
+    "summary": "Hybrid language models must recover a recurrent matrix at each cached branch point. We introduce ReCast, a checkpoint codec that predicts this matrix from the three inputs already stored for the layer's short convolution. Learned measurements correct the forecast, with adaptive per-head scales and sparse protection for outliers. On 320 held-out requests with Qwen3.5-2B, ReCast-3 uses 40% less recu",
+    "title": "ReCast: Compressing Recurrent Checkpoints with Three Inputs",
+    "url": "http://arxiv.org/abs/2612.49620v1"
+  },
+  "2612.49633v1": {
+    "authors": [
+      "Hyunwoong Bae",
+      "Jihwan Kwak",
+      "Taesup Moon"
+    ],
+    "category": "cs.AI",
+    "summary": "Modern language models use Byte Pair Encoding (BPE) tokens as both input and prediction units, which makes their behavior depend on tokenizer-specific segmentation and causes sensitivity to prompt boundaries and character-level perturbations. Hierarchical byte-level models avoid this issue by operating on raw bytes while grouping them into patches for global processing. However, they typically pla",
+    "title": "BPEByte: Reusing BPE Vocabulary Priors for Robust Patching in Hierarchical Byte-Level Language Models",
+    "url": "http://arxiv.org/abs/2612.49633v1"
+  },
+  "2612.49639v1": {
+    "authors": [
+      "Kobe Knowles",
+      "Michael Witbrock",
+      "Gillian Dobbie"
+    ],
+    "category": "cs.AI",
+    "summary": "An artificial agent acquires competence through the entire system that forms it, and the evidence for that competence depends on the same system. We introduce the System--Specification Alignment Problem (SSAP) as a constructive design problem: given an intended competence and the conditions under which it must hold, design and iteratively revise the entire system---from environment and learning pr",
+    "title": "The System--Specification Alignment Problem: Forming, Assessing, and Warranting Competence in Artificial Agents",
+    "url": "http://arxiv.org/abs/2612.49639v1"
+  },
+  "2612.49652v1": {
+    "authors": [
+      "Joonhyun Jeong",
+      "Gilhyun Nam",
+      "Yeonsung Jung",
+      "Eunho Yang"
+    ],
+    "category": "cs.AI",
+    "summary": "Despite recent advances in large language models, state-of-the-art web agents still suffer from high failure rates and lag behind human performance in diverse web environments. We attribute this limitation to greedy reasoning without explicit awareness of task progress, i.e., which essential steps have been completed and which remain. This often leads agents to skip key steps or produce incoherent",
+    "title": "Progress-Aware Action Generation and Selection for Web Agents",
+    "url": "http://arxiv.org/abs/2612.49652v1"
+  },
+  "2612.49671v1": {
+    "authors": [
+      "Andreas Andreakis"
+    ],
+    "category": "cs.DC",
+    "summary": "Keeping derived copies in sinks such as a search index or data warehouse synchronized with a primary database is a common problem in data infrastructure. With log access, change data capture (CDC) tails the transaction log to propagate live changes. Because logs have limited retention, tailing captures only recent changes, so populating a new sink or repairing a drifted one also requires copying e",
+    "title": "ZeroCDC: One-to-Many Database Replication Without a Change Log",
+    "url": "http://arxiv.org/abs/2612.49671v1"
+  },
+  "2612.49673v1": {
+    "authors": [
+      "Wangqian Miao",
+      "Mu-Yang Chen",
+      "Kaifa Luo",
+      "Yiyang Jiang",
+      "Hyeonhu Bae"
+    ],
+    "category": "cs.AI",
+    "summary": "Systematic studies of competing electronic phases often require adapting and validating numerical implementations across a diverse range of many-body Hamiltonians. Large language model agents offer a promising route to automating these tasks, but even a calculation that runs to completion and converges may solve the wrong physical problem. We introduce SMART, a framework in which coding agents wor",
+    "title": "SMART: Verifiable LLM-Agent Calculations for Interacting Electrons in Low-Dimensional Materials",
+    "url": "http://arxiv.org/abs/2612.49673v1"
   }
 }
