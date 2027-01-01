@@ -4,71 +4,71 @@
       "created": "2026-12-26",
       "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
       "name": "everettjf/PocketNT",
-      "stars": 3861,
+      "stars": 4310,
       "url": "https://github.com/everettjf/PocketNT"
     },
     {
       "created": "2026-12-25",
       "description": "FTLC is a C and C++ compiler",
       "name": "rysana-os/ftlc",
-      "stars": 2218,
+      "stars": 2263,
       "url": "https://github.com/rysana-os/ftlc"
     },
     {
       "created": "2026-12-28",
       "description": "Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine.",
       "name": "WindySha/WinDroid",
-      "stars": 1189,
+      "stars": 1298,
       "url": "https://github.com/WindySha/WinDroid"
     },
     {
       "created": "2026-12-26",
       "description": "Ampere-first LLM inference engine.",
       "name": "alesha-pro/Tundra",
-      "stars": 460,
+      "stars": 472,
       "url": "https://github.com/alesha-pro/Tundra"
     },
     {
       "created": "2026-12-28",
       "description": "Fan project that recompiles the Metal Slug games into native PC programs, with widescreen, 60fps, HDR and training tools in one launcher. No ROMs included.",
       "name": "deaconblue5/GunRun",
-      "stars": 371,
+      "stars": 393,
       "url": "https://github.com/deaconblue5/GunRun"
     },
     {
       "created": "2026-12-26",
       "description": "Project to take Fallout 4's recompiled source code, add an RHI layer for dx12 calls, and implement the various enhancements that come with it",
       "name": "theSchizz92/Fallout4-RT",
-      "stars": 362,
+      "stars": 376,
       "url": "https://github.com/theSchizz92/Fallout4-RT"
-    },
-    {
-      "created": "2026-12-25",
-      "description": "A modern renderer for Heroes of Might and Magic III with Horn of the Abyss: the map, battles and all twelve towns in 3D, with real light, moving water, ray tracing and DLSS",
-      "name": "flamacore/heroes3-hd2d",
-      "stars": 277,
-      "url": "https://github.com/flamacore/heroes3-hd2d"
     },
     {
       "created": "2026-12-28",
       "description": "Killzone 3 running natively on Windows, built from your own copy of the game. Not an emulator: the original PS3 code is translated to x86-64, with a Vulkan renderer. Full campaign, split-screen co-op ",
       "name": "dodoflump/K3XPC",
-      "stars": 274,
+      "stars": 284,
       "url": "https://github.com/dodoflump/K3XPC"
+    },
+    {
+      "created": "2026-12-25",
+      "description": "A modern renderer for Heroes of Might and Magic III with Horn of the Abyss: the map, battles and all twelve towns in 3D, with real light, moving water, ray tracing and DLSS",
+      "name": "flamacore/heroes3-hd2d",
+      "stars": 284,
+      "url": "https://github.com/flamacore/heroes3-hd2d"
+    },
+    {
+      "created": "2026-12-28",
+      "description": "CitroGX Engine. Native PICA200 graphics for GameCube and Wii source ports on Nintendo 3DS. C++20 and libctru.",
+      "name": "EstebanPdN/CitroGX",
+      "stars": 282,
+      "url": "https://github.com/EstebanPdN/CitroGX"
     },
     {
       "created": "2026-12-29",
       "description": "GTA6-UltraFix — The definitive bugfix and FPS boost mod for GTA 6, Any GPU Can Play It Now",
       "name": "kjktokto/GTA6-UltraFix",
-      "stars": 265,
+      "stars": 266,
       "url": "https://github.com/kjktokto/GTA6-UltraFix"
-    },
-    {
-      "created": "2026-12-29",
-      "description": "VMProtect devirtualizer: turns virtualized functions of x64 programs back into native code and writes a working exe. Works on VMProtect 3.8 - 3.10.",
-      "name": "w1lliam1338/devmp",
-      "stars": 224,
-      "url": "https://github.com/w1lliam1338/devmp"
     }
   ],
   "Swift": [
@@ -148,71 +148,143 @@
       "created": "2026-12-29",
       "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
       "name": "andrew-babo/gflow4ai",
-      "stars": 2143,
+      "stars": 2158,
       "url": "https://github.com/andrew-babo/gflow4ai"
     },
     {
       "created": "2026-12-26",
       "description": "An anime character built from code in Clay Engine",
       "name": "andrewtdiz/anime-pilot",
-      "stars": 1319,
+      "stars": 1361,
       "url": "https://github.com/andrewtdiz/anime-pilot"
     },
     {
       "created": "2026-12-27",
       "description": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.",
       "name": "EddizEge/nobody",
-      "stars": 1207,
+      "stars": 1248,
       "url": "https://github.com/EddizEge/nobody"
     },
     {
       "created": "2026-12-25",
       "description": "DSH-Grind：DeepSeek Harness 的白板导师。没懂的地方圈住就能问，听完换你讲一遍。",
       "name": "SenmuuuuW/dsh-Grind",
-      "stars": 774,
+      "stars": 819,
       "url": "https://github.com/SenmuuuuW/dsh-Grind"
     },
     {
       "created": "2026-12-25",
       "description": "A small Clawd on Claude Code's message box who acts out what Claude is doing",
       "name": "samyin999/busy-clawd",
-      "stars": 721,
+      "stars": 722,
       "url": "https://github.com/samyin999/busy-clawd"
     },
     {
       "created": "2026-12-28",
       "description": "The PostHog alternative that's 10x cheaper, 10x easier to self-host, and 100% open source.",
       "name": "every-app/openhawk",
-      "stars": 641,
+      "stars": 671,
       "url": "https://github.com/every-app/openhawk"
-    },
-    {
-      "created": "2026-12-28",
-      "description": "A free, open-source code editor and GUI for Claude Code on Mac, Windows and Linux: see each step, check every change, run several agents at once",
-      "name": "HHAKOBIAN/claudus",
-      "stars": 341,
-      "url": "https://github.com/HHAKOBIAN/claudus"
     },
     {
       "created": "2026-12-28",
       "description": "An anime-style landscape built entirely from code in Clay Engine: grass, trees, rocks, sky, light and sound",
       "name": "andrewtdiz/anime-meadow",
-      "stars": 329,
+      "stars": 350,
       "url": "https://github.com/andrewtdiz/anime-meadow"
+    },
+    {
+      "created": "2026-12-28",
+      "description": "A free, open-source code editor and GUI for Claude Code on Mac, Windows and Linux: see each step, check every change, run several agents at once",
+      "name": "HHAKOBIAN/claudus",
+      "stars": 342,
+      "url": "https://github.com/HHAKOBIAN/claudus"
+    },
+    {
+      "created": "2026-12-30",
+      "description": "Painel local para acompanhar personas de UGC e aquecer contas do TikTok e do Instagram, com o Codex operando um iPhone real.",
+      "name": "gabrielbuzziv/social-farm",
+      "stars": 317,
+      "url": "https://github.com/gabrielbuzziv/social-farm"
     },
     {
       "created": "2026-12-25",
       "description": "75+ free React components, for everyone who can't afford premium but deserves quality. 400+ pro ones  on cue",
       "name": "madewithcue/cuedesign",
-      "stars": 315,
+      "stars": 316,
       "url": "https://github.com/madewithcue/cuedesign"
+    }
+  ],
+  "Zig": [
+    {
+      "created": "2026-12-27",
+      "description": "A realistic 3D head that runs live in your browser. Turn him around, change his expression, talk with him. Zig, WebAssembly and WebGPU, from scratch.",
+      "name": "ddalcu/super-real",
+      "stars": 62,
+      "url": "https://github.com/ddalcu/super-real"
+    },
+    {
+      "created": "2026-12-27",
+      "description": "Metasearch command for people and AI agents. One ranking from many search engines, written in Zig.",
+      "name": "iiinno/zigxng",
+      "stars": 48,
+      "url": "https://github.com/iiinno/zigxng"
+    },
+    {
+      "created": "2026-12-27",
+      "description": "Turns a URL into Markdown, plain text or JSON. Starts Chrome only when it has to. Written in Zig.",
+      "name": "iiinno/zrawl",
+      "stars": 41,
+      "url": "https://github.com/iiinno/zrawl"
+    },
+    {
+      "created": "2026-12-29",
+      "description": "A fast inference engine specialized for zenz-v3.2/3.5 (a neural language model for Japanese IMEs)",
+      "name": "nuskey8/ZenzInfer",
+      "stars": 11,
+      "url": "https://github.com/nuskey8/ZenzInfer"
+    },
+    {
+      "created": "2026-12-25",
+      "description": "A fast local inference engine for Qwen4-35B-A3B on Apple Silicon, in Zig and Metal",
+      "name": "0xbyt4/permalloy",
+      "stars": 9,
+      "url": "https://github.com/0xbyt4/permalloy"
+    },
+    {
+      "created": "2026-12-25",
+      "description": "A tiny & fast agent harness, in Zig.",
+      "name": "wevm/zeptos",
+      "stars": 5,
+      "url": "https://github.com/wevm/zeptos"
+    },
+    {
+      "created": "2026-12-25",
+      "description": "Build desktop apps with a web frontend and a backend in any language, using the webview your system already gives you. Written in Zig.",
+      "name": "nxkern/vetro",
+      "stars": 4,
+      "url": "https://github.com/nxkern/vetro"
+    },
+    {
+      "created": "2026-12-27",
+      "description": "Fast, lightweight NVFP4 inference engine for Zyphra/ZONOS3-Small on consumer GPUs (2x T4, L4, RTX 24GB, A100)",
+      "name": "iiinno/YARIMASUNE",
+      "stars": 4,
+      "url": "https://github.com/iiinno/YARIMASUNE"
     },
     {
       "created": "2026-12-26",
-      "description": "Bookworm is a privacy-first, offline-first 3D reader for PDF/EPUB/FB2/TXT/CBZ with page turns, handwritten notes, local OCR for scans, and a browser-local library.",
-      "name": "resarytrew/bookworm",
-      "stars": 274,
-      "url": "https://github.com/resarytrew/bookworm"
+      "description": "A fast terminal Markdown viewer in Zig. Tables, links, SVG, and animated GIFs in one quick TUI.",
+      "name": "mattrobenolt/skink",
+      "stars": 4,
+      "url": "https://github.com/mattrobenolt/skink"
+    },
+    {
+      "created": "2026-12-28",
+      "description": "Wuthering Waves 4.0 server emulator (fork of WavyRooms/zizzy) — for study and research only",
+      "name": "2756607707/q",
+      "stars": 4,
+      "url": "https://github.com/2756607707/q"
     }
   ]
 }
