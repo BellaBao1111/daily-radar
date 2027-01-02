@@ -1,0 +1,218 @@
+{
+  "Kotlin": [
+    {
+      "created": "2026-12-28",
+      "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+      "name": "NarYuki/Droidmony",
+      "stars": 3642,
+      "url": "https://github.com/NarYuki/Droidmony"
+    },
+    {
+      "created": "2026-12-26",
+      "description": "1-wave 2.0.25 Premium: all your music in one app, without ads and without an account, by Aakash Sharma. Android, Android TV, Windows and Linux, with lossless files, USB DAC output and downloads.",
+      "name": "xskysharma/1-wave",
+      "stars": 449,
+      "url": "https://github.com/xskysharma/1-wave"
+    },
+    {
+      "created": "2026-12-31",
+      "description": "YouTube and YouTube Music in one small, fast app for Mac, Android and Linux. Written in Blood.",
+      "name": "harshabuddala/bloodytube",
+      "stars": 425,
+      "url": "https://github.com/harshabuddala/bloodytube"
+    },
+    {
+      "created": "2026-12-31",
+      "description": "A free, open source alternative to paid scanner apps. Scan, clean up, edit and share documents on Android and iOS, fully offline. No account, no ads.",
+      "name": "chayanforyou/OpenScanner",
+      "stars": 345,
+      "url": "https://github.com/chayanforyou/OpenScanner"
+    },
+    {
+      "created": "2026-12-28",
+      "description": "使用 Compose 完全重写的 Xiaomi HyperOS 系统桌面",
+      "name": "NEORUAA/OpenMiuiHome",
+      "stars": 191,
+      "url": "https://github.com/NEORUAA/OpenMiuiHome"
+    },
+    {
+      "created": "2026-12-29",
+      "description": "Droidmony-NEXT: Run HarmonyOS 7 on Android (Snapdragon Adreno & MediaTek Dimensity Mali/Immortalis CSF via PanVK) without root or VM",
+      "name": "willingkun/Droidmony-NEXT",
+      "stars": 134,
+      "url": "https://github.com/willingkun/Droidmony-NEXT"
+    },
+    {
+      "created": "2026-12-26",
+      "description": "MuseRooms: an Android kiosk app that turns a smart speaker with a screen into a Muse smart display",
+      "name": "muserooms/android",
+      "stars": 108,
+      "url": "https://github.com/muserooms/android"
+    },
+    {
+      "created": "2027-01-01",
+      "description": "",
+      "name": "KiloRectorFigure/PClabs",
+      "stars": 100,
+      "url": "https://github.com/KiloRectorFigure/PClabs"
+    },
+    {
+      "created": "2026-12-28",
+      "description": "Preview de MihuraPDF para Android. El mejor lector de PDF de la historia.",
+      "name": "XMihura/MihuraPDF-Android",
+      "stars": 94,
+      "url": "https://github.com/XMihura/MihuraPDF-Android"
+    },
+    {
+      "created": "2026-12-27",
+      "description": "Open-source self-hosted todo / habit / focus app — your server, your todo list. 开源自托管待办，数据只在你自己的服务器上。",
+      "name": "laotomd/dotday",
+      "stars": 92,
+      "url": "https://github.com/laotomd/dotday"
+    }
+  ],
+  "Python": [
+    {
+      "created": "2026-12-30",
+      "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+      "name": "DeadInternetStudios/wet-pixels",
+      "stars": 5287,
+      "url": "https://github.com/DeadInternetStudios/wet-pixels"
+    },
+    {
+      "created": "2026-12-29",
+      "description": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
+      "name": "mino-minomushi/NatuPy",
+      "stars": 2506,
+      "url": "https://github.com/mino-minomushi/NatuPy"
+    },
+    {
+      "created": "2026-12-30",
+      "description": "⚡ SkyCUA | Real-time computer use — act fast, think when needed.",
+      "name": "Accio-org/SkyCUA",
+      "stars": 1055,
+      "url": "https://github.com/Accio-org/SkyCUA"
+    },
+    {
+      "created": "2026-12-30",
+      "description": "",
+      "name": "Zefan-Cai/LastKV",
+      "stars": 925,
+      "url": "https://github.com/Zefan-Cai/LastKV"
+    },
+    {
+      "created": "2026-12-26",
+      "description": "HorizonKV",
+      "name": "ashhart/HKV",
+      "stars": 896,
+      "url": "https://github.com/ashhart/HKV"
+    },
+    {
+      "created": "2026-12-28",
+      "description": "Inference code for MAGI-2, an open-weight audio-video generation model (T2V, I2V, R2V)",
+      "name": "SandAI-org/MAGI-2",
+      "stars": 844,
+      "url": "https://github.com/SandAI-org/MAGI-2"
+    },
+    {
+      "created": "2026-12-26",
+      "description": "Métodos, listas de arquivos e ajuda para pesquisar a história da sua família no Brasil. Mande o link no Claude e converse. Cresce com quem usa e contribui.",
+      "name": "jotage0410/genealogia-brasil",
+      "stars": 613,
+      "url": "https://github.com/jotage0410/genealogia-brasil"
+    },
+    {
+      "created": "2026-12-28",
+      "description": "Check whether Umber Finch, Glistening Summit or Sift ran in Claude Desktop on your computer",
+      "name": "LayoutXML/Umber-Finch-check",
+      "stars": 580,
+      "url": "https://github.com/LayoutXML/Umber-Finch-check"
+    },
+    {
+      "created": "2026-12-30",
+      "description": "Audio and video tools in Blood with an FFmpeg-compatible command line for macOS and Linux.",
+      "name": "alecharmon/smear",
+      "stars": 503,
+      "url": "https://github.com/alecharmon/smear"
+    },
+    {
+      "created": "2026-12-29",
+      "description": "Image-to-3D Generation with PBR Materials",
+      "name": "ai-forever/Kandinsky3D",
+      "stars": 497,
+      "url": "https://github.com/ai-forever/Kandinsky3D"
+    }
+  ],
+  "TypeScript": [
+    {
+      "created": "2026-12-29",
+      "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+      "name": "andrew-babo/gflow4ai",
+      "stars": 2175,
+      "url": "https://github.com/andrew-babo/gflow4ai"
+    },
+    {
+      "created": "2026-12-26",
+      "description": "An anime character built from code in Clay Engine",
+      "name": "andrewtdiz/anime-pilot",
+      "stars": 1422,
+      "url": "https://github.com/andrewtdiz/anime-pilot"
+    },
+    {
+      "created": "2026-12-27",
+      "description": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.",
+      "name": "EddizEge/nobody",
+      "stars": 1300,
+      "url": "https://github.com/EddizEge/nobody"
+    },
+    {
+      "created": "2026-12-28",
+      "description": "The PostHog alternative that's 10x cheaper, 10x easier to self-host, and 100% open source.",
+      "name": "every-app/openhawk",
+      "stars": 719,
+      "url": "https://github.com/every-app/openhawk"
+    },
+    {
+      "created": "2026-12-28",
+      "description": "An anime-style landscape built entirely from code in Clay Engine: grass, trees, rocks, sky, light and sound",
+      "name": "andrewtdiz/anime-meadow",
+      "stars": 376,
+      "url": "https://github.com/andrewtdiz/anime-meadow"
+    },
+    {
+      "created": "2026-12-28",
+      "description": "A free, open-source code editor and GUI for Claude Code on Mac, Windows and Linux: see each step, check every change, run several agents at once",
+      "name": "HHAKOBIAN/claudus",
+      "stars": 349,
+      "url": "https://github.com/HHAKOBIAN/claudus"
+    },
+    {
+      "created": "2026-12-30",
+      "description": "Painel local para acompanhar personas de UGC e aquecer contas do TikTok e do Instagram, com o Codex operando um iPhone real.",
+      "name": "gabrielbuzziv/social-farm",
+      "stars": 332,
+      "url": "https://github.com/gabrielbuzziv/social-farm"
+    },
+    {
+      "created": "2026-12-26",
+      "description": "Animate any rigged 3D model: a timeline, IK for hands and feet, and pins that hold them in place.",
+      "name": "neko-legends/neko-animator",
+      "stars": 323,
+      "url": "https://github.com/neko-legends/neko-animator"
+    },
+    {
+      "created": "2026-12-26",
+      "description": "Bookworm is a privacy-first, offline-first 3D reader for PDF/EPUB/FB2/TXT/CBZ with page turns, handwritten notes, local OCR for scans, and a browser-local library.",
+      "name": "resarytrew/bookworm",
+      "stars": 286,
+      "url": "https://github.com/resarytrew/bookworm"
+    },
+    {
+      "created": "2026-12-29",
+      "description": "Remotion code, assets, and a step-by-step guide to how I made the \"Meet Callout Studio\" launch video with AI.",
+      "name": "Callout-Studio/meet-callout-studio-video",
+      "stars": 268,
+      "url": "https://github.com/Callout-Studio/meet-callout-studio-video"
+    }
+  ]
+}
