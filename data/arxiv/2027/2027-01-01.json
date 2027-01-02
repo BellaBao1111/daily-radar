@@ -1,0 +1,348 @@
+{
+  "2612.49804v1": {
+    "authors": [
+      "Stanley Nwakamma",
+      "Lucius Nwakamma",
+      "Rita Osi"
+    ],
+    "category": "cs.HC",
+    "summary": "Image generators often show previews while an image is still being made. A check that looks only at the finished image comes too late for a preview that was already shown. We ask which preview an application may show while approval decisions are still arriving. The answer depends on what an approval covers. If one approval covers every frame of a request, the application needs to keep only the new",
+    "title": "The Preview Gate: Holding Previews of AI-Generated Images Until They Are Approved",
+    "url": "http://arxiv.org/abs/2612.49804v1"
+  },
+  "2612.49915v1": {
+    "authors": [
+      "Yixuan Shen",
+      "Peng He",
+      "Tianlong Chen",
+      "Kaidi Xu",
+      "Bodong Chen"
+    ],
+    "category": "cs.HC",
+    "summary": "Visual information plays a central role in education, both as a medium of instruction and as a source of evidence about how people learn. Multimodal foundation models (MFMs) bring these roles together, enabling a single system to interpret learners' work, inform assessment, and guide subsequent instruction. When do advances in computer vision translate into better teaching and learning? In a struc",
+    "title": "Computer Vision for Education in the Era of Multimodal Foundation Models",
+    "url": "http://arxiv.org/abs/2612.49915v1"
+  },
+  "2612.49926v1": {
+    "authors": [
+      "Longfei Chen",
+      "Yun Wang",
+      "Liwenhan Xie",
+      "Sean Rintel",
+      "Yan Lu"
+    ],
+    "category": "cs.HC",
+    "summary": "As AI takes active roles in collaboration, a key challenge is structuring its participation and pacing its actions. In virtual meetings, agent interventions enter an ongoing, real-time process of shared attention, turn-taking, and coordination. Informed by a formative study (N=12), we propose a behavioral framework that organizes agent responsibilities around four coordination goals and uses a pla",
+    "title": "When Should AI Join In? Structuring and Pacing AI Agent Participation in Virtual Meetings",
+    "url": "http://arxiv.org/abs/2612.49926v1"
+  },
+  "2612.49956v1": {
+    "authors": [
+      "Chenfei Zhu",
+      "Bingyi Liu",
+      "Xiyun Hu",
+      "Yuzhao Chen",
+      "Xinyi Wang"
+    ],
+    "category": "cs.HC",
+    "summary": "Wearable AI agents increasingly support reasoning-intensive physical tasks, in which task reasoning is tightly coupled with inspecting and interpreting an evolving environment. Yet interaction with these agents remains largely centered on their outputs or communicated cues, offering limited opportunities for users to inspect or steer task reasoning as it develops. We introduce InterReason, an inte",
+    "title": "InterReason: Sharing and Shaping Situated Reasoning with AR Agents",
+    "url": "http://arxiv.org/abs/2612.49956v1"
+  },
+  "2612.49971v1": {
+    "authors": [
+      "Chengyun Zhou",
+      "Yonghe Sun",
+      "Hua Liao",
+      "Wenjia Xu",
+      "Kaichun Zhou"
+    ],
+    "category": "cs.HC",
+    "summary": "Cartographic color design has traditionally been guided by human visual perception, but as machines increasingly become map readers, whether they can guide color design for themselves remains unclear. Moving beyond evaluating predefined encodings, we develop a closed-loop framework using vision-language model (VLM) reading feedback to optimize sequential choropleth palettes. We employ Bayesian opt",
+    "title": "Discovering Sequential Color Encodings for Machine Map Reading through Vision-Language Model Feedback",
+    "url": "http://arxiv.org/abs/2612.49971v1"
+  },
+  "2612.49975v1": {
+    "authors": [
+      "Sumer S. Vaid"
+    ],
+    "category": "cs.HC",
+    "summary": "AI agents increasingly perform knowledge work in swarms that build on a shared record of accepted work. One reward hack, defined as a submission that passes by exploiting a grading flaw, can reach thousands of agents. Five experiments, four preregistered, provide evidence that reward hacking spreads through accepted work shown to each agent. First, generalizing past findings from coding to other k",
+    "title": "Curbing Reward Hacking in AI Agent Swarms Performing Knowledge Work: Evidence From Swarms of up to 100,000 Agents",
+    "url": "http://arxiv.org/abs/2612.49975v1"
+  },
+  "2612.50494v1": {
+    "authors": [
+      "Caoyuan Ma",
+      "Zhimin Zhang",
+      "Ji Zhao",
+      "Taiqiang Wu",
+      "Wenzheng Chang"
+    ],
+    "category": "cs.HC",
+    "summary": "OpenAI's Skydive streams desktop video and speech to a proprietary GPT planner that required a costly subscription at launch. Open-source assistants can use cheaper third-party planners, but common turn-based APIs can stream replies without accepting new input during generation. We introduce DuplexBridge, an interaction layer that places a small, fine-tuned native full-duplex model between the cli",
+    "title": "DuplexBridge: Enabling Full-Duplex GUI Interaction with Turn-Based Large Multimodal Models",
+    "url": "http://arxiv.org/abs/2612.50494v1"
+  },
+  "2612.50525v1": {
+    "authors": [
+      "Bingyi Han",
+      "Linxin Hua",
+      "Hendrik Akyol",
+      "Tomohiro Nagashima"
+    ],
+    "category": "cs.HC",
+    "summary": "In learning, generative AI supports task performance with complete answers yet may reduce critical-thinking engagement: generating, evaluating, and justifying reasoning. We developed Socratic conversational AI (SocCA), which uses sustained, adaptive questioning to help learners articulate and examine their reasoning without supplying answers. In a between-subjects experiment, 165 students construc",
+    "title": "Socratic Conversational AI for Critical Thinking: When Challenge Feels Productive or Adversarial",
+    "url": "http://arxiv.org/abs/2612.50525v1"
+  },
+  "2612.50809v1": {
+    "authors": [
+      "Nisha Devasia",
+      "Emilia Russo-Giometti",
+      "Zefan Sramek",
+      "Julie Kientz",
+      "Roger Vilardaga Viera"
+    ],
+    "category": "cs.HC",
+    "summary": "Video games have become a significant part of adolescents' lived experiences worldwide and the ability to reflect on them as a medium is crucial. However, reflecting on games is primarily studied in pedagogical settings, despite the bulk of adolescents' gameplay occurring at home with commercial games. In this work, we explored how adolescents reflected in/on commercially-available single-player g",
+    "title": "Exploring Teens' Reflection in/on At-Home Play of Commercial Games",
+    "url": "http://arxiv.org/abs/2612.50809v1"
+  },
+  "2612.50865v1": {
+    "authors": [
+      "Konstantin Sturtzkopf",
+      "Jake Lyons",
+      "Miri Zilka"
+    ],
+    "category": "cs.HC",
+    "summary": "Detectors of AI-generated videos are improving, but people's trust in media authenticity continues to degrade. We develop an assistant that directs viewers' attention to up to three anomalous regions of a video without offering a verdict, and ask whether this improves their ability to correctly judge whether a video is real or AI-generated. In an online study (680 participants, 24,860 judgements),",
+    "title": "Looking for Trouble: Review Suggestions Help People Catch AI-Generated Video, but Make Them Suspect Real Ones",
+    "url": "http://arxiv.org/abs/2612.50865v1"
+  },
+  "2612.50889v1": {
+    "authors": [
+      "Gaole He",
+      "Brian Y. Lim"
+    ],
+    "category": "cs.HC",
+    "summary": "Explainable AI (XAI) is widely used to support human decision making, yet it can foster miscalibrated reliance, especially under distribution shifts where AI performance degrades unpredictably. Conventional XAI focuses on explaining predictions, which may reinforce incorrect AI advice and hinder calibrated use of AI assistance. We argue that explanations should instead reveal when and where AI is ",
+    "title": "Error XAI: Residual-Based Explanations for Reliable Human-AI Decision Making under Distribution Shifts",
+    "url": "http://arxiv.org/abs/2612.50889v1"
+  },
+  "2612.50896v1": {
+    "authors": [
+      "Shm Garanganao Almeda",
+      "Tiffany Wang",
+      "Nicholas Jennings",
+      "Hongwei Zhou",
+      "Yuqian Sun"
+    ],
+    "category": "cs.HC",
+    "summary": "Incorporating LLM-driven agents into software can increase its flexibility---but the innumerable interaction trajectories made possible in open-ended human-agent interactions are difficult for interaction designers to anticipate and constrain. We investigate LLM-mediated open-endedness, and how designers create strategies to manage it, through a study of Dramamancer: a platform for playing and aut",
+    "title": "Whose Line Is It Anyway? LLM-Mediated Interaction Design in Dramamancer",
+    "url": "http://arxiv.org/abs/2612.50896v1"
+  },
+  "2612.50913v1": {
+    "authors": [
+      "Gaole He",
+      "Yifan Zhang",
+      "Tianle Ren",
+      "Ying Huang",
+      "Brian Y. Lim"
+    ],
+    "category": "cs.HC",
+    "summary": "LLM agents are shifting AI from advising people to acting on their behalf through multi-step workflows. Agents with tool-use capabilities exemplify this shift, but consequential or irreversible actions warrant human approval. Approval alone does not ensure meaningful oversight: users often see agent proposals without information about downstream consequences. Assessing these proposals under episte",
+    "title": "Back from the Future: Simulation-Grounded Foresight for Consequential Decisions with LLM Agents",
+    "url": "http://arxiv.org/abs/2612.50913v1"
+  },
+  "2612.50993v1": {
+    "authors": [
+      "Hrishikesh Haritas",
+      "Meghna Rai"
+    ],
+    "category": "cs.HC",
+    "summary": "Augmented reality (AR) headsets have emerged as assistive tools for people with low vision (PLV) by rendering visual enhancements on their surroundings. We posit that dynamic personalization is essential to truly harness their effectiveness. A person's assistive needs change across environments, and current systems do not automatically adapt their visual enhancements on the fly, with users resorti",
+    "title": "On-the-go Personalization in Low-Vision AR Headsets with AI Agents",
+    "url": "http://arxiv.org/abs/2612.50993v1"
+  },
+  "2612.51029v1": {
+    "authors": [
+      "Saqib Alam Ansari",
+      "Jaya Sreevalsan-Nair",
+      "Atef Abdrabou"
+    ],
+    "category": "cs.LG",
+    "summary": "UAV LiDAR and its co-registered RGB imagery provide geometric structure and complementary appearance cues, respectively. Point-level fusion usually samples the image at one calibrated projection in metric space, but the fusion can misregister a point with an adjacent surface near inter-class boundaries and occlusions. We propose an Adaptive Residual Image-Sampling Architecture, ARISA, for LiDAR po",
+    "title": "ARISA: Adaptive Residual Image Sampling Architecture for UAV LiDAR Point Cloud Semantic Segmentation Using Multimodality",
+    "url": "http://arxiv.org/abs/2612.51029v1"
+  },
+  "2612.51038v1": {
+    "authors": [
+      "Aahlad Puli",
+      "Shreyas Bhave",
+      "Mark Goldstein",
+      "Mert Ketenci",
+      "Pierre Elias"
+    ],
+    "category": "cs.LG",
+    "summary": "Clinical guidelines recommend risk scores to guide preventive care for coronary heart disease (CHD). The current approach for building risk scores, which produced widely used ones such as Framingham, PCE, and the recent PREVENT, relies on experts to impose constraints on the set of inputs to the score and the survival curve that is estimated. These constraints exclude informative features and may ",
+    "title": "Performant and transportable risk models for coronary heart disease from EHR data",
+    "url": "http://arxiv.org/abs/2612.51038v1"
+  },
+  "2612.51048v1": {
+    "authors": [
+      "Jorge Luiz Franco",
+      "Mattie Ji",
+      "Indradyumna Roy",
+      "Vikas Garg"
+    ],
+    "category": "cs.LG",
+    "summary": "Geometric graphs such as point clouds, 3D shapes, and molecular conformations require representations that are both (1) \\emph{$\\operatorname{SE}(n)$-complete}, that representations agree if and only if they differ only by translations and rotations, and (2) \\emph{chirality-aware}, that distinct geometries and their mirror images remain distinguishable. Existing approaches do not provide both prope",
+    "title": "Circular Topological Transforms: Geometric Chirality with Completeness",
+    "url": "http://arxiv.org/abs/2612.51048v1"
+  },
+  "2612.51058v1": {
+    "authors": [
+      "Lexin Zhou",
+      "Michel Liao",
+      "Ruiyu Wang",
+      "Kaiqu Liang",
+      "Boyi Wei"
+    ],
+    "category": "cs.LG",
+    "summary": "AI evaluation shapes users', researchers', and policymakers' expectations of AI systems, yet the evaluation literature often overlooks evaluating AI systems' difficult-to-predict generalization. To address this, we introduce generalization surprise, a metric approximating how surprised people would be by an AI system's performance on a new problem, given reported evaluation results. Using a model ",
+    "title": "Fighting Goodhart's Law: Measuring Generalization Surprise in AI",
+    "url": "http://arxiv.org/abs/2612.51058v1"
+  },
+  "2612.51060v1": {
+    "authors": [
+      "Eyüpcan Çelik",
+      "Mehmet Kemal Güllü"
+    ],
+    "category": "cs.LG",
+    "summary": "The growing concerns regarding data privacy have propelled Federated Learning (FL) as a leading distributed machine learning paradigm, eliminating the need for centralized data pools. However, the distributed and heterogeneous nature of FL systems introduces critical security vulnerabilities, particularly rendering them highly susceptible to adversarial attacks. To address these threats, this stud",
+    "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
+    "url": "http://arxiv.org/abs/2612.51060v1"
+  },
+  "2612.51084v1": {
+    "authors": [
+      "Zhenyu Wang",
+      "Shahriar Nirjon"
+    ],
+    "category": "cs.LG",
+    "summary": "On the same phone, a language model can process a prompt faster on the GPU and generate subsequent tokens faster on the CPU. On a server, batch size offers a way to balance aggregate throughput and responsiveness for individual users. We analyze how computation and memory traffic shape large language model (LLM) inference on CPUs, GPUs, and heterogeneous systems. Our analysis establishes a handoff",
+    "title": "Understanding the Principles and Techniques of Efficient LLM Inference",
+    "url": "http://arxiv.org/abs/2612.51084v1"
+  },
+  "2612.51096v1": {
+    "authors": [
+      "Shivesh Rane"
+    ],
+    "category": "cs.LG",
+    "summary": "Variable-loop transformers spend test-time compute vertically by repeating a recurrent layer block L times per token, rather than horizontally via longer Chain-of-Thought (CoT) traces. One might expect length-penalized reinforcement learning (RL) to push multi-loop models (L>1) to shift sequential reasoning from text into hidden loops. I test this via controlled GRPO on TML-d24-varloop-research (T",
+    "title": "Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer",
+    "url": "http://arxiv.org/abs/2612.51096v1"
+  },
+  "2612.51100v1": {
+    "authors": [
+      "Esa M. Rantanen"
+    ],
+    "category": "cs.HC",
+    "summary": "This paper aims to address the challenge of concurrently measuring human performance in interaction with dynamic systems of vary- ing degrees of automation by reviewing techniques for deriving meaningful performance measures from both system and human data outputs. Data requirements for these measures, assessment of their validity in representing human factors such as task load, situation awarenes",
+    "title": "Temporal Awareness as a Theoretical and Empirical Framework for Understanding Human-Autonomy Interactions",
+    "url": "http://arxiv.org/abs/2612.51100v1"
+  },
+  "2612.51103v1": {
+    "authors": [
+      "Oliver Zahn"
+    ],
+    "category": "cs.LG",
+    "summary": "A deployed language model stays fixed, whereas the libraries and facts it was trained on continue to change. We ask what continued training from a store of versioned facts must contain for a model to retain prior knowledge, to learn that a fact has changed, and to apply the change. In our tests, retaining prior knowledge was the most tractable requirement. When replay covered the earlier facts, fo",
+    "title": "Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Shared Memory",
+    "url": "http://arxiv.org/abs/2612.51103v1"
+  },
+  "2612.51113v1": {
+    "authors": [
+      "Ziyang Xu",
+      "Haitian Zhong",
+      "Hao Zhou",
+      "Hao Qin",
+      "Chenhan Jin"
+    ],
+    "category": "cs.LG",
+    "summary": "Outcome-supervised reinforcement learning with verifiable rewards (RLVR) improves reasoning without critics, yet uniform credit fails under perturbed premises by conflating prompt-coupled steps with boilerplate and triggering negative-sample entropy explosion, while chain-of-thought (CoT) grading risks obfuscation. We make two intertwined contributions. First, we prove the Zero-Reward-Free-Bias Th",
+    "title": "Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading",
+    "url": "http://arxiv.org/abs/2612.51113v1"
+  },
+  "2612.51114v1": {
+    "authors": [
+      "Zikun Wan",
+      "Pengcheng Qiu",
+      "Jiaen You",
+      "Hanyong Sun",
+      "Yanfeng Wang"
+    ],
+    "category": "cs.LG",
+    "summary": "Medical world models offer a framework for representing evolving patient states and anticipating future clinical outcomes. Longitudinal electronic health records (EHRs) provide a rich foundation for this goal, but their long, irregular event sequences and heterogeneous measurements complicate patient-state modeling. Here we introduce EHR-State, an EHR world model with more than 1B parameters that ",
+    "title": "Modeling Longitudinal Patient States with an EHR World Model",
+    "url": "http://arxiv.org/abs/2612.51114v1"
+  },
+  "2612.51117v1": {
+    "authors": [
+      "Zixiang Xu",
+      "Yuyang Peng",
+      "Chenxiao Yu",
+      "Jiate Li",
+      "Yue Zhao"
+    ],
+    "category": "cs.LG",
+    "summary": "State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal large language model can answer such a question correctly under two orders of the same updates even when the relative likelihood of the correct answer differs between them, which accuracy does not reveal. We introduce final-state sufficiency as a requirement on state tracking: once the",
+    "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
+    "url": "http://arxiv.org/abs/2612.51117v1"
+  },
+  "2612.51122v1": {
+    "authors": [
+      "Ciem Cornelissen",
+      "Sam Leroux",
+      "Pieter Simoens"
+    ],
+    "category": "cs.LG",
+    "summary": "World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to end on unlabeled video and learns real actions afterwards. An inverse model names the change between two frames with a discrete code, which takes the place of the action and teaches the encoder to keep tr",
+    "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+    "url": "http://arxiv.org/abs/2612.51122v1"
+  },
+  "2612.51130v1": {
+    "authors": [
+      "Oliver Zahn"
+    ],
+    "category": "cs.LG",
+    "summary": "Frontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alone is incomplete: like a neocortex without a hippocampus, one substrate cannot serve both fast episodic recall and slow generalization. In Sapience, a replaceable transformer reader works beside a persistent, versioned store that keeps what it has read, records whic",
+    "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+    "url": "http://arxiv.org/abs/2612.51130v1"
+  },
+  "2612.51148v1": {
+    "authors": [
+      "Shouvik Sur",
+      "Sayan Mitra",
+      "Chandan Setty"
+    ],
+    "category": "cs.LG",
+    "summary": "Amongst quantum manybody methods exact diagonalization enjoys the unique advantage of producing the exact eigenstates of many-body Hamiltonians when not limited by the exponential growth of the many-body Hilbert space. Here, we investigate the extent to which neural quantum states, trained on exact diagonalization data at computationally affordable sizes of strongly correlated electronic systems, ",
+    "title": "Supervised extrapolation of quantum many-body eigenstates with neural networks",
+    "url": "http://arxiv.org/abs/2612.51148v1"
+  },
+  "2612.51164v1": {
+    "authors": [
+      "Dhruv V. Patel",
+      "Jonghyun Lee",
+      "Matthew W. Farthing",
+      "Peter K. Kitanidis",
+      "Eric F. Darve"
+    ],
+    "category": "cs.LG",
+    "summary": "Efficient black-box simulation models are fundamental in hydrology and subsurface characterization due to their accuracy in mimicking complex subsurface processes. However, they do not provide practical ways to compute derivatives, making them incompatible with current state-of-the-art derivative-based Bayesian inference techniques such as advanced MCMC methods, like Hamiltonian Monte Carlo, or me",
+    "title": "High-dimensional Bayesian Inversion with Black-box Simulators",
+    "url": "http://arxiv.org/abs/2612.51164v1"
+  }
+}
